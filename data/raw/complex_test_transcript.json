@@ -1,0 +1,104 @@
+[
+    {
+        "name": "System",
+        "text": "Meeting started at 10:00 AM.",
+        "timestamp": "2025-01-15T10:00:00Z",
+        "is_final": true
+    },
+    {
+        "name": "Alice (PM)",
+        "text": "Alright everyone, can we get started? Verify audio please.",
+        "timestamp": "2025-01-15T10:00:05Z",
+        "is_final": true
+    },
+    {
+        "name": "Bob (Eng)",
+        "text": "I can hear you clearly. Charlie, you there?",
+        "timestamp": "2025-01-15T10:00:10Z",
+        "is_final": true
+    },
+    {
+        "name": "Charlie (Marketing)",
+        "text": "Yes, I'm here. Sorry, I was on mute.",
+        "timestamp": "2025-01-15T10:00:15Z",
+        "is_final": true
+    },
+    {
+        "name": "Alice (PM)",
+        "text": "Great. The main agenda today is the Project Titan launch. We need to lock down the release date and address the latency issues Bob mentioned last week.",
+        "timestamp": "2025-01-15T10:00:30Z",
+        "is_final": true
+    },
+    {
+        "name": "Bob (Eng)",
+        "text": "Right. So, regarding the latency. We traced the bottleneck to the legacy authentication service. It's adding about 400ms to every request.",
+        "timestamp": "2025-01-15T10:01:00Z",
+        "is_final": true
+    },
+    {
+        "name": "Bob (Eng)",
+        "text": "Action item: I will deploy the hotfix for the auth service by this Friday to bring latency down under 100ms.",
+        "timestamp": "2025-01-15T10:01:15Z",
+        "is_final": true
+    },
+    {
+        "name": "Alice (PM)",
+        "text": "That sounds good. If we fit that by Friday, can we still hit the October 1st launch?",
+        "timestamp": "2025-01-15T10:01:30Z",
+        "is_final": true
+    },
+    {
+        "name": "David (Legal)",
+        "text": "Wait, interrupt. Before we talk dates, legal isn't comfortable with the GDPR compliance module yet. We need another week for review.",
+        "timestamp": "2025-01-15T10:01:45Z",
+        "is_final": true
+    },
+    {
+        "name": "Charlie (Marketing)",
+        "text": "A delayed launch kills our momentum. We have the press release scheduled for the 1st.",
+        "timestamp": "2025-01-15T10:02:00Z",
+        "is_final": true
+    },
+    {
+        "name": "Alice (PM)",
+        "text": "Okay, let's compromise. We cannot launch without Legal's sign-off. David, if we give you until the 10th, is that enough?",
+        "timestamp": "2025-01-15T10:02:15Z",
+        "is_final": true
+    },
+    {
+        "name": "David (Legal)",
+        "text": "Yes, the 10th works for us.",
+        "timestamp": "2025-01-15T10:02:20Z",
+        "is_final": true
+    },
+    {
+        "name": "Alice (PM)",
+        "text": "Final decision is: The official launch date is moved to October 15th to accommodate legal review and final engineering QA.",
+        "timestamp": "2025-01-15T10:02:40Z",
+        "is_final": true
+    },
+    {
+        "name": "Bob (Eng)",
+        "text": "Understood. I will ensure the QA team runs the full regression suite starting October 11th.",
+        "timestamp": "2025-01-15T10:03:00Z",
+        "is_final": true
+    },
+    {
+        "name": "Charlie (Marketing)",
+        "text": "I'll update the press partners about the delay. I need to draft a new comms plan.",
+        "timestamp": "2025-01-15T10:03:15Z",
+        "is_final": true
+    },
+    {
+        "name": "Alice (PM)",
+        "text": "Okay, let's wrap up. To summarize: Bob fixes latency by Friday. David finishes review by the 10th. We launch on the 15th.",
+        "timestamp": "2025-01-15T10:03:30Z",
+        "is_final": true
+    },
+    {
+        "name": "System",
+        "text": "Meeting ended at 10:05 AM.",
+        "timestamp": "2025-01-15T10:05:00Z",
+        "is_final": true
+    }
+]

@@ -1,0 +1,3974 @@
+[
+  {
+    "text": "What did the group agree on training and testing the digits corpus?"
+  },
+  {
+    "text": "Grad E: OK, we're on."
+  },
+  {
+    "text": "Professor B: OK."
+  },
+  {
+    "text": "Grad E: So, I mean, everyone who's on the wireless check that they're on."
+  },
+  {
+    "text": "PhD F: C we {disfmarker}"
+  },
+  {
+    "text": "Grad G: Alright."
+  },
+  {
+    "text": "Postdoc C: I see. Yeah."
+  },
+  {
+    "text": "PhD F: Yeah."
+  },
+  {
+    "text": "Grad E: OK, our agenda was quite short."
+  },
+  {
+    "text": "Professor B: Oh, could you {pause} close the door, maybe? Yeah."
+  },
+  {
+    "text": "Grad E: Sure. Two items, which was, uh, digits and possibly stuff on {disfmarker} on, uh, forced alignment, which Jane said that Liz and Andreas had in information on,"
+  },
+  {
+    "text": "Professor B:"
+  },
+  {
+    "text": "Grad E: but they didn't,"
+  },
+  {
+    "text": "PhD F: Mm - hmm."
+  },
+  {
+    "text": "Professor B: I guess the only other thing, uh, for which I {disfmarker}"
+  },
+  {
+    "text": "Grad E: so."
+  },
+  {
+    "text": "PhD F: We should do that second, because Liz might join us in time for that."
+  },
+  {
+    "text": "Grad E: OK."
+  },
+  {
+    "text": "Professor B: Um. OK, so there's digits, alignments, and, um, I guess the other thing, {vocalsound} which I came unprepared for, uh, {vocalsound} is, uh, to dis s s see if there's anything anybody wants to discuss about the Saturday meeting."
+  },
+  {
+    "text": "Grad E: Right."
+  },
+  {
+    "text": "Professor B: So. Any {disfmarker} I mean, maybe not."
+  },
+  {
+    "text": "Grad E: Digits and alignments. But {disfmarker}"
+  },
+  {
+    "text": "Professor B: Uh."
+  },
+  {
+    "text": "PhD F: Talk about aligning people's schedules."
+  },
+  {
+    "text": "Professor B: Yeah."
+  },
+  {
+    "text": "Grad E: Yeah."
+  },
+  {
+    "text": "Postdoc C: Mm - hmm."
+  },
+  {
+    "text": "Professor B: Yeah. I mean {disfmarker} Right. Yeah, I mean, it was {disfmarker}"
+  },
+  {
+    "text": "Grad E: Yeah, it's forced alignment of people's schedules."
+  },
+  {
+    "text": "PhD F: Yeah."
+  },
+  {
+    "text": "PhD D: Forced align."
+  },
+  {
+    "text": "PhD F: If we're very {disfmarker}"
+  },
+  {
+    "text": "Professor B: Yeah."
+  },
+  {
+    "text": "PhD F: Yeah."
+  },
+  {
+    "text": "Professor B: With {disfmarker} with {disfmarker} whatever it was, a month and a half or something ahead of time, the only time we could find in common {disfmarker} roughly in common, was on a Saturday."
+  },
+  {
+    "text": "PhD D: Yeah."
+  },
+  {
+    "text": "Professor B: Ugh."
+  },
+  {
+    "text": "Grad E: Yep."
+  },
+  {
+    "text": "PhD F: It's pretty sad."
+  },
+  {
+    "text": "Professor B: Yeah."
+  },
+  {
+    "text": "PhD F: Yeah."
+  },
+  {
+    "text": "Postdoc C: Have {disfmarker} Have we thought about having a conference call to include him in more of {disfmarker} {vocalsound} in more of the meeting? I {disfmarker} I mean, I don't know, if we had the {disfmarker} if we had the telephone on the table {disfmarker}"
+  },
+  {
+    "text": "Professor B: No. But, h I mean, he probably has to go do something."
+  },
+  {
+    "text": "PhD F: No, actually I {disfmarker} I have to {disfmarker} I have to shuttle {pause} kids from various places to various other places."
+  },
+  {
+    "text": "Professor B: Right?"
+  },
+  {
+    "text": "Postdoc C: I see. OK."
+  },
+  {
+    "text": "Professor B: Yeah."
+  },
+  {
+    "text": "PhD F: So. And I don't have {disfmarker} and I don't, um, have a cell phone"
+  },
+  {
+    "text": "PhD D: A cell phone?"
+  },
+  {
+    "text": "PhD F: so I can't be having a conference call while driving."
+  },
+  {
+    "text": "Professor B: R r right."
+  },
+  {
+    "text": "Postdoc C: No. {comment} It's not good."
+  },
+  {
+    "text": "Professor B: So we have to {disfmarker} we {disfmarker}"
+  },
+  {
+    "text": "Postdoc C: That's not good."
+  },
+  {
+    "text": "PhD F: Plus, it would make for interesting noise {disfmarker} background noise."
+  },
+  {
+    "text": "Professor B:"
+  },
+  {
+    "text": "Grad E: Yep."
+  },
+  {
+    "text": "PhD F: Uh {disfmarker}"
+  },
+  {
+    "text": "Professor B: So we have to equip him with a {disfmarker} with a {disfmarker} {vocalsound} with a head - mounted, uh, cell phone"
+  },
+  {
+    "text": "Grad E: Ye - we and we'd have to force you to read lots and lots of digits,"
+  },
+  {
+    "text": "Professor B: and {disfmarker}"
+  },
+  {
+    "text": "Grad E: so it could get real {disfmarker} {vocalsound} real car noise."
+  },
+  {
+    "text": "PhD F: Oh, yeah."
+  },
+  {
+    "text": "PhD D: Yeah."
+  },
+  {
+    "text": "PhD F: Oh, yeah."
+  },
+  {
+    "text": "Grad G: Take advantage."
+  },
+  {
+    "text": "PhD D: And with the kids in the background."
+  },
+  {
+    "text": "PhD F: I'll let {disfmarker} I'd let {disfmarker}"
+  },
+  {
+    "text": "PhD D: Yeah."
+  },
+  {
+    "text": "PhD F: I let, uh, my five - year - old have a try at the digits, eh."
+  },
+  {
+    "text": "Professor B: Yeah."
+  },
+  {
+    "text": "Grad E: So, anyway, I can talk about digits. Um, did everyone get the results or shall I go over them again? I mean that it was basically {disfmarker} the only thing that was even slightly surprising was that the lapel did so well. Um, and in retrospect that's not as surprising as maybe i it shouldn't have been as surprising as I {disfmarker} as {disfmarker} as I felt it was. The lapel mike is a very high - quality microphone. And as Morgan pointed out, that there are actually some advantages to it in terms of breath noises and clothes rustling {pause} if no one else is talking."
+  },
+  {
+    "text": "PhD D: Yeah."
+  },
+  {
+    "text": "PhD F: Exactly."
+  },
+  {
+    "text": "Grad E: Um, so, uh {disfmarker}"
+  },
+  {
+    "text": "Grad G: Mm - hmm."
+  },
+  {
+    "text": "Professor B: Well, it's {disfmarker} Yeah, sort of the bre the breath noises and the mouth clicks and so forth like that, the lapel's gonna be better on."
+  },
+  {
+    "text": "Grad G: It's g it {disfmarker}"
+  },
+  {
+    "text": "PhD D: Or the cross - talk. Yeah."
+  },
+  {
+    "text": "Professor B: The lapel is typically worse on the {disfmarker} on clothes rustling, but if no one's rustling their clothes,"
+  },
+  {
+    "text": "Grad E: Right. I mean, a lot of people are just sort of leaning over and reading the digits,"
+  },
+  {
+    "text": "Professor B: it's {disfmarker} it's {disfmarker}"
+  },
+  {
+    "text": "Grad E: so it's {disfmarker} it's a very different task than sort of the natural."
+  },
+  {
+    "text": "PhD D: Yeah. You don't move much during reading digits, I think."
+  },
+  {
+    "text": "Professor B: Yeah."
+  },
+  {
+    "text": "Grad E: So."
+  },
+  {
+    "text": "Professor B: Yeah."
+  },
+  {
+    "text": "Grad E: Right."
+  },
+  {
+    "text": "Grad G: Probably the fact that it picks up other people's speakers {disfmarker} other people's talking is an indication of that it {disfmarker} the fact it is a good microphone."
+  },
+  {
+    "text": "PhD D: Yeah."
+  },
+  {
+    "text": "Professor B: Right. So in the digits, in most {disfmarker} most cases, there weren't other people talking."
+  },
+  {
+    "text": "Grad E: Right. Right."
+  },
+  {
+    "text": "Grad G: So."
+  },
+  {
+    "text": "Professor B: So."
+  },
+  {
+    "text": "PhD F: D do the lapel mikes have any directionality to them?"
+  },
+  {
+    "text": "Professor B: There typically don't, no."
+  },
+  {
+    "text": "PhD F: Because I {disfmarker} I suppose you could make some that have sort of {disfmarker} that you have to orient towards your mouth,"
+  },
+  {
+    "text": "Grad E: They have a little bit,"
+  },
+  {
+    "text": "PhD F: and then it would {disfmarker}"
+  },
+  {
+    "text": "Grad E: but they're not noise - cancelling. So, uh {disfmarker}"
+  },
+  {
+    "text": "Professor B: They're {disfmarker} they're intended to be omni - directional."
+  },
+  {
+    "text": "Grad E: Right."
+  },
+  {
+    "text": "Professor B: And th it's {disfmarker} and because you don't know how people are gonna put them on, you know."
+  },
+  {
+    "text": "PhD F: Mm - hmm."
+  },
+  {
+    "text": "Grad E: Right. So, also, Andreas, on that one the {disfmarker} the back part of it should be right against your head. And that will he keep it from flopping aro up and down as much."
+  },
+  {
+    "text": "PhD F: It is against my head."
+  },
+  {
+    "text": "Grad E: OK."
+  },
+  {
+    "text": "Professor B: Yeah. Um. Yeah, we actually talked about this in the, uh, front - end meeting this morning, too. Much the same thing,"
+  },
+  {
+    "text": "Grad E: Uh - huh."
+  },
+  {
+    "text": "Professor B: and {disfmarker} and it was {disfmarker} uh, I mean, there the point of interest to the group was primarily that, um, {vocalsound} the, uh {disfmarker} the system that we had that was based on H T K, that's used by, you know, {pause} all the participants in Aurora, {vocalsound} was so much worse {vocalsound} than the {disfmarker} than the S R"
+  },
+  {
+    "text": "Grad E: Everybody."
+  },
+  {
+    "text": "Professor B: And the interesting thing is that even though, {vocalsound} yes, it's a digits task and that's a relatively small number of words and there's a bunch of digits that you train on, {vocalsound} it's just not as good as having a {disfmarker} a l very large amount of data and training up a {disfmarker} a {disfmarker} a nice good big {vocalsound} HMM. Um, also you had the adaptation in the SRI system, which we didn't have in this. Um. So. Um."
+  },
+  {
+    "text": "PhD F: And we know {disfmarker} Di - did I send you some results without adaptation?"
+  },
+  {
+    "text": "Grad E: No."
+  },
+  {
+    "text": "Professor B: I s I think Stephane, uh, had seen them."
+  },
+  {
+    "text": "Grad E: Or if you did, I didn't include them, cuz it was {disfmarker}"
+  },
+  {
+    "text": "Professor B: So {disfmarker}"
+  },
+  {
+    "text": "PhD F: Yeah, I think I did, actually. So there was a significant loss from not doing the adaptation."
+  },
+  {
+    "text": "Professor B: Yeah."
+  },
+  {
+    "text": "PhD F: Um. A {disfmarker} a {disfmarker} a couple percent or some I mean {disfmarker} Well, I don't know it {disfmarker} Overall {disfmarker} Uh, I {disfmarker} I don't remember, but there was {disfmarker} {nonvocalsound} there was a significant, um, loss or win {comment} from adaptation {disfmarker} with {disfmarker} with adaptation. And, um, that was the phone - loop adaptation. And then there was a very small {disfmarker} like point one percent on the natives {disfmarker} uh, win from doing, um, you know, adaptation to {pause} the recognition hypotheses. And {pause} I tried both means adaptation and means and variances, and the variances added another {disfmarker} or subtracted another point one percent. So, {vocalsound} it's, um {disfmarker} that's the number there. Point six, I believe, is what you get with both, uh, means and variance adaptation."
+  },
+  {
+    "text": "Grad E: Right."
+  },
+  {
+    "text": "Professor B: But I think one thing is that, uh, I would presume {disfmarker} Hav - Have you ever t {vocalsound} Have you ever tried this exact same recognizer out on the actual TI - digits test set?"
+  },
+  {
+    "text": "PhD F: This exact same recognizer? No."
+  },
+  {
+    "text": "Professor B: It might be interesting to do that. Cuz my {disfmarker} my {disfmarker} cuz my sense, um {disfmarker}"
+  },
+  {
+    "text": "PhD F: But {disfmarker} but, I have {disfmarker} I mean, people {disfmarker} people at SRI are actually working on digits."
+  },
+  {
+    "text": "Grad E: I bet it would do even slightly better."
+  },
+  {
+    "text": "PhD F: I could {disfmarker} and they are using a system that's, um {disfmarker} you know, h is actually trained on digits, um, but h h otherwise uses the same, you know, decoder, the same, uh, training methods, and so forth,"
+  },
+  {
+    "text": "Professor B: Mm - hmm."
+  },
+  {
+    "text": "PhD F: and I could ask them what they get {pause} on TI - digits."
+  },
+  {
+    "text": "Professor B: Yeah, bu although I'd be {disfmarker} I think it'd be interesting to just take this exact actual system so that these numbers were comparable"
+  },
+  {
+    "text": "PhD F: Mm - hmm."
+  },
+  {
+    "text": "Professor B: and try it out on TI - digits."
+  },
+  {
+    "text": "PhD F: Well, Adam knows how to run it,"
+  },
+  {
+    "text": "Professor B: Yeah."
+  },
+  {
+    "text": "Grad E: Yeah. No problem."
+  },
+  {
+    "text": "PhD F: so you just make a f"
+  },
+  {
+    "text": "Professor B: Yeah. Yeah. Cuz our sense from the other {disfmarker} from the Aurora, uh, task is that {disfmarker}"
+  },
+  {
+    "text": "Grad E: And try it with TI - digits?"
+  },
+  {
+    "text": "PhD F: Mm - hmm."
+  },
+  {
+    "text": "Professor B: I mean, cuz we were getting sub one percent {vocalsound} numbers on TI - digits also with the tandem thing."
+  },
+  {
+    "text": "PhD F: Mm - hmm."
+  },
+  {
+    "text": "Professor B: So, {vocalsound} one {disfmarker} so there were a number of things we noted from this."
+  },
+  {
+    "text": "PhD F: Mmm."
+  },
+  {
+    "text": "Professor B: One is, yeah, the SRI system is a lot better than the HTK {disfmarker}"
+  },
+  {
+    "text": "PhD F: Hmm."
+  },
+  {
+    "text": "Professor B: this, you know, very limited training HTK system."
+  },
+  {
+    "text": "PhD F: Mm - hmm."
+  },
+  {
+    "text": "Professor B: Uh, but the other is that, um, the digits {vocalsound} recorded here in this room with these close mikes, i uh, are actually a lot harder than the {pause} studio - recording TI - digits. I think, you know, one reason for that, uh, might be that there's still {disfmarker} even though it's close - talking, there still is some noise and some room acoustics."
+  },
+  {
+    "text": "PhD F: Mm - hmm. Mm - hmm."
+  },
+  {
+    "text": "Professor B: And another might be that, uh, I'd {disfmarker} I would presume that in the studio, uh, uh, situation recording read speech that if somebody did something a little funny or n pronounced something a little funny or made a little {disfmarker} that they didn't include it,"
+  },
+  {
+    "text": "Grad E: They didn't include it."
+  },
+  {
+    "text": "Professor B: they made them do it again."
+  },
+  {
+    "text": "Grad E: Whereas, I took out {pause} the ones that I noticed that were blatant {disfmarker} that were correctable."
+  },
+  {
+    "text": "Professor B: Mmm. Yeah."
+  },
+  {
+    "text": "Grad E: So that, if someone just read the wrong digit, I corrected it."
+  },
+  {
+    "text": "Professor B: Yeah."
+  },
+  {
+    "text": "Grad E: And then there was another one where Jose couldn't tell whether {disfmarker} I couldn't tell whether he was saying zero or six. And I asked him and he couldn't tell either."
+  },
+  {
+    "text": "Grad I: Hmm."
+  },
+  {
+    "text": "Grad E: So I just cut it out."
+  },
+  {
+    "text": "Professor B: Yeah."
+  },
+  {
+    "text": "Grad E: You know, so I just e edited out the first, i uh, word of the utterance. Um, so there's a little bit of correction but it's definitely not as clean as TI - digits. So my expectations is TI - digits would, especially {disfmarker} I think TI - digits is all {pause} American English."
+  },
+  {
+    "text": "Professor B: Mm - hmm."
+  },
+  {
+    "text": "Grad E: Right? So it would probably do even a little better still on the SRI system, but we could give it a try."
+  },
+  {
+    "text": "PhD F: Well. But {pause} remember, we're using a telephone bandwidth front - end here, uh, on this, uh {disfmarker} on this SRI system, so, {vocalsound} um, I was {disfmarker} I thought that maybe that's actually a good thing because it {disfmarker} it gets rid of some of the {disfmarker} uh, the noises, um, you know, in the {disfmarker} the {disfmarker} below and above the {disfmarker} um, the, you know, speech bandwidth"
+  },
+  {
+    "text": "Professor B: Mm - hmm. Mm - hmm."
+  },
+  {
+    "text": "PhD F: and, um, I suspect that to get sort of the last bit out of these higher - quality recordings you would have to in fact, uh, use models that, uh, were trained on wider - band data. And of course we can't do that or {disfmarker}"
+  },
+  {
+    "text": "Grad E: Wha - what's TI - digits? I thought t"
+  },
+  {
+    "text": "Professor B: It's wide - band, yeah. It's {disfmarker} in {disfmarker} in fact, we looked it up"
+  },
+  {
+    "text": "Grad E: It is wide - band. OK."
+  },
+  {
+    "text": "Professor B: and it was actually twenty kilohertz sampling."
+  },
+  {
+    "text": "Grad E: Oh, that's right. I {disfmarker} I did look that up."
+  },
+  {
+    "text": "PhD F: Mm - hmm."
+  },
+  {
+    "text": "Grad E: I couldn't remember whether that was TI - digits or one of the other digit tasks."
+  },
+  {
+    "text": "Professor B: Yeah."
+  },
+  {
+    "text": "PhD F: Right. But {disfmarker} but, I would {disfmarker} Yeah. It's {disfmarker} it's easy enough to try, just run it on {disfmarker}"
+  },
+  {
+    "text": "Professor B: Yeah."
+  },
+  {
+    "text": "Grad E: Mm - hmm."
+  },
+  {
+    "text": "Professor B: See w"
+  },
+  {
+    "text": "Grad E: So, Morgan, you're getting a little breath noise."
+  },
+  {
+    "text": "PhD F: Now, eh, does {disfmarker}"
+  },
+  {
+    "text": "Grad E: You might wanna move the mike down a little bit."
+  },
+  {
+    "text": "PhD F: one {disfmarker} one issue {disfmarker} one issue with {disfmarker} with that is that {vocalsound} um, the system has this, uh, notion of a speaker to {disfmarker} which is used in adaptation, variance norm uh, you know, both in, uh, mean and variance normalization and also in the VTL {pause} estimation."
+  },
+  {
+    "text": "Professor B: Mm - hmm."
+  },
+  {
+    "text": "PhD F: So {disfmarker}"
+  },
+  {
+    "text": "Grad E: Yeah, I noticed the script that extracted it."
+  },
+  {
+    "text": "PhD F: Do y? Is {disfmarker}? So does {disfmarker} so th so does {disfmarker} does, um, {vocalsound} the TI - digits database have speakers that are known?"
+  },
+  {
+    "text": "Grad E: Yep. Yep."
+  },
+  {
+    "text": "PhD F: And is there {disfmarker} is there enough data or a comparable {disfmarker} comparable amount of data to {disfmarker} to what we have in our recordings here?"
+  },
+  {
+    "text": "Grad E: That I don't know. I don't know. I don't know how many speakers there are,"
+  },
+  {
+    "text": "Professor B: Yeah."
+  },
+  {
+    "text": "Grad E: and {disfmarker} and how many speakers per utterance."
+  },
+  {
+    "text": "PhD F: OK."
+  },
+  {
+    "text": "Professor B: Well, the other thing would be to do it without the adaptation and compare to these numbers without the adaptation. That would {disfmarker}"
+  },
+  {
+    "text": "PhD F: Right. Uh, but I'm not so much worried about the adaptation, actually, than {disfmarker} than the, um, {vocalsound} um {disfmarker} the, uh, VTL estimation."
+  },
+  {
+    "text": "Grad E: Right."
+  },
+  {
+    "text": "PhD F: If you have only one utterance per speaker you might actually screw up on estimating the {disfmarker} the warping, uh, factor. So, um {disfmarker}"
+  },
+  {
+    "text": "Grad E: I strongly suspect that they have more speakers than we do. So, uh {disfmarker}"
+  },
+  {
+    "text": "PhD F: Right. But it's not the amount of speakers, it's the num it's the amount of data per speaker."
+  },
+  {
+    "text": "Grad E: Right. So we {disfmarker} we could probably do an extraction that was roughly equivalent."
+  },
+  {
+    "text": "PhD F: Right. Right."
+  },
+  {
+    "text": "Grad E: Um."
+  },
+  {
+    "text": "PhD F: So {disfmarker}"
+  },
+  {
+    "text": "Grad E: So, although I {disfmarker} I sort of know how to run it, there are a little {disfmarker} a f few details here and there that I'll have to {pause} dig out."
+  },
+  {
+    "text": "PhD F: OK. The key {disfmarker} So th the system actually extracts the speaker ID from the waveform names."
+  },
+  {
+    "text": "Grad E: Right. I saw that."
+  },
+  {
+    "text": "PhD F: And there's a {disfmarker} there's a script {disfmarker} and that is actually all in one script. So there's this one script that parses waveform names and extracts things like the, um, speaker, uh, ID or something that can stand in as a speaker ID. So, we might have to modify that script to recognize the, um, speakers, {vocalsound} um, in the {disfmarker} in the, uh, um, {vocalsound} TI - digits {pause} database."
+  },
+  {
+    "text": "Grad E: Right. Right. And that, uh {disfmarker}"
+  },
+  {
+    "text": "PhD F: Or you can fake {disfmarker} you can fake {pause} names for these waveforms that resemble the names that we use here for the {disfmarker} for the meetings."
+  },
+  {
+    "text": "Grad E: Right."
+  },
+  {
+    "text": "PhD F: That would be the, sort of {disfmarker} probably the safest way to do {disfmarker}"
+  },
+  {
+    "text": "Grad E: I might have to do that anyway to {disfmarker} to do {disfmarker} because we may have to do an extract to get the {pause} amount of data per speaker about right."
+  },
+  {
+    "text": "PhD F: Uh - huh."
+  },
+  {
+    "text": "Grad E: The other thing is, isn't TI - digits isolated digits?"
+  },
+  {
+    "text": "PhD F: Right."
+  },
+  {
+    "text": "Grad E: Or is that another one? I'm {disfmarker} I looked through a bunch of the digits t corp corpora, and now they're all blurring."
+  },
+  {
+    "text": "Professor B: Mm - hmm."
+  },
+  {
+    "text": "Grad E: Cuz one of them was literally people reading a single digit. And then others were connected digits."
+  },
+  {
+    "text": "Professor B: Yeah. Most of TI - digits is connected digits, I think."
+  },
+  {
+    "text": "Grad E: OK."
+  },
+  {
+    "text": "Professor B: The {disfmarker} I mean, we had a Bellcore corpus that we were using. It was {disfmarker} {vocalsound} that's {disfmarker} that was isolated digits."
+  },
+  {
+    "text": "Grad E: Maybe it's the Bell Gram. Bell Digits. Alright."
+  },
+  {
+    "text": "Professor B: Um."
+  },
+  {
+    "text": "PhD F: By the way, I think we can improve these numbers if we care to compr improve them {vocalsound} by, um, {vocalsound} not starting with the Switchboard models but by taking the Switchboard models and doing supervised adaptation on a small amount of digit data collected in this setting."
+  },
+  {
+    "text": "Grad E: Yep."
+  },
+  {
+    "text": "PhD F: Because that would adapt your models to the room acoustics and f for the far - field microphones, you know, to the noise. And that should really improve things, um, further. And then you use those adapted models, which are not speaker adapted but sort of acous you know, channel adapted {disfmarker}"
+  },
+  {
+    "text": "Grad E: Channel adapted."
+  },
+  {
+    "text": "PhD F: use that as the starting models for your speaker adaptation."
+  },
+  {
+    "text": "Professor B: Yeah. {vocalsound} But the thing is, uh {disfmarker} I mean, w when you {disfmarker} it depends whether you're ju were just using this as a {disfmarker} {vocalsound} a starter task for {disfmarker} you know, to get things going for conversational or if we're really interested i in connected digits. And I {disfmarker} I think the answer is both. And for {disfmarker} for connected digits over the telephone you don't actually want to put a whole lot of effort into adaptation"
+  },
+  {
+    "text": "PhD F: Well, I don't know."
+  },
+  {
+    "text": "Professor B: because {vocalsound} somebody {pause} gets on the phone and says a number and then you just want it. You don't {disfmarker} don't, uh {disfmarker}"
+  },
+  {
+    "text": "Postdoc C: This is {disfmarker} this {disfmarker} that one's better."
+  },
+  {
+    "text": "PhD F: Right."
+  },
+  {
+    "text": "Postdoc C: Mm - hmm."
+  },
+  {
+    "text": "PhD F: Um, but, you know, I {disfmarker} uh, my impression was that you were actually interested in the far - field microphone, uh, problem, I mean. So, you want to {disfmarker} you want to {disfmarker} That's the obvious thing to try."
+  },
+  {
+    "text": "Postdoc C: Oh. Oh."
+  },
+  {
+    "text": "Professor B: Right."
+  },
+  {
+    "text": "PhD F: Right? Then, eh {disfmarker} because you {disfmarker} you don't have any {disfmarker}"
+  },
+  {
+    "text": "Postdoc C: Yeah."
+  },
+  {
+    "text": "PhD F: That's where the most m acoustic mismatch is between the currently used models and the {disfmarker} the r the set up here."
+  },
+  {
+    "text": "Professor B: Right."
+  },
+  {
+    "text": "PhD F: So."
+  },
+  {
+    "text": "Professor B: Yeah. So that'd be anoth another interesting data point."
+  },
+  {
+    "text": "PhD F: Mm - hmm."
+  },
+  {
+    "text": "Professor B: I mean, I {disfmarker} I guess I'm saying I don't know if we'd want to do that as the {disfmarker} as {disfmarker}"
+  },
+  {
+    "text": "PhD D: Other way."
+  },
+  {
+    "text": "Grad E: Other way. Liz {disfmarker}"
+  },
+  {
+    "text": "PhD A: Now you're all watching me."
+  },
+  {
+    "text": "Grad E: It f it clips over your ears."
+  },
+  {
+    "text": "PhD A: Alright. This way."
+  },
+  {
+    "text": "Grad E: There you go."
+  },
+  {
+    "text": "Postdoc C: If you have a strong fe if you have a strong preference, you could use this."
+  },
+  {
+    "text": "PhD A: You're all watching. This is terrible."
+  },
+  {
+    "text": "Postdoc C: It's just we {disfmarker} we think it has some spikes. So, uh, we {disfmarker} we didn't use that one."
+  },
+  {
+    "text": "PhD A: I'll get it."
+  },
+  {
+    "text": "Postdoc C: But you could if you want."
+  },
+  {
+    "text": "Professor B: Yeah. At any rate, I don't know if w"
+  },
+  {
+    "text": "Postdoc C: I don't know. And Andre - Andreas, your {disfmarker} your microphone's a little bit low."
+  },
+  {
+    "text": "Professor B: Yeah."
+  },
+  {
+    "text": "PhD F: It is?"
+  },
+  {
+    "text": "Professor B: I don't know if we wanna use that as the {disfmarker}"
+  },
+  {
+    "text": "Postdoc C: Yeah."
+  },
+  {
+    "text": "Grad E: Uh, it pivots."
+  },
+  {
+    "text": "PhD F: Uh."
+  },
+  {
+    "text": "Postdoc C: So if you see the picture"
+  },
+  {
+    "text": "Grad E: It {disfmarker} it {disfmarker} like this."
+  },
+  {
+    "text": "PhD F: I I {disfmarker}"
+  },
+  {
+    "text": "Postdoc C: and then you have to scr"
+  },
+  {
+    "text": "PhD F: I {disfmarker} I already adjusted this a number of times."
+  },
+  {
+    "text": "Grad E: Eh."
+  },
+  {
+    "text": "PhD F: I {disfmarker} I"
+  },
+  {
+    "text": "Grad E: Yeah, I think these mikes are not working as well as I would like."
+  },
+  {
+    "text": "PhD F: can't quite seem to {disfmarker} Yeah, I think this contraption around your head is not {pause} working so well."
+  },
+  {
+    "text": "Professor B: Too many adju too many adjustments. Yeah. Anyway, what I was saying is that I {disfmarker} I think I probably wouldn't want to see that as sort of like the norm, that we compared all things to."
+  },
+  {
+    "text": "Postdoc C: That looks good. Yeah."
+  },
+  {
+    "text": "Professor B: To, uh, the {disfmarker} to have {disfmarker} have all this ad all this, uh, adaptation. But I think it's an important data point, if you're {disfmarker} if {disfmarker} Yeah."
+  },
+  {
+    "text": "PhD F: Right."
+  },
+  {
+    "text": "Professor B: Um. The other thing that {disfmarker} that, uh {disfmarker} of course, what Barry was looking at was {disfmarker} was just that, the near versus far. And, yeah, the adaptation would get {vocalsound} th some of that."
+  },
+  {
+    "text": "PhD F: Mm - hmm."
+  },
+  {
+    "text": "Professor B: But, I think even {disfmarker} even if there was, uh, only a factor of two or something, like I was saying in the email, I think that's {disfmarker} {vocalsound} that's a big factor. So {disfmarker}"
+  },
+  {
+    "text": "PhD F: Mm - hmm."
+  },
+  {
+    "text": "Professor B: N"
+  },
+  {
+    "text": "Grad E: Liz, you could also just use the other mike if you're having problems with that one."
+  },
+  {
+    "text": "Postdoc C: Well."
+  },
+  {
+    "text": "PhD A: OK."
+  },
+  {
+    "text": "Postdoc C: Yeah. This would be OK. We {disfmarker} we {disfmarker} we think that this has spikes on it,"
+  },
+  {
+    "text": "PhD A: It's this thing's {disfmarker} This is too big for my head."
+  },
+  {
+    "text": "Postdoc C: so it's not as good acoustically,"
+  },
+  {
+    "text": "PhD F: Yeah, basically your ears are too big."
+  },
+  {
+    "text": "Postdoc C: but {disfmarker}"
+  },
+  {
+    "text": "PhD F: I mean, mine are too. E th everybody's ears are too big for these things."
+  },
+  {
+    "text": "PhD A: No, my {disfmarker} my {disfmarker} But this is too big for my head. So, I mean, {comment} {comment} it doesn't {disfmarker} you know, it's sit"
+  },
+  {
+    "text": "PhD F: Uh {disfmarker}"
+  },
+  {
+    "text": "Postdoc C: Well, if you'd rather have this one then it's {disfmarker}"
+  },
+  {
+    "text": "PhD A: OK."
+  },
+  {
+    "text": "Professor B: Yeah."
+  },
+  {
+    "text": "Grad E: Oh, well."
+  },
+  {
+    "text": "Professor B: It's {pause} great."
+  },
+  {
+    "text": "Grad E: So the {disfmarker} To get that, uh, pivoted this way, it pivots like this."
+  },
+  {
+    "text": "PhD A: No this way. Yeah."
+  },
+  {
+    "text": "Grad E: Yeah. There you go."
+  },
+  {
+    "text": "Postdoc C: And there's a screw that you can tighten."
+  },
+  {
+    "text": "Grad E: And then it {disfmarker}"
+  },
+  {
+    "text": "PhD A: Right."
+  },
+  {
+    "text": "Grad E: Right."
+  },
+  {
+    "text": "PhD A: I already {pause} tried to get it close."
+  },
+  {
+    "text": "Postdoc C: Good."
+  },
+  {
+    "text": "Grad E: So if it doesn't bounce around too much, that's actually good placement."
+  },
+  {
+    "text": "PhD A: OK."
+  },
+  {
+    "text": "Postdoc C: That looks good."
+  },
+  {
+    "text": "Grad E: But it looks like it's gonna bounce a lot."
+  },
+  {
+    "text": "Professor B: So, where were we? Uh {disfmarker} {vocalsound} Yeah."
+  },
+  {
+    "text": "Postdoc C: Yeah."
+  },
+  {
+    "text": "Grad E: Digits. Adaptation."
+  },
+  {
+    "text": "Professor B: Uh, adaptation, non - adaptation, um, factor of two, um {disfmarker} Oh, yeah. I know what I was go w"
+  },
+  {
+    "text": "PhD F: What k u By the way, wh what factor of two did you {disfmarker}?"
+  },
+  {
+    "text": "Professor B: Oh, no, no."
+  },
+  {
+    "text": "PhD F: I mean {disfmarker}"
+  },
+  {
+    "text": "Professor B: It's tha that {disfmarker} that we were saying, you know, well is {disfmarker} how much worse is far than near, you know."
+  },
+  {
+    "text": "PhD F: Oh, th OK."
+  },
+  {
+    "text": "Professor B: And I mean it depends on which one you're looking at,"
+  },
+  {
+    "text": "PhD F: That factor of two."
+  },
+  {
+    "text": "Professor B: but for the everybody, it's {vocalsound} little under a factor or two."
+  },
+  {
+    "text": "PhD F: Mm - hmm."
+  },
+  {
+    "text": "Professor B: Yeah. I {disfmarker} I know what I was thinking was that maybe, uh, i i we could actually t t try at least looking at, uh, some of the {disfmarker} the large vocabulary speech from a far microphone, at least from the good one."
+  },
+  {
+    "text": "PhD F: Mm - hmm."
+  },
+  {
+    "text": "Professor B: I mean, before I thought we'd get, you know, a hundred and fifty percent error or something, but if {disfmarker} {vocalsound} if, uh {disfmarker} if we're getting thirty - five, forty percent or something, {vocalsound} u um {disfmarker}"
+  },
+  {
+    "text": "PhD F: Mm - hmm."
+  },
+  {
+    "text": "PhD A: Actually if you run, though, on a close - talking mike over the whole meeting, during all those silences, you get, like, four hundred percent word error."
+  },
+  {
+    "text": "Professor B: Mm - hmm. Right. I understand. But doing the same kind of limited thing {disfmarker}"
+  },
+  {
+    "text": "PhD A: Or {disfmarker} or some high number."
+  },
+  {
+    "text": "Professor B: Yeah, sure. Get all these insertions. But I'm saying if you do the same kind of limited thing {vocalsound} as people have done in Switchboard evaluations or as {disfmarker} a"
+  },
+  {
+    "text": "PhD A: Yeah. Where you know who the speaker is and there's no overlap? And you do just the far - field for those regions?"
+  },
+  {
+    "text": "Professor B: Yeah. Yeah. The same sort of numbers that we got those graphs from. Right?"
+  },
+  {
+    "text": "Grad E: Could we do exactly the same thing that we're doing now, but do it with a far - field mike?"
+  },
+  {
+    "text": "Professor B: Yeah, do it with one of {disfmarker} on"
+  },
+  {
+    "text": "Grad E: Cuz we extract the times from the near - field mike, but you use the acoustics from the far - field mike."
+  },
+  {
+    "text": "PhD A: Right. I understand that. I just meant that {disfmarker} so you have {pause} three choices. There's, um {disfmarker} You can use times where that person is talking only from the transcripts but the segmentations were {disfmarker} were synchronized. Or you can do a forced alignment on the close - talking to determine that, the you know, within this segment, these really were the times that this person was talking and elsewhere in the segment other people are overlapping and just front - end those pieces. Or you can run it on the whole data, which is {disfmarker} which is, you know, a {disfmarker}"
+  },
+  {
+    "text": "Professor B: But {disfmarker} but {disfmarker} but how did we get the {disfmarker} how did we determine the links, uh, that we're testing on in the stuff we reported?"
+  },
+  {
+    "text": "PhD A: In the H L T paper we took {pause} segments that are channel {disfmarker} time - aligned, which is now h being changed in the transcription process, which is good, and we took cases where the transcribers said there was only one person talking here, because no one else had time {disfmarker} any words in that segment and called that\" non - overlap\" ."
+  },
+  {
+    "text": "Professor B: And tha And that's what we were getting those numbers from."
+  },
+  {
+    "text": "PhD A: Yes. Tho - good {disfmarker} the good numbers."
+  },
+  {
+    "text": "Professor B: Right."
+  },
+  {
+    "text": "PhD A: The bad numbers were from {pause} the segments where there was overlap."
+  },
+  {
+    "text": "Professor B: Well, we could start with the good ones."
+  },
+  {
+    "text": "PhD A: Yeah."
+  },
+  {
+    "text": "Professor B: But anyway {disfmarker} so I think that we should try it once with {vocalsound} the same conditions that were used to create those, and in those same segments just use one of the P Z"
+  },
+  {
+    "text": "PhD A: Right. So we {disfmarker} we can do that. Yeah."
+  },
+  {
+    "text": "Professor B: And then, you know, I mean, the thing is if we were getting, uh {disfmarker} what, thirty - five, forty percent, something like that on {disfmarker} on that particular set, uh, does it go to seventy or eighty?"
+  },
+  {
+    "text": "PhD A: Right."
+  },
+  {
+    "text": "Professor B: Or, does it use up so much memory we can't decode it?"
+  },
+  {
+    "text": "PhD A: It might also depend on which speaker th it is and how close they are to the PZM?"
+  },
+  {
+    "text": "Professor B: Uh {disfmarker}"
+  },
+  {
+    "text": "PhD A: I don't know how different they are from each other."
+  },
+  {
+    "text": "PhD F: You want to probably choose the PZM channel that is closest to the speaker."
+  },
+  {
+    "text": "PhD A: To be best {disfmarker}"
+  },
+  {
+    "text": "PhD D: Yeah."
+  },
+  {
+    "text": "Grad E: For this particular digit ones, I just picked that one."
+  },
+  {
+    "text": "PhD A: f"
+  },
+  {
+    "text": "Professor B: Well {disfmarker}"
+  },
+  {
+    "text": "PhD A: OK. So we would then use that one, too,"
+  },
+  {
+    "text": "Grad E: So {disfmarker}"
+  },
+  {
+    "text": "PhD F: Oh, OK."
+  },
+  {
+    "text": "Professor B: This is kind of central."
+  },
+  {
+    "text": "PhD A: or {disfmarker}?"
+  },
+  {
+    "text": "Professor B: You know, it's {disfmarker} so i but I would {disfmarker} I'd pick that one. It'll be less good for some people than for other, but I {disfmarker} I'd like to see it on the same {disfmarker} exact same data set that {disfmarker} that we did the other thing on."
+  },
+  {
+    "text": "Grad E: Actually {disfmarker} I sh actually should've picked a different one,"
+  },
+  {
+    "text": "Professor B: Right?"
+  },
+  {
+    "text": "Grad E: because {pause} that could be why the PDA is worse. Because it's further away from most of the people reading digits."
+  },
+  {
+    "text": "PhD D: It's further away. Yeah. Yeah."
+  },
+  {
+    "text": "Professor B: That's probably one of the reasons."
+  },
+  {
+    "text": "Postdoc C: Hmm. Mm - hmm."
+  },
+  {
+    "text": "PhD A: Well, yeah. You could look at, I guess, that PZM or something."
+  },
+  {
+    "text": "Grad E: Yep."
+  },
+  {
+    "text": "Professor B: But the other is, it's very, uh {disfmarker} I mean, even though there's {disfmarker} I'm sure the f f the {disfmarker} the SRI, uh, front - end has some kind of pre - emphasis, it's {disfmarker} it's, uh {disfmarker} {vocalsound} still, th it's picking up lots of low - frequency energy."
+  },
+  {
+    "text": "PhD F: Mm - hmm."
+  },
+  {
+    "text": "Professor B: So, even discriminating against it, I'm sure some of it's getting through. Um. But, yeah, you're right. Prob - a part of it is just the distance."
+  },
+  {
+    "text": "PhD A: And aren't these pretty bad microphones?"
+  },
+  {
+    "text": "Grad E: Yep."
+  },
+  {
+    "text": "PhD A: I mean {disfmarker}"
+  },
+  {
+    "text": "Professor B: Well, they're bad. But, I mean, if you listen to it, it sounds OK. You know? u Yeah."
+  },
+  {
+    "text": "Grad E: Yeah. When you listen to it, uh, the PZM and the PDA {disfmarker} Yeah, th the PDA has higher sound floor but not by a lot. It's really pretty {disfmarker} uh, pretty much the same."
+  },
+  {
+    "text": "PhD A: I just remember you saying you got them to be cheap on purpose. Cheap in terms of their quality. So."
+  },
+  {
+    "text": "Professor B: Well, they're {pause} twenty - five cents or so."
+  },
+  {
+    "text": "Grad E: Th - we wanted them to be {disfmarker} to be typical of what would be in a PDA."
+  },
+  {
+    "text": "Professor B: Yeah."
+  },
+  {
+    "text": "PhD A: Mm - hmm."
+  },
+  {
+    "text": "Grad E: So they are {disfmarker} they're not the PZM three hundred dollar type. They're the twenty - five cent,"
+  },
+  {
+    "text": "Professor B: Yeah."
+  },
+  {
+    "text": "Grad E: buy them in packs of thousand type."
+  },
+  {
+    "text": "PhD A: I see."
+  },
+  {
+    "text": "Professor B: But, I mean, the thing is people use those little mikes for everything because they're really not bad."
+  },
+  {
+    "text": "Grad E: Everything."
+  },
+  {
+    "text": "PhD A: Mm - hmm."
+  },
+  {
+    "text": "Professor B: I mean, if you're not {vocalsound} doing something ridiculous like feeding it to a speech recognizer, they {disfmarker} they {disfmarker} {vocalsound} they {disfmarker} you know, you can hear the sou hear the sounds just fine."
+  },
+  {
+    "text": "PhD A: Right."
+  },
+  {
+    "text": "Professor B: You know, it's {disfmarker} They {disfmarker} I mean, i it's more or less the same principles as these other mikes are built under, it's just that {pause} there's less quality control. They just, you know, churn them out and don't check them. Um. So. So that was {disfmarker} Yeah. So that was i interesting result. So like I said, the front - end guys are very much interested in {disfmarker} in this is as {disfmarker} as well and"
+  },
+  {
+    "text": "PhD F: So {disfmarker} so, but where is this now? I mean, what's {disfmarker} where do we go from here?"
+  },
+  {
+    "text": "Grad E: Yeah. That was gonna be my question."
+  },
+  {
+    "text": "PhD F: I mean, we {disfmarker} so we have a {disfmarker} we have a {disfmarker} a system that works pretty well but it's not, you know, the system that people here are used to using {disfmarker} to working with."
+  },
+  {
+    "text": "Professor B: Well, I think what we wanna do is we want to {disfmarker} eh,"
+  },
+  {
+    "text": "PhD F: So what {disfmarker} what do we do now?"
+  },
+  {
+    "text": "Professor B: and we've talked about this in other {pause} contexts {disfmarker} we want to {vocalsound} have the ability to feed it different features."
+  },
+  {
+    "text": "PhD F: Mm - hmm."
+  },
+  {
+    "text": "Professor B: And then, um, {vocalsound} from the point of view of the front - end research, it would be s uh, substituting for HTK."
+  },
+  {
+    "text": "PhD F: OK. OK."
+  },
+  {
+    "text": "Professor B: I think that's the key thing. And then if we can feed it different features, then we can try all the different things that we're trying there."
+  },
+  {
+    "text": "PhD F: OK. Alright."
+  },
+  {
+    "text": "Professor B: And then, um, uh, also Dave is {disfmarker} is thinking about using the data in different ways, uh, to {vocalsound} um, uh, explicitly work on reverberation"
+  },
+  {
+    "text": "PhD F: Mm - hmm."
+  },
+  {
+    "text": "Professor B: starting with some techniques that some other people have {pause} found somewhat useful, and {disfmarker} Yeah."
+  },
+  {
+    "text": "PhD F: OK. So {disfmarker} so the key {pause} thing that's missing here is basically the ability to feed, you know, other features {vocalsound} i into the recognizer"
+  },
+  {
+    "text": "Professor B: Right."
+  },
+  {
+    "text": "PhD F: and also then to train the system."
+  },
+  {
+    "text": "Professor B: Right."
+  },
+  {
+    "text": "PhD F: OK. And, uh, es I don't know when Chuck will be back but that's exactly what he {disfmarker} he's gonna {disfmarker}"
+  },
+  {
+    "text": "Professor B: H h He's {disfmarker} he's sort of back, but he drove for fourteen hours an and wasn't gonna make it in today."
+  },
+  {
+    "text": "PhD F: Oh, OK. So, I think that's one of the things that he said he would be working on. Um."
+  },
+  {
+    "text": "Grad E: Yeah."
+  },
+  {
+    "text": "PhD F: Just sort of t to make sure that {pause} we can do that"
+  },
+  {
+    "text": "Professor B: Yeah."
+  },
+  {
+    "text": "PhD F: and {disfmarker} Um."
+  },
+  {
+    "text": "Professor B: Right."
+  },
+  {
+    "text": "PhD F: It's {disfmarker} uh, I mean, the {disfmarker} the front - end is f i tha that's in the SRI recognizer is very nice in that it does a lot of things on the fly but it unfortunately {pause} is not {pause} designed and, um {disfmarker} {vocalsound} like the, uh, ICSI system is, where you can feed it from a pipeline of {disfmarker} of the command. So, the {disfmarker} what that means probably for the foreseeable future is that you have to, uh, dump out, um {disfmarker} you know, if you want to use some new features, you have to dump them into individual files and {pause} give those files to the recognizer."
+  },
+  {
+    "text": "Grad E: We do {disfmarker} we tend to do that anyway."
+  },
+  {
+    "text": "PhD F: OK."
+  },
+  {
+    "text": "Grad E: Oh. So, although you {disfmarker} you can pipe it as well, we tend to do it that way because that way you can concentrate on one block and not keep re - doing it over and over."
+  },
+  {
+    "text": "PhD F: Oh, OK."
+  },
+  {
+    "text": "Professor B: Yeah."
+  },
+  {
+    "text": "PhD F: Alright."
+  },
+  {
+    "text": "Professor B: Yeah. So I've {disfmarker} I {disfmarker}"
+  },
+  {
+    "text": "Grad E: So tha that's exactly what the P - file {pause} is for."
+  },
+  {
+    "text": "Professor B: Yeah."
+  },
+  {
+    "text": "PhD F: Yeah, the {disfmarker} the {disfmarker} the cumbersome thing is {disfmarker} is, um {disfmarker} is that you actually have to dump out little {disfmarker} little files."
+  },
+  {
+    "text": "PhD A: Uh {disfmarker}"
+  },
+  {
+    "text": "PhD F: So for each segment that you want to recognize {vocalsound} you have to {pause} dump out {pause} a separate file."
+  },
+  {
+    "text": "Grad E: Uh - huh."
+  },
+  {
+    "text": "PhD F: Just like i th like th as if there were these waveform segments, but instead you have sort of feature file segments. But, you know {disfmarker} So."
+  },
+  {
+    "text": "Professor B: Cool. OK. So the s the {disfmarker} the next thing we had on the agenda was something about alignments?"
+  },
+  {
+    "text": "PhD A: Oh. Yes, we have {disfmarker} I don't know, did you wanna talk about it, or {disfmarker}? I can give a {disfmarker} I was just telling this to Jane and {disfmarker} and {disfmarker} W we {disfmarker} we were able to get some definite improvement on the forced alignments by looking at them first and then realizing the kinds of errors {pause} that were occurring and um, some of the errors occurring very frequently are just things like the first word being moved to as early as possible in the recognition, which is a um, I think was both a {disfmarker} a pruning {pause} problem and possibly a problem with needing constraints on word locations. And so we tried both of these st things. We tried saying {disfmarker} I don't know, I got this {vocalsound} whacky idea that {disfmarker} just from looking at the data, that when people talk {pause} their words are usually chunked together. It's not that they say one word and then there's a bunch of words together. They're {comment} might say one word and then another word far away if they were doing just backchannels? But in general, if there's, like, five or six words and one word's far away from it, that's probably wrong on average. So, um {disfmarker} And then also, ca the pruning, of course, was too {disfmarker} too severe."
+  },
+  {
+    "text": "PhD F: So that's actually interesting. The pruning was the same value that we used for recognition. And we had lowered that {disfmarker} we had used tighter pruning after Liz ran some experiments showing that, you know, it runs slower and there's no real difference in {disfmarker}"
+  },
+  {
+    "text": "PhD A: Actually it was better with {disfmarker} slightly better or about th"
+  },
+  {
+    "text": "Grad E: No gain."
+  },
+  {
+    "text": "PhD A: it was the same with tighter pruning."
+  },
+  {
+    "text": "PhD F: Right. So for free recognition, this {disfmarker} the lower pruning value is better."
+  },
+  {
+    "text": "PhD A: It's probably cuz the recognition's just bad en at a point where it's bad enough that {disfmarker} that you don't lose anything."
+  },
+  {
+    "text": "PhD F: You {disfmarker} Correct. Right. Um, but it turned out for {disfmarker} for {disfmarker} to get accurate alignments it was really important to open up the pruning significantly."
+  },
+  {
+    "text": "PhD A: Right."
+  },
+  {
+    "text": "Professor B: Hmm."
+  },
+  {
+    "text": "PhD F: Um {pause} because otherwise it would sort of do greedy alignment, um, in regions where there was no real speech yet from the foreground speaker."
+  },
+  {
+    "text": "Professor B: Mm - hmm."
+  },
+  {
+    "text": "PhD F: Um, {vocalsound} so that was one big factor that helped improve things and then the other thing was that, you know, as Liz said the {disfmarker} we f enforce the fact that, uh, the foreground speech has to be continuous. It cannot be {disfmarker} you cannot have a background speech hypothesis in the middle of the foreground speech. You can only have background speech at the beginning and the end."
+  },
+  {
+    "text": "PhD A: Yeah. I mean, yeah, it isn't always true, and I think what we really want is some clever way to do this, where, um, you know, from the data or from maybe some hand - corrected alignments from transcribers that things like words that do occur just by themselves {pause} a alone, like backchannels or something that we did allow to have background speech around it {disfmarker}"
+  },
+  {
+    "text": "PhD D: Yeah."
+  },
+  {
+    "text": "PhD A: those would be able to do that,"
+  },
+  {
+    "text": "Postdoc C: Sorry."
+  },
+  {
+    "text": "PhD A: but the rest would be constrained. So, I think we have a version that's pretty good for the native speakers. I don't know yet about the non - native speakers. And, um, we basically also made noise models for the different {disfmarker} sort of grouped some of the {pause} mouth noises together. Um, so, and then there's a background speech model. And we also {disfmarker} There was some neat {disfmarker} or, interesting cases, like there's one meeting where, {vocalsound} um, Jose's giving a presentation and he's talking about, um, the word\" mixed {pause} signal\" and someone didn't understand, uh, that you were saying\" mixed\" {disfmarker} I think, Morgan. And so your speech - ch was s saying something about mixed signal."
+  },
+  {
+    "text": "PhD H: Yeah, yeah."
+  },
+  {
+    "text": "PhD A: And the next turn was a lot of people saying\" mixed\" , like\" he means mixed signal\" or\" I think it's mixed\" . And the word\" mixed\" in this segment occurs, like, a bunch of times."
+  },
+  {
+    "text": "PhD H: Sh"
+  },
+  {
+    "text": "PhD A: And Chuck's on the lapel here, and he also says\" mixed\" but it's at the last one, and of course the aligner th aligns it everywhere else to everybody else's\" mixed\" ,"
+  },
+  {
+    "text": "PhD H: Yeah."
+  },
+  {
+    "text": "PhD A: cuz there's no adaptation yet. So there's {disfmarker} {vocalsound} I think there's some issues about {disfmarker} u We probably want to adapt at least the foreground speaker. But, I guess Andreas tried adapting both the foreground and a background generic speaker, and that's actually a little bit of a f funky model. Like, it gives you some weird alignments, just because often the background speakers match better to the foreground than the foreground speaker."
+  },
+  {
+    "text": "PhD F: Oh {disfmarker}"
+  },
+  {
+    "text": "PhD D: Yeah."
+  },
+  {
+    "text": "PhD A: So there's some things there,"
+  },
+  {
+    "text": "PhD H: Oh."
+  },
+  {
+    "text": "PhD A: especially when you get lots of the same words, uh, occurring in the {disfmarker}"
+  },
+  {
+    "text": "PhD F: Well, the {disfmarker} I {disfmarker} I think you can do better by {vocalsound} uh, cloning {disfmarker} so we have a reject phone. And you {disfmarker} and what we wanted to try with {disfmarker} you know, once we have this paper written and have a little more time, {vocalsound} uh, t cloning that reject model and then one copy of it would be adapted to the foreground speaker to capture the rejects in the foreground, like fragments and stuff, and the other copy would be adapted to the background speaker."
+  },
+  {
+    "text": "PhD A: Right. I mean, in general we actually {disfmarker}"
+  },
+  {
+    "text": "PhD F: And {disfmarker}"
+  },
+  {
+    "text": "PhD A: Right now the words like {pause} partial words are {pause} reject models and you normally allow those to match to any word."
+  },
+  {
+    "text": "PhD F: Mm - hmm."
+  },
+  {
+    "text": "PhD A: But then the background speech was also a reject model, and so this constraint of not allowing rejects in between {disfmarker} you know, it needs to differentiate between the two. So just sort of working through a bunch of debugging kinds of issues."
+  },
+  {
+    "text": "PhD F: Right."
+  },
+  {
+    "text": "PhD A: And another one is turns, like people starting with {vocalsound}\" well I think\" and someone else is {pause}\" well how about\" . So the word\" well\" is in this {disfmarker} in this {pause} segment multiple times, and as soon as it occurs usually the aligner will try to align it to the first person who says it. But then that constraint of sort of {disfmarker} uh, proximity constraint will push it over to the person who really said it in general."
+  },
+  {
+    "text": "Grad E: Is the proximity constraint a hard constraint, or did you do some sort of probabilistic weighting distance, or {disfmarker}?"
+  },
+  {
+    "text": "PhD F: We {disfmarker} we didn't {disfmarker}"
+  },
+  {
+    "text": "PhD A: Right now it's a kluge."
+  },
+  {
+    "text": "PhD F: No. We {disfmarker} w OK. We {disfmarker} it's straightforward to actually just have a {disfmarker} a penalty that doesn't completely disallows it but discourages it. But, um, we just didn't have time to play with, you know, tuning yet another {disfmarker} yet another parameter."
+  },
+  {
+    "text": "Grad E: The ve level. Yeah."
+  },
+  {
+    "text": "PhD A: Yeah."
+  },
+  {
+    "text": "PhD F: And really the reason we can't do it is just that we don't have a {disfmarker} we don't have ground truth for these. So, {vocalsound} we would need a hand - marked, um, {vocalsound} word - level alignments or at least sort of the boundaries of the speech betw you know, between the speakers. Um, and then use that as a reference and tune the parameters of the {disfmarker} of the model, uh, to op to get the best {pause} performance."
+  },
+  {
+    "text": "PhD A: Yeah."
+  },
+  {
+    "text": "Professor B: G given {disfmarker} I {disfmarker} I mean, I wa I wa I was gonna ask you anyway, uh, how you assessed that things were better."
+  },
+  {
+    "text": "PhD F: Mm - hmm."
+  },
+  {
+    "text": "PhD A: I looked at them. I spent two days {disfmarker} um, in Waves {disfmarker}"
+  },
+  {
+    "text": "Professor B: OK."
+  },
+  {
+    "text": "PhD A: Oh, it was painful because {vocalsound} the thing is, you know the alignments share a lot in common, so {disfmarker} And you're {disfmarker} yo you're looking at these segments where there's a lot of speech. I mean, a lot of them have a lot of words. Not by every speaker"
+  },
+  {
+    "text": "Professor B: Yeah."
+  },
+  {
+    "text": "PhD A: but by some speaker there's a lot of words. No, not {disfmarker}"
+  },
+  {
+    "text": "Professor B: Yeah."
+  },
+  {
+    "text": "PhD A: I mean that if you look at the individual segments from just one person you don't see a lot of words,"
+  },
+  {
+    "text": "PhD H: Ju"
+  },
+  {
+    "text": "Professor B: Yeah."
+  },
+  {
+    "text": "PhD A: but altogether you'll see a lot of words up there."
+  },
+  {
+    "text": "Professor B: Yeah."
+  },
+  {
+    "text": "PhD F: Mm - hmm."
+  },
+  {
+    "text": "PhD D: Yeah."
+  },
+  {
+    "text": "PhD A: And so the reject is also mapping and pauses {disfmarker} So I looked at them all in Waves and just lined up all the alignments, and, at first it sort of looked like a mess and then the more I looked at it, I thought\" OK, well it's moving these words leftward and {disfmarker}\" You know, it wasn't that bad. It was just doing certain things wrong. So {disfmarker} But, I don't, you know, have time to l {comment} to look at all of them and it would be really useful to have, like, a {disfmarker} a transcriber who could use Waves, um, just mark, like, the beginning and end of the foreground speaker's real words {disfmarker} like, the beginning of the first word, the end of the last word {disfmarker} and then we could, you know, do some adjustments."
+  },
+  {
+    "text": "Postdoc C: Yeah. I {disfmarker} OK. I have to ask you something, is i does it have to be Waves? Because if we could benefit from what you did, incorporate that into the present transcripts, {comment} that would help."
+  },
+  {
+    "text": "PhD F: No."
+  },
+  {
+    "text": "Postdoc C: And then, um, the other thing is, I believe that I did hand So. One of these transcripts was gone over by a transcriber and then I hand - marked it myself so that we do have, uh, the beginning and ending of individual utterances. Um, I didn't do it word level,"
+  },
+  {
+    "text": "PhD F: Mm - hmm."
+  },
+  {
+    "text": "Postdoc C: but {disfmarker} but in terms {disfmarker}"
+  },
+  {
+    "text": "PhD A: Mm - hmm."
+  },
+  {
+    "text": "Postdoc C: So I {disfmarker} so for {disfmarker} for one of the N S A groups. And also I went back to the original one that I first transcribed and {disfmarker} and did it w uh, w uh, utterance by utterance for that particular one. So I think you do have {disfmarker} if that's a sufficient unit, I think that you do have hand - marking for that. But it'd be wonderful to be able to {vocalsound} benefit from your Waves stuff."
+  },
+  {
+    "text": "PhD A: Mm - hmm."
+  },
+  {
+    "text": "PhD F: We don't care what {disfmarker} what tool you use."
+  },
+  {
+    "text": "PhD A: Yeah. I mean, if {disfmarker} if you can, um {disfmarker} if you wanna {disfmarker}"
+  },
+  {
+    "text": "Postdoc C: OK. I used it in Transcriber"
+  },
+  {
+    "text": "PhD F: U uh {disfmarker}"
+  },
+  {
+    "text": "Postdoc C: and it's {disfmarker} it's in the {disfmarker}"
+  },
+  {
+    "text": "PhD A: well, Jane and I were {disfmarker} just in terms of the tool, talking about this. I guess Sue had had some {pause} reactions. You know, interface - wise if you're looking at speech, you wanna be able to know really where the words are. And so, {vocalsound} we can give you some examples of sort of what this output looks like,"
+  },
+  {
+    "text": "Postdoc C: Yeah, that's right. Middle of the word, or {disfmarker}"
+  },
+  {
+    "text": "PhD A: um, and see if you can in maybe incorporate it into the Transcriber tool some way, or {disfmarker}"
+  },
+  {
+    "text": "Postdoc C: Well, I th I'm thinking just ch e e incorporating it into the representation."
+  },
+  {
+    "text": "PhD A: Um."
+  },
+  {
+    "text": "Postdoc C: I mean, if it's {disfmarker} if it's {disfmarker}"
+  },
+  {
+    "text": "PhD A: You mean like {disfmarker} Yeah, word start insights."
+  },
+  {
+    "text": "Postdoc C: if you have start points, if you have, like, time tags,"
+  },
+  {
+    "text": "PhD A: Right."
+  },
+  {
+    "text": "Postdoc C: which is what I assume. Isn't that what {disfmarker} what you {disfmarker}? Well, see, Adam would be {disfmarker}"
+  },
+  {
+    "text": "PhD F: Yeah, whatever you use."
+  },
+  {
+    "text": "PhD A: Yeah."
+  },
+  {
+    "text": "PhD F: I mean, we convert it to this format that the, um, NIST scoring tool unders uh, CTM. Conversation Time - Marked file. And {disfmarker} and then that's the {disfmarker} that's what the {disfmarker}"
+  },
+  {
+    "text": "Grad E: I think Transcriber, uh, outputs CTM."
+  },
+  {
+    "text": "Postdoc C: If it {disfmarker}? OK."
+  },
+  {
+    "text": "PhD A: Yeah."
+  },
+  {
+    "text": "Postdoc C: So you would know this more than I would."
+  },
+  {
+    "text": "Grad E: I think so."
+  },
+  {
+    "text": "PhD A: So, I mean {disfmarker}"
+  },
+  {
+    "text": "Postdoc C: It seems like she {disfmarker} if she's g if she's moving time marks around,"
+  },
+  {
+    "text": "PhD F: Right."
+  },
+  {
+    "text": "Postdoc C: since our representation in Transcriber uses time marks, it seems like there should be some way of {disfmarker} of using that {disfmarker} benefitting from that."
+  },
+  {
+    "text": "Grad E: Right."
+  },
+  {
+    "text": "PhD A: Yeah, it wou the advantage would just be that when you brought up a bin you would be able {disfmarker} if you were zoomed in enough in Transcriber to see all the words,"
+  },
+  {
+    "text": "Professor B: Mm - hmm."
+  },
+  {
+    "text": "PhD A: you would be able to, like, have the words sort of located in time, if you wanted to do that."
+  },
+  {
+    "text": "Professor B: So {disfmarker} so if we e e even just had a {disfmarker} a {disfmarker} It sounds like w we {disfmarker} {vocalsound} we almost do."
+  },
+  {
+    "text": "PhD A: So."
+  },
+  {
+    "text": "Professor B: Uh, if we {disfmarker} We have two."
+  },
+  {
+    "text": "Postdoc C: We have two."
+  },
+  {
+    "text": "Professor B: Yeah. Just ha uh, trying out {pause} the alignment {vocalsound} procedure that you have on that"
+  },
+  {
+    "text": "PhD A: Mm - hmm."
+  },
+  {
+    "text": "Professor B: you could actually get something, um {disfmarker} uh, uh, get an objective measure. Uh {disfmarker}"
+  },
+  {
+    "text": "PhD F: Mm - hmm."
+  },
+  {
+    "text": "PhD A: You mean on {disfmarker} on the hand - marked, um {disfmarker} So we {disfmarker} we only r hav I only looked at actually alignments from one meeting that we chose,"
+  },
+  {
+    "text": "Professor B: Yeah."
+  },
+  {
+    "text": "PhD A: I think MR four, just randomly, um {disfmarker} And {disfmarker}"
+  },
+  {
+    "text": "PhD F: Actually, not randomly."
+  },
+  {
+    "text": "PhD A: Not randomly {disfmarker}"
+  },
+  {
+    "text": "PhD F: We knew {disfmarker} we knew that it had these insertion errors from {disfmarker}"
+  },
+  {
+    "text": "PhD A: It had sort of {pause} average recognition performance in a bunch of speakers"
+  },
+  {
+    "text": "PhD F: Yeah. Yeah."
+  },
+  {
+    "text": "PhD A: and it was a Meeting Recorder meeting. Um. But, yeah, we should try to use what you have. I did re - run recognition on your new version of MR one."
+  },
+  {
+    "text": "Postdoc C: Oh, good."
+  },
+  {
+    "text": "PhD A: I {disfmarker} I mean the {disfmarker} the one with Dan {pause} Ellis in it {vocalsound} and Eric."
+  },
+  {
+    "text": "Postdoc C: Good! Uh - huh. Yeah, exactly. Yeah. Yeah."
+  },
+  {
+    "text": "Grad G: I don't think that was the new version."
+  },
+  {
+    "text": "PhD A: Um {disfmarker} That {disfmarker} Yeah, actually it wasn't the new new, it was the medium new."
+  },
+  {
+    "text": "Postdoc C: OK."
+  },
+  {
+    "text": "PhD A: But {disfmarker} but we would {disfmarker} we should do the {disfmarker} the latest version."
+  },
+  {
+    "text": "Postdoc C: OK."
+  },
+  {
+    "text": "Grad G: Yeah."
+  },
+  {
+    "text": "PhD A: It was the one from last week."
+  },
+  {
+    "text": "Grad G: You {disfmarker} did you adjust the {disfmarker} the utterance times, um, for each channel?"
+  },
+  {
+    "text": "Postdoc C: Yes. Yes, I did. And furthermore, I found that there were a certain number where {disfmarker} {vocalsound} not {disfmarker} not a lot, but several times I actually {vocalsound} moved an utterance from {vocalsound} Adam's channel to Dan's or from Dan's to Adam's. So there was some speaker identif And the reason was because {vocalsound} I transcribed that at a point before {disfmarker} {vocalsound} uh, before we had the multiple audio available f so I couldn't switch between the audio. I {disfmarker} I transcribed it off of the mixed channel entirely, which meant in overlaps, I was at a {disfmarker} at a terrific disadvantage."
+  },
+  {
+    "text": "PhD A: Right. Right."
+  },
+  {
+    "text": "Postdoc C: In addition it was before the channelized, uh, possibility was there. And finally I did it using the speakers of my, um {disfmarker} {vocalsound} of {disfmarker} you know, off the CPU on my {disfmarker} on my machine cuz I didn't have a headphone."
+  },
+  {
+    "text": "PhD A: Right."
+  },
+  {
+    "text": "Postdoc C: So it @ @, like, I mean {disfmarker} Yeah, I {disfmarker} I mean, i in retrospect {vocalsound} it would've been good to ha {vocalsound} have got I should've gotten a headphone. But in any case, um, thi this is {disfmarker} this was transcribed in a {disfmarker} in a, {vocalsound} uh, less optimal way than {disfmarker} than the ones that came after it, and I was able to {disfmarker} you know, an and this meant that there were some speaker identif identifications which were changes."
+  },
+  {
+    "text": "Grad G: Well, I know there were some speaker labelling problems, um, after interruptions."
+  },
+  {
+    "text": "Postdoc C: Yeah. Fixed that."
+  },
+  {
+    "text": "Grad G: Is that what you're referring to? I mean, cuz there's this one instance when, for example, you're running down the stairs."
+  },
+  {
+    "text": "Postdoc C: Oh, well {disfmarker}"
+  },
+  {
+    "text": "Grad G: I remember this meeting really well."
+  },
+  {
+    "text": "PhD D: Yeah."
+  },
+  {
+    "text": "PhD A: Don {disfmarker} Don has had {disfmarker} {vocalsound} He knows {disfmarker} he can just read it like a play."
+  },
+  {
+    "text": "Grad G: Right. It's a {disfmarker} Yeah, I've {disfmarker} I've {disfmarker} I'm very well acquainted with this meeting."
+  },
+  {
+    "text": "PhD D: Yeah."
+  },
+  {
+    "text": "Grad G: Yeah, I can s"
+  },
+  {
+    "text": "PhD A:\" And then she said, and then he said.\" Grad G: Yeah, I know it by heart. So, um, {vocalsound} there's one point when you're running down the stairs."
+  },
+  {
+    "text": "Postdoc C: Uh - oh."
+  },
+  {
+    "text": "Grad G: Right? And, like, there's an interruption. You interrupt somebody, but then there's no line after that. For example, there's no speaker identification after that line."
+  },
+  {
+    "text": "Postdoc C: Uh - huh."
+  },
+  {
+    "text": "Grad G: Is that what you're talking about? Or were there mislabellings as far as, like, the a Adam was {disfmarker}?"
+  },
+  {
+    "text": "Postdoc C: That was fixed, um, before {disfmarker} i i i I think I I think I understood that pretty {disfmarker}"
+  },
+  {
+    "text": "Grad G: Yeah. Cuz I thought I let you know about that."
+  },
+  {
+    "text": "Postdoc C: Thank you for mentioning. Yeah, no, tha that {disfmarker} That I think went away a couple of versions ago,"
+  },
+  {
+    "text": "Grad G: Yeah. OK."
+  },
+  {
+    "text": "Postdoc C: but it's good to know."
+  },
+  {
+    "text": "Grad G: But you're actually saying that certain, uh, speakers were mis mis - identified."
+  },
+  {
+    "text": "Postdoc C: Yeah. So, with {disfmarker} under {disfmarker} um, uh, listening to the mixed channel, there were times when, as surprising as that is, I got Adam's voice confused with Dan's and vice versa {disfmarker}"
+  },
+  {
+    "text": "Grad G: OK."
+  },
+  {
+    "text": "Postdoc C: not for long utterances,"
+  },
+  {
+    "text": "Grad G: OK."
+  },
+  {
+    "text": "PhD A: Yeah."
+  },
+  {
+    "text": "Postdoc C: but jus just a couple of places,"
+  },
+  {
+    "text": "Professor B: Mm - hmm."
+  },
+  {
+    "text": "Postdoc C: and embedde embedded in overlaps. The other thing that was w interesting to me was that I picked up a lot of, um, backchannels which were hidden in the mixed signal,"
+  },
+  {
+    "text": "PhD A: Right."
+  },
+  {
+    "text": "Postdoc C: which, you know, I mean, you c not {disfmarker} not too surprising. But the other thing that {disfmarker} I {disfmarker} I hadn't thought about this, but I thou I wanted to raise this when you were {disfmarker} uh, with respect to also a strategy which might help with the alignments potentially, but that's {disfmarker} When I was looking at these backchannels, they were turning up usually {disfmarker} {vocalsound} very often in {disfmarker} w well, I won't say\" usually\" {disfmarker} but anyway, very often, I picked them up in a channel {vocalsound} w which was the person who had asked a question. S so, like, someone says\" an and have you done the so - and - so?\" And then there would be backchannels, but it would be the person who asked the question. Other people weren't really doing much backchannelling. And, you know, sometimes you have the {disfmarker} Yeah, uh - huh."
+  },
+  {
+    "text": "PhD A: Well, that's interesting. Yeah."
+  },
+  {
+    "text": "Postdoc C: I mean, i it wouldn't be perfect, but {disfmarker} but it does seem more natural to give a backchannel when {disfmarker} when you're somehow involved in the topic,"
+  },
+  {
+    "text": "PhD A: No, that's really interesting."
+  },
+  {
+    "text": "Professor B: Mm - hmm."
+  },
+  {
+    "text": "Postdoc C: and the most natural way is for you to have initiated the topic by asking a question."
+  },
+  {
+    "text": "PhD F: Well,"
+  },
+  {
+    "text": "PhD A: That's interesting."
+  },
+  {
+    "text": "PhD F: I think {disfmarker} No. I think it's {disfmarker} actually I think what's going on is backchannelling is something that happens in two - party conversations."
+  },
+  {
+    "text": "Postdoc C: Mm - hmm."
+  },
+  {
+    "text": "PhD F: And if you ask someone a question, you essentially initiating a little two - party conversation."
+  },
+  {
+    "text": "Postdoc C: Yeah."
+  },
+  {
+    "text": "PhD A: Well, actu Yeah, when we looked at this {disfmarker}"
+  },
+  {
+    "text": "Postdoc C: Exactly."
+  },
+  {
+    "text": "PhD F: So then you're {disfmarker} so and then you're expected to backchannel because the person is addressing you directly and not everybody."
+  },
+  {
+    "text": "Postdoc C: Exactly. Exactly my point. An - and so this is the expectation thing that {disfmarker} uh, uh,"
+  },
+  {
+    "text": "PhD F: Yeah. Yeah."
+  },
+  {
+    "text": "PhD A: Mm - hmm."
+  },
+  {
+    "text": "PhD F: Right."
+  },
+  {
+    "text": "Postdoc C: just the dyadic {disfmarker}"
+  },
+  {
+    "text": "PhD F: Right."
+  },
+  {
+    "text": "Postdoc C: But in addition, you know, if someone has done this analysis himself and isn't involved in the dyad, but they might also give backchannels to verify what {disfmarker} what the answer is that this {disfmarker} that the {disfmarker} the answerer's given {disfmarker}"
+  },
+  {
+    "text": "Professor B: H"
+  },
+  {
+    "text": "PhD A: Right."
+  },
+  {
+    "text": "Professor B: I tell you, I say {disfmarker} I say\" uh - huh\" a lot,"
+  },
+  {
+    "text": "PhD A: It's {disfmarker}"
+  },
+  {
+    "text": "Postdoc C: There you go."
+  },
+  {
+    "text": "PhD A: Well, but it's interesting cuz, uh {disfmarker}"
+  },
+  {
+    "text": "Professor B: while people are talking to each other."
+  },
+  {
+    "text": "PhD A: But there are fewer {disfmarker} I think there are fewer\" uh - huhs\" ."
+  },
+  {
+    "text": "Postdoc C: There you go. Yeah. Yeah."
+  },
+  {
+    "text": "PhD A: I mean, just from {disfmarker} We were looking at word frequency lists to try to find the cases that we would allow to have the reject words in between in doing the alignment. You know the ones we wouldn't constrain to be next to the other words."
+  },
+  {
+    "text": "Postdoc C: Oh, yeah."
+  },
+  {
+    "text": "PhD A: And\" uh - huh\" is not as frequent as it sort of would be in Switchboard, if you looked at just a word frequency list of one - word short utterances. And\" yeah\" is way up there, but not\" uh - huh\" . And so I was thinking thi it's not like {pause} you're being encouraged by everybody else to keep {pause} talking in the meeting. And uh, that's all, I I'll stop there, cuz I I think what you say makes a lot of sense."
+  },
+  {
+    "text": "Postdoc C: Well, that's right. And that would {disfmarker}"
+  },
+  {
+    "text": "PhD A: But it was sort of {disfmarker}"
+  },
+  {
+    "text": "Postdoc C: Well, an And what you say is the {disfmarker} is the re uh, o other side of this, which is that, you know, so th there are lots of channels where you don't have these backchannels, w when a question has been asked and {disfmarker} and these {disfmarker}"
+  },
+  {
+    "text": "PhD A: Right. There's just probably less backchannelling in general,"
+  },
+  {
+    "text": "Postdoc C: Mm - hmm. So that's good news, really."
+  },
+  {
+    "text": "PhD A: even if you consider every other person altogether one person in the meeting, but we'll find out anyway. We were {disfmarker} I guess the other thing we're {disfmarker} we're {disfmarker} I should say is that we're gonna, um try {disfmarker} compare this type of overlap analysis to Switchboard, where {disfmarker}"
+  },
+  {
+    "text": "PhD F: And"
+  },
+  {
+    "text": "PhD A: and CallHome, where we have both sides, so that we can try to answer this question of, you know, {vocalsound} is there really more overlap in meetings or is it just because we don't have the other channel in Switchboard"
+  },
+  {
+    "text": "Professor B: Mm - hmm."
+  },
+  {
+    "text": "Grad E: Mm - hmm."
+  },
+  {
+    "text": "PhD A: and we don't know what people are doing. Try to create a paper out of that."
+  },
+  {
+    "text": "Professor B: Yeah. I mean, y y you folks have probably {pause} already told me, but were {disfmarker} were you intending to do a Eurospeech submission, or {disfmarker}?"
+  },
+  {
+    "text": "PhD A: Um, you mean the one due tomorrow?"
+  },
+  {
+    "text": "Professor B: Yeah."
+  },
+  {
+    "text": "PhD A: Yeah. Well, we're still, like, writing the scripts for doing the research, and we will {disfmarker} Yes, we're gonna try."
+  },
+  {
+    "text": "Postdoc C: Mm - hmm."
+  },
+  {
+    "text": "PhD A: And I was telling Don, do not {pause} take this as an example of how people should work."
+  },
+  {
+    "text": "Professor B: Do as I say,"
+  },
+  {
+    "text": "Grad G: That's r"
+  },
+  {
+    "text": "PhD A: So, {comment} we will try."
+  },
+  {
+    "text": "Professor B: don't do as I do. Yeah."
+  },
+  {
+    "text": "PhD A: It'll probably be a little late,"
+  },
+  {
+    "text": "Grad E: Well {disfmarker}"
+  },
+  {
+    "text": "PhD A: but I'm gonna try it."
+  },
+  {
+    "text": "Grad E: It is different. In previous years, Eurospeech only had the abstract due by now, not the full paper."
+  },
+  {
+    "text": "PhD A: Right."
+  },
+  {
+    "text": "Grad G: Right."
+  },
+  {
+    "text": "Grad E: And so all our timing was off. I've given up on trying to do digits. I just don't think that what I have so far makes a Eurospeech paper."
+  },
+  {
+    "text": "PhD A: Well, I'm no We may be in the same position, and I figured {vocalsound} we'll try, because that'll at least get us to the point where we have {disfmarker} We have this really nice database format that Andreas and I were working out that {disfmarker} It {disfmarker} it's not very fancy. It's just a ASCII line by line format, but it does give you information {disfmarker}"
+  },
+  {
+    "text": "PhD F: It's the {disfmarker} it's the spurt format."
+  },
+  {
+    "text": "PhD A: It {disfmarker} Yeah, we're calling these\" spurts\" after Chafe. I was trying to find what's a word for {pause} a continuous region with {pause} pauses around it?"
+  },
+  {
+    "text": "Postdoc C: Hmm."
+  },
+  {
+    "text": "Professor B: Yeah. I know that th the Telecom people use {disfmarker} use\" spurt\" for that."
+  },
+  {
+    "text": "Postdoc C: Good."
+  },
+  {
+    "text": "PhD A: They do? Oh!"
+  },
+  {
+    "text": "Professor B: Yes."
+  },
+  {
+    "text": "PhD F: Oh."
+  },
+  {
+    "text": "PhD A: Oh."
+  },
+  {
+    "text": "Professor B: And that's {disfmarker} I mean, I {disfmarker} I was using that for a while when I was doing the rate of speech stuff,"
+  },
+  {
+    "text": "PhD A: I would jus"
+  },
+  {
+    "text": "Professor B: because I {disfmarker} because I looked up in some books and I found {disfmarker} OK, I wanna find a spurt {vocalsound} in which {disfmarker}"
+  },
+  {
+    "text": "PhD A: Ah, right! It's just, like, defined by the acoustics."
+  },
+  {
+    "text": "Professor B: and {disfmarker} an because {disfmarker} cuz it's another question about how {pause} many pauses they put in between them."
+  },
+  {
+    "text": "Grad E: Horrible."
+  },
+  {
+    "text": "PhD A: Right."
+  },
+  {
+    "text": "Professor B: But how fast do they do {pause} the words within the spurt?"
+  },
+  {
+    "text": "PhD A: Right."
+  },
+  {
+    "text": "Professor B: Yeah."
+  },
+  {
+    "text": "PhD A: Well, that's what we were calling spurt,"
+  },
+  {
+    "text": "Grad E: It's gonna {disfmarker}"
+  },
+  {
+    "text": "Grad G: you know\" Burst\" also?"
+  },
+  {
+    "text": "Grad E: Burst."
+  },
+  {
+    "text": "Grad G: Isn't\" burst\" is used also?"
+  },
+  {
+    "text": "PhD A: so {disfmarker}"
+  },
+  {
+    "text": "Grad E: Spurt has the horrible name overloading with other {disfmarker} with hardware at ICSI."
+  },
+  {
+    "text": "Professor B: Here. Just very locally, yeah."
+  },
+  {
+    "text": "PhD A: Well, well, Chafe had this wor I think it was Chafe, or somebody had a {disfmarker} the word\" spurt\" originally,"
+  },
+  {
+    "text": "Professor B: But {disfmarker} but that just {disfmarker}"
+  },
+  {
+    "text": "PhD H: Here @ @ {disfmarker}"
+  },
+  {
+    "text": "PhD A: and so I {disfmarker} But tha that's good to know."
+  },
+  {
+    "text": "Postdoc C: Actually {disfmarker}"
+  },
+  {
+    "text": "PhD A: Was thi it's Chafe?"
+  },
+  {
+    "text": "Postdoc C: Well, see, I know S Sue wrote about spurts of development."
+  },
+  {
+    "text": "PhD F: So maybe we should talk {disfmarker}"
+  },
+  {
+    "text": "PhD A: Maybe it was Sue {disfmarker}? Y"
+  },
+  {
+    "text": "Postdoc C: But, in any case, I think it's a good term,"
+  },
+  {
+    "text": "PhD A: So we have spurts and we have spurt - ify dot shell and spurt - ify"
+  },
+  {
+    "text": "Professor B: Yeah."
+  },
+  {
+    "text": "Postdoc C: and, uh {disfmarker}"
+  },
+  {
+    "text": "Grad E: Hmm!"
+  },
+  {
+    "text": "Professor B: Yeah."
+  },
+  {
+    "text": "Postdoc C: And ma maybe {disfmarker} maybe Chafe did."
+  },
+  {
+    "text": "PhD F: Uh."
+  },
+  {
+    "text": "PhD A: And then it's got all {disfmarker} it's a verb now."
+  },
+  {
+    "text": "Postdoc C: I know {disfmarker} I know Ch - Chafe dealt with {disfmarker}"
+  },
+  {
+    "text": "PhD F: So s"
+  },
+  {
+    "text": "Grad G: That's cool."
+  },
+  {
+    "text": "PhD F: W uh, w"
+  },
+  {
+    "text": "Postdoc C: Chafe speaks about intonation units."
+  },
+  {
+    "text": "PhD A: Yes. Right."
+  },
+  {
+    "text": "Postdoc C: But maybe he speaks about spurts as well"
+  },
+  {
+    "text": "PhD F: We"
+  },
+  {
+    "text": "Postdoc C: and I just don't know. Yeah, go ahead."
+  },
+  {
+    "text": "Grad E: I've heard\" burst\" also."
+  },
+  {
+    "text": "PhD F: So what we're doing {disfmarker} uh, this {disfmarker} this is just {disfmarker} maybe someone has s some {disfmarker} some ideas about how to do it better,"
+  },
+  {
+    "text": "Grad G: Mmm."
+  },
+  {
+    "text": "PhD F: but we {disfmarker} So we're taking these, uh, alignments from the individual channels. We're {disfmarker} from each alignment we're producing, uh, one of these CTM files,"
+  },
+  {
+    "text": "Postdoc C: Great."
+  },
+  {
+    "text": "PhD F: which essentially has {disfmarker} it's just a linear sequence of words with the begin times for every word and the duration."
+  },
+  {
+    "text": "PhD A: It looks like a Waves label file almost. Right?"
+  },
+  {
+    "text": "PhD F: And {disfmarker} and {disfmarker} and of course {disfmarker}"
+  },
+  {
+    "text": "PhD A: It's just {disfmarker}"
+  },
+  {
+    "text": "PhD F: Right. But it has {disfmarker} one {disfmarker} the first column has the meeting name, so it could actually contain several meetings. Um. And the second column is the channel. Third column is the, um, start times of the words and the fourth column is the duration of the words. And then we're, um {disfmarker} OK. Then we have a messy alignment process where we actually insert into the sequence of words the, uh, tags for, like, where {disfmarker} where sentence {disfmarker} ends of sentence, question marks, um, {vocalsound} various other things."
+  },
+  {
+    "text": "PhD A: Yeah. These are things that we had Don {disfmarker}"
+  },
+  {
+    "text": "PhD F: Uh."
+  },
+  {
+    "text": "PhD A: So, Don sort of, um, propagated the punctuation from the original transcriber {disfmarker}"
+  },
+  {
+    "text": "PhD F: Right."
+  },
+  {
+    "text": "PhD A: so whether it was, like, question mark or period or, {vocalsound} um, you know, comma and things like that, and we kept the {disfmarker} and disfluency dashes {disfmarker} uh, kept those in because we sort of wanna know where those are relative to the spurt overlaps {disfmarker}"
+  },
+  {
+    "text": "PhD F: Mm - hmm. Right."
+  },
+  {
+    "text": "PhD A: sp overlaps,"
+  },
+  {
+    "text": "PhD F: So {disfmarker} so those are actually sort of retro - fitted into the time alignment."
+  },
+  {
+    "text": "PhD A: or {disfmarker}"
+  },
+  {
+    "text": "PhD F: And then we merge all the alignments from the various channels and we sort them by time. And then there's a {disfmarker} then there's a process where you now determine the spurts. That is {disfmarker} Actually, no, you do that before you merge the various channels. So you {disfmarker} you id identify by some criterion, which is pause length {disfmarker} you identify the beginnings and ends of these spurts, and you put another set of tags in there to keep those straight."
+  },
+  {
+    "text": "Professor B: Mm - hmm."
+  },
+  {
+    "text": "PhD F: And then you merge everything in terms of, you know, linearizing the sequence based on the time marks. And then {vocalsound} you extract the individual channels again, but this time you know where the other people start and end talking {disfmarker} you know, where their spurts start and end. And so you extract the individual channels, uh, one sp spurt by spurt as it were. Um, and inside the words or between the words you now have begin and end {pause} tags for overlaps. So, you {disfmarker} you basically have everything sort of lined up and in a form where you can look at the individual speakers and how their speech relates to the other speakers'speech."
+  },
+  {
+    "text": "Grad E: Right."
+  },
+  {
+    "text": "PhD A: Uh, I mean, I think that's actually really u useful also"
+  },
+  {
+    "text": "PhD F: And {disfmarker}"
+  },
+  {
+    "text": "PhD A: because even if you weren't studying overlaps, if you wanna get a transcription for the far - field mikes, how are you gonna know which words from which speakers occurred at which times relative to each other? You have to be able to {pause} get a transcript like {disfmarker} like this anyway, just for doing far - field recognition. So, you know, it's {disfmarker} it's sort of {disfmarker}"
+  },
+  {
+    "text": "PhD F: Yeah."
+  },
+  {
+    "text": "PhD A: I thi it's just an issue we haven't dealt with before, how you time - align things that are overlapping anyway."
+  },
+  {
+    "text": "Postdoc C: That's wonderful."
+  },
+  {
+    "text": "PhD F: So {disfmarker}"
+  },
+  {
+    "text": "PhD A: I mean, i I never thought about it before,"
+  },
+  {
+    "text": "Grad E: Well {disfmarker}"
+  },
+  {
+    "text": "PhD F: And {disfmarker} and we {disfmarker}"
+  },
+  {
+    "text": "PhD A: but {disfmarker}"
+  },
+  {
+    "text": "Grad E: Y yes."
+  },
+  {
+    "text": "PhD F: In {disfmarker}"
+  },
+  {
+    "text": "Grad E: I mean, s when I came up with the original data {disfmarker} suggested data format based on the transcription graph, there's capability of doing that sort of thing in there."
+  },
+  {
+    "text": "PhD A: Right. But you can't get it directly from the transcription."
+  },
+  {
+    "text": "Postdoc C: Mm - hmm. Yeah, that's right."
+  },
+  {
+    "text": "PhD F: Right. Well, this is {disfmarker} this is just {disfmarker}"
+  },
+  {
+    "text": "PhD A: Yeah, this is like a poor man's ver formatting version. But it's, you know {disfmarker} It's clean, it's just not fancy."
+  },
+  {
+    "text": "Grad E: Right."
+  },
+  {
+    "text": "PhD A: Um."
+  },
+  {
+    "text": "PhD F: Well, there's lots of little things. It's like there're twelve different scripts which you run and then at the end you have what you want. But, um, at the very last stage we throw away the actual time information. All we care about is whether {disfmarker} that there's a certain word was overlapped by someone else's word. So you sort of {disfmarker} at that point, you discretize things into just having overlap or no overlap. Because we figure that's about the level of analysis that we want to do for this paper."
+  },
+  {
+    "text": "Grad E: Mm - hmm."
+  },
+  {
+    "text": "PhD F: But if you wanted to do a more fine - grained analysis and say, you know, how far into the word is the overlap, you could do that."
+  },
+  {
+    "text": "PhD A: Yeah."
+  },
+  {
+    "text": "PhD F: It's just {disfmarker} it'll just require more {disfmarker}"
+  },
+  {
+    "text": "PhD A: Just {pause} sort of huge."
+  },
+  {
+    "text": "PhD F: you know, slightly different {disfmarker}"
+  },
+  {
+    "text": "Postdoc C: What's interesting is it's exactly what, um, i in discussing with, um, Sue about this,"
+  },
+  {
+    "text": "PhD A: Yeah."
+  },
+  {
+    "text": "Postdoc C: um, she, um, i i i indicated that that {disfmarker} you know, that's very important for overlap analysis."
+  },
+  {
+    "text": "PhD A: Yeah. It's {disfmarker} it's nice to know,"
+  },
+  {
+    "text": "PhD F: Right."
+  },
+  {
+    "text": "PhD A: and also I think as a human, like, I don't always hear these in the actual order that they occur. So I can have two foreground speakers, you know, Morgan an and {vocalsound} um, Adam and Jane could all be talking, and I could align each of them to be starting their utterance at the correct time, and then look where they are relative to each other, and that's not really what I heard."
+  },
+  {
+    "text": "Postdoc C: And that's another thing she said."
+  },
+  {
+    "text": "PhD A: Cuz it's just hard to do."
+  },
+  {
+    "text": "Postdoc C: This is {disfmarker} This is Bever's {disfmarker} Bever's effect,"
+  },
+  {
+    "text": "PhD A: Y Yeah."
+  },
+  {
+    "text": "Postdoc C: when {disfmarker} where {disfmarker} In psy ps psycho - linguistics you have these experiments where people have perceptual biases a as to what they hear,"
+  },
+  {
+    "text": "PhD A: It's sort of {disfmarker} Yeah, you sort of move things around until you get to a {pause} low information point"
+  },
+  {
+    "text": "Postdoc C: that {disfmarker} that {disfmarker} Not the best {disfmarker}"
+  },
+  {
+    "text": "PhD A: and yo then you can bring in the other person. So it's {vocalsound} actually not even possible, I think, for any person to listen to a mixed signal, even equalize, and make sure that they have all the words in the right order. So, I guess, we'll try to write this Eurospeech paper."
+  },
+  {
+    "text": "Postdoc C: Mm - hmm. Superb."
+  },
+  {
+    "text": "PhD A: I mean, we will write it. Whether they accept it {pause} late or not, I don't know. Um, and the good thing is that we have {disfmarker} It's sort of a beginning of what Don can use to link the prosodic features from each file to each other."
+  },
+  {
+    "text": "PhD F: Yeah."
+  },
+  {
+    "text": "Professor B: Yeah. That's the good thing about these pape"
+  },
+  {
+    "text": "PhD A: So. i You know, might as well."
+  },
+  {
+    "text": "PhD F: Plus, mayb"
+  },
+  {
+    "text": "PhD H: Hmm?"
+  },
+  {
+    "text": "PhD A: We - I ju Otherwise we won't get the work done {comment} {vocalsound} on our deadline."
+  },
+  {
+    "text": "PhD F: I don't know, m"
+  },
+  {
+    "text": "Professor B: Yeah."
+  },
+  {
+    "text": "PhD F: I mean, u u Jane likes to look at data. Maybe, you know, you could {disfmarker} you could look at this format and see if you find anything interesting."
+  },
+  {
+    "text": "Professor B: Yeah."
+  },
+  {
+    "text": "PhD F: I don't know."
+  },
+  {
+    "text": "PhD A: Yeah."
+  },
+  {
+    "text": "Professor B: No, it's {disfmarker} that's the good thing about these pape paper deadlines and, uh, you know, class projects, and {disfmarker} {vocalsound} and things like that,"
+  },
+  {
+    "text": "Postdoc C: Well, what I'm thinking is {disfmarker}"
+  },
+  {
+    "text": "PhD F: Yeah."
+  },
+  {
+    "text": "Postdoc C: Yeah."
+  },
+  {
+    "text": "PhD A: Right."
+  },
+  {
+    "text": "PhD F: Mm - hmm."
+  },
+  {
+    "text": "Postdoc C: Well, my {disfmarker}"
+  },
+  {
+    "text": "PhD F: Well th th the other thing that {disfmarker} that {disfmarker} that yo that you usually don't tell your graduate students is that these deadlines are actually not that, um, you know, strictly enforced,"
+  },
+  {
+    "text": "Professor B: because you {disfmarker} you really get g"
+  },
+  {
+    "text": "PhD A: Forces you to do the work."
+  },
+  {
+    "text": "Postdoc C: Yeah."
+  },
+  {
+    "text": "Professor B: Yeah."
+  },
+  {
+    "text": "PhD A: Exactly."
+  },
+  {
+    "text": "Grad E: Strict."
+  },
+  {
+    "text": "PhD F: because {pause} the {disfmarker}"
+  },
+  {
+    "text": "Professor B: Oh, now it's out in the public, this {disfmarker} this {disfmarker} this secret information."
+  },
+  {
+    "text": "PhD F: because {disfmarker}"
+  },
+  {
+    "text": "PhD A: Right."
+  },
+  {
+    "text": "Professor B: Yeah."
+  },
+  {
+    "text": "Postdoc C: I think we can ha"
+  },
+  {
+    "text": "PhD F: bec b {vocalsound} Nah {disfmarker}"
+  },
+  {
+    "text": "PhD A: So {disfmarker}"
+  },
+  {
+    "text": "Grad E: No."
+  },
+  {
+    "text": "Professor B: No."
+  },
+  {
+    "text": "Postdoc C: Nah."
+  },
+  {
+    "text": "PhD F: i Because these {disfmarker} the conference organizers actually have an interest in getting lots of submissions."
+  },
+  {
+    "text": "PhD A: Right."
+  },
+  {
+    "text": "Grad E: Right."
+  },
+  {
+    "text": "PhD F: I mean, a {disfmarker} a monetary interest."
+  },
+  {
+    "text": "Professor B: Yeah."
+  },
+  {
+    "text": "PhD F: So {disfmarker} {vocalsound} Um."
+  },
+  {
+    "text": "Professor B: Th - that's {disfmarker} that's true."
+  },
+  {
+    "text": "Postdoc C: And good ones, good ones, which sometimes means {pause} a little extra time."
+  },
+  {
+    "text": "PhD F: And good submission"
+  },
+  {
+    "text": "Professor B: That's {disfmarker}"
+  },
+  {
+    "text": "PhD F: Right."
+  },
+  {
+    "text": "Professor B: That's true."
+  },
+  {
+    "text": "PhD F: Well {disfmarker} That's another issue,"
+  },
+  {
+    "text": "Professor B: By th by the way, this is totally unfair, you may {disfmarker} you may feel,"
+  },
+  {
+    "text": "PhD F: but {disfmarker}"
+  },
+  {
+    "text": "Professor B: but the {disfmarker} the, uh {disfmarker} the morning meeting folks actually have an {disfmarker} an extra month or so."
+  },
+  {
+    "text": "PhD F: Mm - hmm."
+  },
+  {
+    "text": "PhD D: Yep."
+  },
+  {
+    "text": "Grad E: Yep. The Aurora {disfmarker} there's a special Aurora {disfmarker}"
+  },
+  {
+    "text": "PhD A: Uh {disfmarker}"
+  },
+  {
+    "text": "PhD F: When {disfmarker}"
+  },
+  {
+    "text": "Professor B: There's a special Aurora session"
+  },
+  {
+    "text": "PhD A: Oh."
+  },
+  {
+    "text": "Professor B: and the Aurora pe people involved in Aurora have till Ma - uh, early May {pause} or something to turn in their paper."
+  },
+  {
+    "text": "PhD F: Mmm."
+  },
+  {
+    "text": "PhD A: Oh."
+  },
+  {
+    "text": "PhD F: Mmm."
+  },
+  {
+    "text": "PhD A: Oh, well maybe we'll submit to s {comment} {vocalsound} Actually {disfmarker}"
+  },
+  {
+    "text": "PhD F: Well, then you can just {disfmarker} Maybe you can submit the digits paper on e for the Aurora session."
+  },
+  {
+    "text": "PhD H: Yeah."
+  },
+  {
+    "text": "PhD A: Yeah."
+  },
+  {
+    "text": "PhD D: Yeah."
+  },
+  {
+    "text": "Grad E: Oh, I could!"
+  },
+  {
+    "text": "PhD A: Yeah."
+  },
+  {
+    "text": "Professor B: I if it w"
+  },
+  {
+    "text": "Grad E: I could submit that to Aurora."
+  },
+  {
+    "text": "Professor B: Well {disfmarker}"
+  },
+  {
+    "text": "Grad E: That would be pretty {disfmarker} pretty {disfmarker}"
+  },
+  {
+    "text": "PhD F: Yeah."
+  },
+  {
+    "text": "Professor B: i it has {disfmarker}"
+  },
+  {
+    "text": "PhD A: Yeah."
+  },
+  {
+    "text": "Professor B:"
+  },
+  {
+    "text": "Grad E: S That wouldn't work."
+  },
+  {
+    "text": "Professor B: No, it wouldn't work."
+  },
+  {
+    "text": "Grad E: It's not Aurora."
+  },
+  {
+    "text": "Professor B: It's {disfmarker} it's not the Aurora {disfmarker} I mean, it {disfmarker} it's {disfmarker} it's actually the Aurora task."
+  },
+  {
+    "text": "PhD A: Maybe they'll get s"
+  },
+  {
+    "text": "Grad E: Aurora's very specific."
+  },
+  {
+    "text": "Professor B: It"
+  },
+  {
+    "text": "PhD A: Well, maybe it won't be after this {vocalsound} deadline {pause} extension."
+  },
+  {
+    "text": "PhD F: But {disfmarker} but the people {disfmarker} I mean, a {disfmarker} a paper that is not on Aurora would probably be more interesting at that point"
+  },
+  {
+    "text": "PhD A: Maybe they'll {disfmarker}"
+  },
+  {
+    "text": "PhD F: because everybody's so sick and tired of the Aurora task."
+  },
+  {
+    "text": "PhD D: Yeah."
+  },
+  {
+    "text": "Grad E: Oh, I thought you meant this was just the digits section. I didn't know you meant it was Aurora digits."
+  },
+  {
+    "text": "Professor B: Yeah."
+  },
+  {
+    "text": "PhD F: Well, no. If you {disfmarker} if you have {disfmarker} it's to {disfmarker} if you discuss some relation to the Aurora task, like if you use the same {disfmarker}"
+  },
+  {
+    "text": "Professor B: This is not the Aurora task. So they just do a little grep for {disfmarker}"
+  },
+  {
+    "text": "PhD A: Do {disfmarker} uh, d d Do not {disfmarker} do not {disfmarker} we are not setting a good example."
+  },
+  {
+    "text": "PhD F: Um. Well, a relation other than negation, maybe,"
+  },
+  {
+    "text": "PhD A: This is not a {disfmarker}"
+  },
+  {
+    "text": "PhD F: um. So."
+  },
+  {
+    "text": "PhD A: Anyway."
+  },
+  {
+    "text": "PhD F: I don't know."
+  },
+  {
+    "text": "PhD A: But the good thing is this does {disfmarker}"
+  },
+  {
+    "text": "Grad E: Well, I I don't know. I mean, you could {disfmarker} you could do a paper on {pause} what's wrong with the Aurora task by comparing it to {pause} other ways of doing it."
+  },
+  {
+    "text": "PhD F: How well does an Aurora system do on {disfmarker} on {disfmarker} you know, on digits collected in a {disfmarker} in this environment?"
+  },
+  {
+    "text": "PhD H:"
+  },
+  {
+    "text": "Grad E: Different way. Yeah."
+  },
+  {
+    "text": "PhD F: Yeah."
+  },
+  {
+    "text": "Professor B: Maybe."
+  },
+  {
+    "text": "PhD F: Maybe."
+  },
+  {
+    "text": "Grad E: Pretty hokey."
+  },
+  {
+    "text": "Professor B: I think it's a littl little far - fetched. Nah, I mean, the thing is Aurora's pretty closed community."
+  },
+  {
+    "text": "Grad E: Yep."
+  },
+  {
+    "text": "Professor B: I mean, you know, the people who were involved in the {disfmarker} {vocalsound} the only people who are allowed to test on that are people who {disfmarker} who made it above a certain threshold in the first round,"
+  },
+  {
+    "text": "PhD F: Mm - hmm."
+  },
+  {
+    "text": "Grad E: It's very specific."
+  },
+  {
+    "text": "Professor B: uh {vocalsound} w in ninety - nine and it's {disfmarker} it's sort of a {disfmarker} it's {disfmarker} not like a {disfmarker}"
+  },
+  {
+    "text": "PhD F: Well, that's maybe why they don't f know that they have a crummy system. I mean, a crummy back - end. No, I mean {disfmarker} I mean, seriously, if you {disfmarker} if you have a very {disfmarker} No, I'm sorry."
+  },
+  {
+    "text": "PhD A: Uh, {comment}\" beep\" {vocalsound}\" bee\" Grad E: I mean, th"
+  },
+  {
+    "text": "PhD F: No. I didn't mean anybody {disfmarker} any particular system. I meant this H T K back - end."
+  },
+  {
+    "text": "Professor B: Oh, you don't like HTK?"
+  },
+  {
+    "text": "PhD F: If they {disfmarker}"
+  },
+  {
+    "text": "PhD H: Yeah."
+  },
+  {
+    "text": "PhD F: I don't h I don't have any stock in HTK or Entropic or anything."
+  },
+  {
+    "text": "Professor B: No. I mean, this {disfmarker} it it's the HTK {pause} that is trained on a very limited amount of data."
+  },
+  {
+    "text": "Grad E: It's d it's very specific."
+  },
+  {
+    "text": "PhD F: Right."
+  },
+  {
+    "text": "Professor B: Yeah."
+  },
+  {
+    "text": "PhD F: But so, if you {disfmarker} But maybe you should, you know, consider more {disfmarker} using more data, or {disfmarker} I mean {disfmarker}"
+  },
+  {
+    "text": "Professor B: Oh, yeah. I {disfmarker} I really think that that's true. And they i i"
+  },
+  {
+    "text": "PhD F: If yo if you sort of hermetically stay within one task and don't look left and right, then you're gonna {disfmarker}"
+  },
+  {
+    "text": "Grad E: But they {disfmarker} they had {disfmarker}"
+  },
+  {
+    "text": "Professor B: i But {disfmarker}"
+  },
+  {
+    "text": "Grad E: They had something very specific in mind when they designed it. Right?"
+  },
+  {
+    "text": "Professor B: Well, u i"
+  },
+  {
+    "text": "PhD F: Right."
+  },
+  {
+    "text": "Grad E: And so {disfmarker} so you can {disfmarker} you can argue about maybe that wasn't the right thing to do, but, you know, they {disfmarker} they {disfmarker} they had something specific."
+  },
+  {
+    "text": "Professor B: But, one of the reasons I have Chuck's messing around with {disfmarker} with the back - end that you're not supposed to touch {disfmarker} I mean, for the evaluations, yes, we'll run a version that hasn't been touched."
+  },
+  {
+    "text": "PhD F: Mm - hmm. Mm - hmm."
+  },
+  {
+    "text": "Professor B: But, uh, one of the reasons I have him messing around with that, because I think it's sort of an open question that we don't know the answer to. People always say very glibly {vocalsound} that i if you s show improvement on a bad system, that doesn't mean anything, cuz it may not be {disfmarker} {vocalsound} show {disfmarker} uh, because, you know, it doesn't tell you anything about the good system."
+  },
+  {
+    "text": "PhD F: Mm - hmm."
+  },
+  {
+    "text": "Professor B: And I {disfmarker} I've always sort of felt that that depends. You know, that if some peopl If you're actually are getting at something that has some {pause} conceptual substance to it, it will port."
+  },
+  {
+    "text": "PhD F: Mm - hmm."
+  },
+  {
+    "text": "Professor B: And in fact, most methods that people now use were originally tried with something that was not their absolute {pause} best system at some level. But of course, sometimes it doesn't, uh, port. So I think that's {disfmarker} that's an interesting question. If we're getting {pause} three percent error on, uh, u uh, English, uh, nati native speakers, {vocalsound} um, using the Aurora system, and we do some improvements and bring it from three to two, {vocalsound} do those same improvements bring, uh, th you know, the SRI system from one point three to {disfmarker} you know, to {vocalsound} point eight?"
+  },
+  {
+    "text": "PhD F: Hmm. Mm - hmm."
+  },
+  {
+    "text": "Grad E: Zero."
+  },
+  {
+    "text": "Professor B: Well. You know, so that's {disfmarker} that's something we can test."
+  },
+  {
+    "text": "PhD F: Mmm. Right."
+  },
+  {
+    "text": "Professor B: So. Anyway."
+  },
+  {
+    "text": "PhD F: OK."
+  },
+  {
+    "text": "Professor B: I think we've {disfmarker} {vocalsound} we've covered that one up extremely well."
+  },
+  {
+    "text": "Postdoc C: Mm - hmm."
+  },
+  {
+    "text": "PhD F: Whew!"
+  },
+  {
+    "text": "Professor B: OK. So, um {disfmarker} Yeah. So tha so we'll {disfmarker} you know, maybe you guys'll have {disfmarker} have one. Uh, you {disfmarker} you and, uh {disfmarker} and Dan have {disfmarker} have a paper that {disfmarker} that's going in."
+  },
+  {
+    "text": "PhD D: Yeah."
+  },
+  {
+    "text": "Professor B: You know, that's {disfmarker} that's pretty solid, on the segmentation {pause} stuff."
+  },
+  {
+    "text": "PhD D: Yeah. Yeah. I will send you the {disfmarker} the final version,"
+  },
+  {
+    "text": "Professor B: Yeah. And the Aurora folks here will {disfmarker} will definitely get something in on Aurora,"
+  },
+  {
+    "text": "PhD D: which is not {disfmarker}"
+  },
+  {
+    "text": "PhD F: Actually this {disfmarker} this, um {disfmarker} So, there's another paper."
+  },
+  {
+    "text": "Professor B: so."
+  },
+  {
+    "text": "PhD F: It's a Eurospeech paper but not related to meetings. But it's on digits. So, um, uh, a colleague at SRI developed a improved version of MMIE training."
+  },
+  {
+    "text": "Professor B: Uh - huh."
+  },
+  {
+    "text": "PhD F: And he tested it mostly on digits because it's sort of a {disfmarker} you know, it doesn't take weeks to train it."
+  },
+  {
+    "text": "Professor B: Right."
+  },
+  {
+    "text": "PhD F: Um. And got some very impressive results, um, with, you know, discriminative, uh, Gaussian training. Um, you know, like, um, error rates {pause} go from {disfmarker} I don't know, in very noisy environment, like from, uh, uh {disfmarker} I for now I {disfmarker} OK, now I have the order of magnit I'm not sure about the order of magnitude. Was it like from ten percent to {vocalsound} eight percent or from e e you know, point {disfmarker} you know, from one percent to point eight percent?"
+  },
+  {
+    "text": "Professor B: H i it got {disfmarker} it got better."
+  },
+  {
+    "text": "PhD F: I mean, it's a {disfmarker}"
+  },
+  {
+    "text": "Professor B: Yeah, yeah."
+  },
+  {
+    "text": "PhD D: Yeah."
+  },
+  {
+    "text": "PhD F: It got better. That's the important thing."
+  },
+  {
+    "text": "Grad E: Hey, that's the same percent relative,"
+  },
+  {
+    "text": "PhD F: Yeah. But it's {disfmarker}"
+  },
+  {
+    "text": "Grad E: so {disfmarker}"
+  },
+  {
+    "text": "PhD F: Yeah. Right."
+  },
+  {
+    "text": "Professor B: Yeah."
+  },
+  {
+    "text": "PhD F: It's, uh, something in {disfmarker}"
+  },
+  {
+    "text": "Professor B: Yeah."
+  },
+  {
+    "text": "Grad E: Twenty percent relative gain."
+  },
+  {
+    "text": "PhD F: Right."
+  },
+  {
+    "text": "Professor B: Yeah."
+  },
+  {
+    "text": "PhD F: Yeah."
+  },
+  {
+    "text": "Professor B: Yeah. Um, {vocalsound} let's see. I think the only thing we had left was {disfmarker} unless somebody else {disfmarker} Well, there's a couple things. Uh, one is {pause} anything that, um, {vocalsound} anybody has to say about Saturday? Anything we should do in prep for Saturday? Um {disfmarker} I guess everybody knows about {disfmarker} I mean, u um, Mari was asking {disfmarker} was trying to come up with something like an agenda and we're sort of fitting around people's times a bit. But, um, {vocalsound} clearly when we actually get here we'll {pause} move things around this, as we need to, but {disfmarker} so you can't absolutely count on it."
+  },
+  {
+    "text": "PhD D: OK."
+  },
+  {
+    "text": "Professor B: But {disfmarker} but, uh {disfmarker}"
+  },
+  {
+    "text": "PhD D: Yeah."
+  },
+  {
+    "text": "PhD A: Are we meeting in here probably or {disfmarker}? OK."
+  },
+  {
+    "text": "Professor B: Yeah. That was my thought."
+  },
+  {
+    "text": "PhD A: Yeah."
+  },
+  {
+    "text": "Professor B: I think this is {disfmarker}"
+  },
+  {
+    "text": "PhD F: Are we recording it?"
+  },
+  {
+    "text": "PhD A: We won't have enough microphones,"
+  },
+  {
+    "text": "Professor B:"
+  },
+  {
+    "text": "PhD A: but {disfmarker}"
+  },
+  {
+    "text": "Professor B: u No. I {disfmarker} I hadn't in intended to."
+  },
+  {
+    "text": "PhD A: There's no way."
+  },
+  {
+    "text": "Professor B: We won we wanna {disfmarker} I mean, they're {disfmarker} there's gonna be, uh, Jeff, Katrin, Mari and two students."
+  },
+  {
+    "text": "PhD F: OK."
+  },
+  {
+    "text": "Professor B: So there's five {pause} from there."
+  },
+  {
+    "text": "Grad E: And Brian."
+  },
+  {
+    "text": "Professor B: And Brian's coming,"
+  },
+  {
+    "text": "PhD F: But you know th"
+  },
+  {
+    "text": "Professor B: so that's six."
+  },
+  {
+    "text": "Grad E: And plus all of us."
+  },
+  {
+    "text": "PhD F: Mm - hmm."
+  },
+  {
+    "text": "Professor B: Uh {disfmarker}"
+  },
+  {
+    "text": "PhD F: Can use the Oprah mike."
+  },
+  {
+    "text": "PhD A: Depends how fast you can {pause} throw it."
+  },
+  {
+    "text": "Grad E: It seems like too many {disfmarker} too much coming and going."
+  },
+  {
+    "text": "PhD A: It's just {disfmarker} Yeah."
+  },
+  {
+    "text": "PhD F: Mm - hmm."
+  },
+  {
+    "text": "PhD A: We don't even have enough channel {disfmarker}"
+  },
+  {
+    "text": "Professor B: Well {disfmarker}"
+  },
+  {
+    "text": "PhD F: Because it would be a different kind of meeting,"
+  },
+  {
+    "text": "PhD D: Yeah."
+  },
+  {
+    "text": "PhD F: that's what I'm {disfmarker}"
+  },
+  {
+    "text": "Professor B: Well {disfmarker}"
+  },
+  {
+    "text": "PhD F: But {disfmarker}"
+  },
+  {
+    "text": "PhD H: Yeah."
+  },
+  {
+    "text": "Professor B: I hadn't {pause} really thought of it,"
+  },
+  {
+    "text": "PhD F: Maybe just {disfmarker} maybe not the whole day"
+  },
+  {
+    "text": "Professor B: but {disfmarker}"
+  },
+  {
+    "text": "PhD F: but just, you know, maybe some {disfmarker} I mean,"
+  },
+  {
+    "text": "Professor B: Maybe part of it."
+  },
+  {
+    "text": "PhD F: part of it?"
+  },
+  {
+    "text": "Professor B: Maybe part of it."
+  },
+  {
+    "text": "Grad E: Make everyone read digits."
+  },
+  {
+    "text": "Professor B: At the same time."
+  },
+  {
+    "text": "PhD A: At the same time."
+  },
+  {
+    "text": "Grad E: At the same time."
+  },
+  {
+    "text": "PhD F: Please."
+  },
+  {
+    "text": "PhD H:"
+  },
+  {
+    "text": "Professor B: Yeah."
+  },
+  {
+    "text": "PhD A: We c"
+  },
+  {
+    "text": "Professor B: I don't know."
+  },
+  {
+    "text": "PhD A: That's their initiation into our"
+  },
+  {
+    "text": "Professor B: Any"
+  },
+  {
+    "text": "PhD A: w"
+  },
+  {
+    "text": "Grad E: Into our {disfmarker} our {disfmarker} our cult."
+  },
+  {
+    "text": "PhD A: Yeah, our {disfmarker} Yeah, our {disfmarker}"
+  },
+  {
+    "text": "PhD F: Maybe the sections that are not right afte you know, after lunch when everybody's still munching and {disfmarker}"
+  },
+  {
+    "text": "PhD A: So can you send out a schedule once you know it, jus?"
+  },
+  {
+    "text": "Professor B: OK. Well {disfmarker}"
+  },
+  {
+    "text": "PhD A: Is {disfmarker} is there a r?"
+  },
+  {
+    "text": "Professor B: OK. Yeah. I guess I sent it around a little bit."
+  },
+  {
+    "text": "PhD A: There's a res Is it changed now, or {disfmarker}?"
+  },
+  {
+    "text": "Professor B: But {disfmarker} I hadn't heard back from Mari after I {disfmarker} I u u uh, brought up the point abou about Andreas's schedule. So, {vocalsound} um, maybe when I get back there'll be {pause} some {disfmarker} some mail from her."
+  },
+  {
+    "text": "PhD A: OK."
+  },
+  {
+    "text": "Professor B: So, I'll make a {disfmarker}"
+  },
+  {
+    "text": "Postdoc C: I'm looking forward to seeing your representation. That'd be, uh {disfmarker}"
+  },
+  {
+    "text": "PhD A: And w we should get {pause} the two meetings from y"
+  },
+  {
+    "text": "Postdoc C: I'd like to see that. Yeah."
+  },
+  {
+    "text": "PhD A: I mean, I know about the first meeting, um, but the other one that you did, the NSA one, which we {pause} hadn't done cuz we weren't running recognition on it, because the non - native speaker {disfmarker}"
+  },
+  {
+    "text": "Postdoc C: Mm - hmm."
+  },
+  {
+    "text": "PhD A: there were five non - native speakers."
+  },
+  {
+    "text": "Postdoc C: Mm - hmm. I see. Mm - hmm."
+  },
+  {
+    "text": "PhD A: But, it would be useful for the {disfmarker} to see what we get {pause} with that one. So."
+  },
+  {
+    "text": "Postdoc C: Great. OK. It's, uh, two thousand eleven twenty - one one thousand."
+  },
+  {
+    "text": "PhD A: Yeah, three. Right. So {disfmarker}"
+  },
+  {
+    "text": "Postdoc C: Great. I sent email when I finished the {disfmarker} that one."
+  },
+  {
+    "text": "PhD A: N S A three, I think."
+  },
+  {
+    "text": "Postdoc C: That was sort of son Yeah, that's right. That's right. That's much simpler."
+  },
+  {
+    "text": "PhD A: I don't know what they said but I know the number."
+  },
+  {
+    "text": "Professor B: Th - that part's definitely gonna confuse somebody who looks at these later."
+  },
+  {
+    "text": "PhD F: Right."
+  },
+  {
+    "text": "Professor B: I mean, this is {disfmarker} we we're recording secret NSA meetings?"
+  },
+  {
+    "text": "PhD F: Um. Not the {disfmarker}"
+  },
+  {
+    "text": "Professor B: I mean, it's {disfmarker}"
+  },
+  {
+    "text": "PhD F: Yeah."
+  },
+  {
+    "text": "Postdoc C: Yeah. Not that NSA."
+  },
+  {
+    "text": "PhD F: Uh. The {disfmarker} th the {disfmarker}"
+  },
+  {
+    "text": "PhD A: They are hard to understand."
+  },
+  {
+    "text": "Professor B: It's network services and applications."
+  },
+  {
+    "text": "PhD F: Wait."
+  },
+  {
+    "text": "PhD A: They're very, uh, out there."
+  },
+  {
+    "text": "PhD F: The {disfmarker}"
+  },
+  {
+    "text": "PhD A: I have no idea what they're talking about."
+  },
+  {
+    "text": "Professor B: Yeah."
+  },
+  {
+    "text": "PhD F: The, um {disfmarker} th the other good thing about the alignments is that, um, it's not always the machine's fault if it doesn't work. So, you can actually find, um,"
+  },
+  {
+    "text": "PhD A: It's the person's fault."
+  },
+  {
+    "text": "PhD F: problem {disfmarker} uh, proble"
+  },
+  {
+    "text": "PhD A: It's Morgan's fault."
+  },
+  {
+    "text": "PhD F: You can find {disfmarker}"
+  },
+  {
+    "text": "Professor B: It's always Morgan's fault."
+  },
+  {
+    "text": "PhD F: You can find, uh, problems with {disfmarker} with the transcripts, um, you know,"
+  },
+  {
+    "text": "Grad E: Oh."
+  },
+  {
+    "text": "PhD A: Yeah."
+  },
+  {
+    "text": "PhD F: and go back and fix them."
+  },
+  {
+    "text": "PhD A: Tha - There are some cases like where the {disfmarker} the wrong speaker {disfmarker} uh, these ca Not a lot, but where the {disfmarker} the wrong person {disfmarker} the {disfmarker} the speech is addre attached to the wrong speaker"
+  },
+  {
+    "text": "PhD F: But {disfmarker}"
+  },
+  {
+    "text": "PhD A: and you can tell that when you run it. Or at least you can get {pause} clues to it."
+  },
+  {
+    "text": "Postdoc C: Interesting."
+  },
+  {
+    "text": "PhD A: So these are from the early transcriptions that people did on the mixed signals, like what you have."
+  },
+  {
+    "text": "Postdoc C: I guess it does w Mm - hmm. It also raises the possibility of, um, using that kind of representation {disfmarker} I mean, I don't know, this'd be something we'd wanna check, {comment} but maybe using that representation for data entry and then displaying it on the channelized, uh, representation, cuz it {disfmarker} I think that the {disfmarker} I mean, my {disfmarker} my preference in terms of, like, looking at the data is to see it {pause} in this kind of musical score format."
+  },
+  {
+    "text": "PhD A: Mm - hmm."
+  },
+  {
+    "text": "Postdoc C: And also, s you know, Sue's preference as well."
+  },
+  {
+    "text": "PhD A: Yeah, if you can get it to {disfmarker}"
+  },
+  {
+    "text": "Postdoc C: And {disfmarker} and {disfmarker} but, I mean, this {disfmarker} if this is a better interface for making these kinds of, uh, you know, lo clos local changes, then that'd be fine, too. I don't {disfmarker} I have no idea. I think this is something that would need to be checked. Yeah."
+  },
+  {
+    "text": "Professor B: OK. Th - the other thing I had actually was, I {disfmarker} I didn't realize this till today, but, uh, this is, uh, Jose's last day."
+  },
+  {
+    "text": "Grad E: Yeah."
+  },
+  {
+    "text": "PhD H: Is my last {disfmarker} my last day."
+  },
+  {
+    "text": "PhD A: Oh!"
+  },
+  {
+    "text": "Postdoc C: Oh."
+  },
+  {
+    "text": "PhD F: Oh!"
+  },
+  {
+    "text": "Grad E: You're not gonna be here tomorrow?"
+  },
+  {
+    "text": "PhD H: My {disfmarker} {vocalsound} my last meeting {pause} about meetings."
+  },
+  {
+    "text": "Grad E: Oh, that's right. Tomorrow {disfmarker}"
+  },
+  {
+    "text": "PhD H: Yeah."
+  },
+  {
+    "text": "PhD D: The last meeting meeting?"
+  },
+  {
+    "text": "PhD H: Because, eh, I leave, eh, the next Sunday."
+  },
+  {
+    "text": "Grad E: It's off."
+  },
+  {
+    "text": "PhD A: Oh."
+  },
+  {
+    "text": "PhD F: Mm - hmm."
+  },
+  {
+    "text": "PhD H: I will come back to home {disfmarker} to Spain."
+  },
+  {
+    "text": "Professor B: Yeah."
+  },
+  {
+    "text": "PhD A: Oh."
+  },
+  {
+    "text": "Professor B: I d so I {disfmarker} I jus"
+  },
+  {
+    "text": "PhD F: Mm - hmm."
+  },
+  {
+    "text": "PhD H: And I {disfmarker} I would like to {disfmarker} to {disfmarker} to say thank you very much, eh, to all people {pause} in the group and at ICSI,"
+  },
+  {
+    "text": "PhD F: Mm - hmm."
+  },
+  {
+    "text": "Grad E: Yeah. It was good having you."
+  },
+  {
+    "text": "PhD F: Mmm."
+  },
+  {
+    "text": "PhD A: Yeah."
+  },
+  {
+    "text": "PhD H: because I {disfmarker} I enjoyed @ @ very much,"
+  },
+  {
+    "text": "PhD F: Mmm."
+  },
+  {
+    "text": "PhD H: uh. And I'm sorry by the result of overlapping, because, eh, {vocalsound} I haven't good results, eh, yet but, eh, {vocalsound} I {disfmarker} {vocalsound} I pretend {comment} to {disfmarker} to continuing out to Spain, eh, during the {disfmarker} the following months,"
+  },
+  {
+    "text": "Professor B: Uh - huh."
+  },
+  {
+    "text": "PhD H: eh, because I have, eh, another ideas but, eh, I haven't enough time to {disfmarker} to {disfmarker} {vocalsound} with six months it's not enough to {disfmarker} {vocalsound} to {disfmarker} to research,"
+  },
+  {
+    "text": "Grad E: Yep."
+  },
+  {
+    "text": "Professor B: Yeah."
+  },
+  {
+    "text": "PhD H: eh, and e i I mean, if, eh, the topic is, eh, so difficult, uh, in my opinion, there isn't {disfmarker}"
+  },
+  {
+    "text": "Professor B: Yeah. Maybe somebody else will come along and will be, uh, interested in working on it and could start off from where you are also, you know. They'd make use of {disfmarker} of what you've done."
+  },
+  {
+    "text": "PhD H: Yeah."
+  },
+  {
+    "text": "Professor B: Yeah."
+  },
+  {
+    "text": "PhD H: Yeah. But, eh, I {disfmarker} I will try to recommend, eh, at, eh, {vocalsound} the Spanish government but, eh, the following @ @ scholarship, eh, eh, {vocalsound} eh, will be here {pause} more time, because eh, i in my opinion is {disfmarker} is better, {vocalsound} eh, for us {pause} to {disfmarker} to spend more time here and to work more time i i in a topic."
+  },
+  {
+    "text": "Professor B: Yeah, it's a very short time."
+  },
+  {
+    "text": "PhD H: No? But, uh {disfmarker}"
+  },
+  {
+    "text": "Professor B: Yeah. Yeah."
+  },
+  {
+    "text": "Grad E: Yeah, six months is hard."
+  },
+  {
+    "text": "PhD H: Yeah. It is."
+  },
+  {
+    "text": "Grad E: I think a year is a lot better."
+  },
+  {
+    "text": "PhD H: Yeah."
+  },
+  {
+    "text": "Professor B: Yeah."
+  },
+  {
+    "text": "PhD H: It's difficult. You {disfmarker} e you have, eh {disfmarker} you are lucky, and you {disfmarker} you find a solution {comment} in {disfmarker} in {disfmarker} in some few tim uh, months, eh? OK. But, eh, I think it's not, eh, common. But, eh, anyway, thank you. Thank you very much. Eh, I {disfmarker} I bring the chocolate, eh, to {disfmarker} {vocalsound} {vocalsound} to tear, uh, with {disfmarker} with you,"
+  },
+  {
+    "text": "PhD A: Oh."
+  },
+  {
+    "text": "Postdoc C: Ah."
+  },
+  {
+    "text": "PhD F: Mmm."
+  },
+  {
+    "text": "Postdoc C: Nice."
+  },
+  {
+    "text": "PhD H: uh. I {disfmarker} I hope if you need, eh, something, eh, from us in the future, I {disfmarker} I will be at Spain, {vocalsound} to you help, uh."
+  },
+  {
+    "text": "Professor B: Well."
+  },
+  {
+    "text": "Grad E: Great."
+  },
+  {
+    "text": "Postdoc C: Great."
+  },
+  {
+    "text": "PhD A: Right."
+  },
+  {
+    "text": "Professor B: Thank you, Jose."
+  },
+  {
+    "text": "Postdoc C: Thank you."
+  },
+  {
+    "text": "PhD H: And, thank you very much."
+  },
+  {
+    "text": "PhD F: Have a good trip."
+  },
+  {
+    "text": "Professor B: Yeah."
+  },
+  {
+    "text": "Postdoc C: Yeah."
+  },
+  {
+    "text": "PhD F: Keep in touch."
+  },
+  {
+    "text": "PhD H: Thank you."
+  },
+  {
+    "text": "Professor B: Yeah. OK. I guess, uh, unless somebody has something else, we'll read {disfmarker} read our digits"
+  },
+  {
+    "text": "Grad E: Digits?"
+  },
+  {
+    "text": "Professor B: and we'll get our {disfmarker}"
+  },
+  {
+    "text": "PhD D: Uh."
+  },
+  {
+    "text": "Professor B: get our last bit of, uh, Jose's {disfmarker} Jose {disfmarker} Jose's digit {disfmarker}"
+  },
+  {
+    "text": "PhD D: Oops."
+  },
+  {
+    "text": "Grad E: Are we gonna do them simultaneously or {disfmarker}?"
+  },
+  {
+    "text": "PhD H: You {disfmarker} eh {disfmarker}"
+  },
+  {
+    "text": "Professor B: Uh, I'm sorry?"
+  },
+  {
+    "text": "PhD H: Ye - ye you prefer, eh, to eat, eh, chocolate, eh, at the coffee break, eh, at the {disfmarker}? {vocalsound} Or you prefer now, before after {disfmarker}?"
+  },
+  {
+    "text": "Postdoc C: Well, we have a time {disfmarker}"
+  },
+  {
+    "text": "PhD F: No, we prefer to keep it for ourselves."
+  },
+  {
+    "text": "PhD D: During {disfmarker}"
+  },
+  {
+    "text": "Postdoc C: Well, we have a s a time {disfmarker} time constraint."
+  },
+  {
+    "text": "PhD F: Yeah, yeah."
+  },
+  {
+    "text": "PhD D: during digits."
+  },
+  {
+    "text": "Professor B: So keep it away from that end of the table."
+  },
+  {
+    "text": "Postdoc C: Yeah."
+  },
+  {
+    "text": "PhD F: Yeah."
+  },
+  {
+    "text": "PhD H: Yeah."
+  },
+  {
+    "text": "PhD A: Why is it that I can read your mind?"
+  },
+  {
+    "text": "Postdoc C: Yeah."
+  },
+  {
+    "text": "Grad E: Well, we've gotta wait until after di after we take the mikes off."
+  },
+  {
+    "text": "PhD D: No, no."
+  },
+  {
+    "text": "Grad E: So are we gonna do digits simultaneously"
+  },
+  {
+    "text": "PhD A: You {disfmarker} This is our reward if we {pause} do our digi"
+  },
+  {
+    "text": "Professor B: Well? Yeah."
+  },
+  {
+    "text": "Postdoc C: OK."
+  },
+  {
+    "text": "PhD D: Yeah."
+  },
+  {
+    "text": "Grad E: or what?"
+  },
+  {
+    "text": "PhD D: Simultaneous digit chocolate task."
+  },
+  {
+    "text": "PhD H: I {disfmarker} I think, eh, it's enough, eh, for more peopl for more people {pause} after."
+  },
+  {
+    "text": "Professor B: We're gonna {disfmarker} we're gonna do digits at the same {disfmarker}"
+  },
+  {
+    "text": "PhD A: Oh."
+  },
+  {
+    "text": "PhD F: Mmm!"
+  },
+  {
+    "text": "Postdoc C: That's nice."
+  },
+  {
+    "text": "PhD H: But, eh {disfmarker}"
+  },
+  {
+    "text": "PhD F: Mm - hmm."
+  },
+  {
+    "text": "PhD A: Oh, thanks, Jose."
+  },
+  {
+    "text": "Professor B: Um."
+  },
+  {
+    "text": "Postdoc C: Wow."
+  },
+  {
+    "text": "PhD H: To Andreas, the idea is {disfmarker} is good. {vocalsound} s To eat here."
+  },
+  {
+    "text": "Professor B: Well {disfmarker}"
+  },
+  {
+    "text": "PhD F: Mmm."
+  },
+  {
+    "text": "Postdoc C: Wow. Very nice."
+  },
+  {
+    "text": "PhD F: Oh."
+  },
+  {
+    "text": "PhD A: Oh, wow."
+  },
+  {
+    "text": "Professor B: Tha - that's {disfmarker} that looks great."
+  },
+  {
+    "text": "PhD F: Oh, yeah. Th - it doesn't {disfmarker} it won't leave this room."
+  },
+  {
+    "text": "Professor B: Alright, so in the interest of getting to the {disfmarker}"
+  },
+  {
+    "text": "PhD A: We could do digits while other people eat."
+  },
+  {
+    "text": "PhD D: Yeah."
+  },
+  {
+    "text": "PhD A: So it's background crunching."
+  },
+  {
+    "text": "PhD D: Yeah."
+  },
+  {
+    "text": "PhD H: Yeah."
+  },
+  {
+    "text": "PhD F: Mmm."
+  },
+  {
+    "text": "PhD A: We don't have background chewing."
+  },
+  {
+    "text": "Postdoc C: Nice."
+  },
+  {
+    "text": "PhD H: Is, eh, a {disfmarker} another acoustic event."
+  },
+  {
+    "text": "PhD D: Background crunch. Yeah."
+  },
+  {
+    "text": "PhD A: No, we don't have any data with background eating."
+  },
+  {
+    "text": "PhD F: Mmm."
+  },
+  {
+    "text": "PhD D: Yeah."
+  },
+  {
+    "text": "PhD A: I'm serious. You"
+  },
+  {
+    "text": "Professor B: She's {disfmarker} she's serious."
+  },
+  {
+    "text": "PhD A: I am serious."
+  },
+  {
+    "text": "Grad E: It's just the rest of the digits {disfmarker} the rest of the digits are very clean,"
+  },
+  {
+    "text": "Professor B: She is serious."
+  },
+  {
+    "text": "PhD F: Mmm."
+  },
+  {
+    "text": "PhD A: Well {disfmarker}?"
+  },
+  {
+    "text": "PhD H: Are you {disfmarker}? Oh, they're clean."
+  },
+  {
+    "text": "PhD D: Yeah!"
+  },
+  {
+    "text": "Grad E: um, without a lot of background noise,"
+  },
+  {
+    "text": "PhD A: And it {disfmarker} You have to write down, like, while y what you're {disfmarker} what ch chocolate you're eating"
+  },
+  {
+    "text": "Grad E: so I'm just not sure {disfmarker}"
+  },
+  {
+    "text": "PhD A: cuz they might make different sounds, like n nuts {disfmarker} chocolate with nuts, chocolate without nuts."
+  },
+  {
+    "text": "Postdoc C: Oh."
+  },
+  {
+    "text": "Professor B: Um {disfmarker}"
+  },
+  {
+    "text": "PhD D: Crunchy frogs."
+  },
+  {
+    "text": "PhD F: Chocolate adaptation."
+  },
+  {
+    "text": "Professor B: Actually {disfmarker} {vocalsound} actually kind of careful cuz I have a strong allergy to nuts, so I have to sort of figure out one without th"
+  },
+  {
+    "text": "PhD A: That w Oh, yeah, they {disfmarker} they might."
+  },
+  {
+    "text": "Professor B: It's hard to {disfmarker} hard to say."
+  },
+  {
+    "text": "PhD A: Maybe those? They're so {disfmarker} I don't know."
+  },
+  {
+    "text": "Professor B: I don't know. Um {disfmarker}"
+  },
+  {
+    "text": "PhD A: This is {disfmarker} You know, this is a different kind of speech,"
+  },
+  {
+    "text": "Professor B: Well {disfmarker}"
+  },
+  {
+    "text": "PhD H: Take {disfmarker} take several."
+  },
+  {
+    "text": "PhD A: looking at chocolates, deciding {disfmarker}"
+  },
+  {
+    "text": "PhD F: Mmm."
+  },
+  {
+    "text": "PhD A: you know, it's another style."
+  },
+  {
+    "text": "Professor B: Yeah. I may {disfmarker} I may hold off."
+  },
+  {
+    "text": "PhD F: Mmm."
+  },
+  {
+    "text": "Professor B: But if I was {disfmarker} eh, but maybe I'll get some later. Thanks."
+  },
+  {
+    "text": "PhD F: Mmm."
+  },
+  {
+    "text": "Professor B: Well {disfmarker} well, why don't we {disfmarker}? He {disfmarker} he's worried about a ticket. Why don't we do a simultaneous one?"
+  },
+  {
+    "text": "PhD A: OK."
+  },
+  {
+    "text": "Professor B: Simultaneous one?"
+  },
+  {
+    "text": "Postdoc C: OK."
+  },
+  {
+    "text": "Grad E: OK."
+  },
+  {
+    "text": "PhD F: Mmm."
+  },
+  {
+    "text": "PhD A: And you laughed at me, too, f the first time I said that."
+  },
+  {
+    "text": "Professor B: OK."
+  },
+  {
+    "text": "Grad E: Remember to read the transcript number, please."
+  },
+  {
+    "text": "PhD F: Right."
+  },
+  {
+    "text": "PhD H: OK."
+  },
+  {
+    "text": "Professor B: I have to what?"
+  },
+  {
+    "text": "PhD D: Oops."
+  },
+  {
+    "text": "PhD H: Yeah."
+  },
+  {
+    "text": "PhD A: You laughed at me, too, the first time I sa said {disfmarker}"
+  },
+  {
+    "text": "Professor B: I did,"
+  },
+  {
+    "text": "PhD A: You really shouldn't, uh, te"
+  },
+  {
+    "text": "Professor B: and now I love it so much."
+  },
+  {
+    "text": "Grad E: OK, everyone ready?"
+  },
+  {
+    "text": "PhD A: You have to sort of, um {disfmarker} Jose, if you haven't done this, you have to plug your ears while you're t talking"
+  },
+  {
+    "text": "Professor B: W wait {disfmarker} wait a minute {disfmarker} wait a minute. W we want {disfmarker} we want {disfmarker}"
+  },
+  {
+    "text": "PhD A: so that you don't get confused, I guess."
+  },
+  {
+    "text": "Professor B: we want it synchronized."
+  },
+  {
+    "text": "PhD A: Yeah. Oh, you've done this one before?"
+  },
+  {
+    "text": "Postdoc C: Hey, you've done this before. Haven't you?"
+  },
+  {
+    "text": "PhD H: Yeah."
+  },
+  {
+    "text": "PhD D: That's {disfmarker}"
+  },
+  {
+    "text": "PhD A: Together?"
+  },
+  {
+    "text": "Postdoc C: You've read {pause} digits together with us, haven't you {disfmarker} I mean, at the same time?"
+  },
+  {
+    "text": "PhD A: I'm not {disfmarker} we {disfmarker} we {disfmarker} Oh, and you haven't done this either."
+  },
+  {
+    "text": "Professor B: OK."
+  },
+  {
+    "text": "Postdoc C: Oh, you haven't!"
+  },
+  {
+    "text": "PhD H: No."
+  },
+  {
+    "text": "Postdoc C: Oh, OK."
+  },
+  {
+    "text": "PhD D: Oh, yeah."
+  },
+  {
+    "text": "PhD A: I the first time is {pause} traumatic,"
+  },
+  {
+    "text": "Professor B: We"
+  },
+  {
+    "text": "PhD A: but {disfmarker}"
+  },
+  {
+    "text": "Professor B: Y {vocalsound} Yeah, bu"
+  },
+  {
+    "text": "Postdoc C: Oh, and the groupings are important,"
+  },
+  {
+    "text": "PhD H: Mmm."
+  },
+  {
+    "text": "Postdoc C: so yo you're supposed to pause between the groupings."
+  },
+  {
+    "text": "PhD H: The grouping."
+  },
+  {
+    "text": "Professor B: Yeah."
+  },
+  {
+    "text": "PhD H: Yeah."
+  },
+  {
+    "text": "Professor B: OK. So, uh {disfmarker}"
+  },
+  {
+    "text": "PhD F: You mean that the {disfmarker} the grouping is supposed to be synchronized?"
+  },
+  {
+    "text": "Professor B: No, no."
+  },
+  {
+    "text": "Postdoc C: No."
+  },
+  {
+    "text": "Grad E: Yeah, sure."
+  },
+  {
+    "text": "PhD F: No?"
+  },
+  {
+    "text": "PhD A: That'd be good."
+  },
+  {
+    "text": "Professor B: Synchronized digits."
+  },
+  {
+    "text": "Postdoc C: No."
+  },
+  {
+    "text": "PhD F: No?"
+  },
+  {
+    "text": "PhD A: We - we'll give everybody the same sheet"
+  },
+  {
+    "text": "PhD F: It's like a {disfmarker} like a Greek {disfmarker} like a Greek choir?"
+  },
+  {
+    "text": "PhD A: but they say different {disfmarker}"
+  },
+  {
+    "text": "PhD F: You know?"
+  },
+  {
+    "text": "Professor B: Yes."
+  },
+  {
+    "text": "Grad E: Hey, what a good idea."
+  },
+  {
+    "text": "PhD F: Like {disfmarker}"
+  },
+  {
+    "text": "Grad E: We could do the same sheet for everyone."
+  },
+  {
+    "text": "PhD F: Yeah."
+  },
+  {
+    "text": "Grad E: Have them all read them at once."
+  },
+  {
+    "text": "PhD A: Well, different digits"
+  },
+  {
+    "text": "PhD D: Eh {disfmarker}"
+  },
+  {
+    "text": "PhD A: but same groupings."
+  },
+  {
+    "text": "Grad E: Or {disfmarker} or just same digits."
+  },
+  {
+    "text": "PhD A: So they would all be {disfmarker} Yeah."
+  },
+  {
+    "text": "Postdoc C: Yeah. That'd be good."
+  },
+  {
+    "text": "Grad E: See if anyone notices."
+  },
+  {
+    "text": "Professor B: There's so many possibilities."
+  },
+  {
+    "text": "Postdoc C: And then {disfmarker} then we can sing them next time."
+  },
+  {
+    "text": "Professor B: Uh. OK, why don't we go? Uh, one two three {disfmarker} Go!"
+  },
+  {
+    "text": "Postdoc C: OK. Mmm!"
+  },
+  {
+    "text": "Professor B: And Andreas has the last word."
+  },
+  {
+    "text": "Grad E: Did you read it twice or what?"
+  },
+  {
+    "text": "PhD A: He's try No, he's trying to get good recognition performance."
+  },
+  {
+    "text": "Postdoc C: He had the h"
+  },
+  {
+    "text": "PhD H: Yeah."
+  },
+  {
+    "text": "Postdoc C: He had the {disfmarker} the long form."
+  },
+  {
+    "text": "PhD H: Yeah."
+  },
+  {
+    "text": "Grad E: And we're off."
+  },
+  {
+    "text": "PhD F: No."
+  }
+]

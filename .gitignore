@@ -1,0 +1,70 @@
+# Environment
+.env
+demo_key.txt
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.egg-info/
+dist/
+build/
+.eggs/
+*.egg
+venv/
+env/
+.venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Generated outputs (runtime artifacts)
+outputs/
+summary_*.md
+summary_*.pdf
+temp_*.json
+mock_db.json
+
+# Logs
+logs/
+*.log
+
+# Data (large/sensitive files)
+data/embeddings/
+data/interim/
+data/multilingual_150/
+data/stress_test_50/
+data/synthetic/
+data/processed/
+*.bin
+*.pkl
+*.jsonl
+
+# Model weights (large binary files)
+models/model_registry/
+models/saved/
+models/current/
+models/history.json
+models/learned_keywords.json
+models/speaker_roles.json
+models/temp_backup/
+models/*.pkl
+models/*.pt
+
+# Debug / scratch files
+blob_from_db.txt
+db_check_out.txt
+decrypted_from_db.pdf
+friend_payload.bin
+labeled_raw_*.json
+labeled_raw_*.json.bin
+repetition_dataset.json
+
+# IDE
+.vscode/
+.idea/

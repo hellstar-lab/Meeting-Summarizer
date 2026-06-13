@@ -1,0 +1,185 @@
+# =========================================================
+# Meeting Summarizer Configuration (POWER OPTIMIZED v1.1)
+# Target: Apple M4 MacBook | 16GB RAM | MPS Backend
+# =========================================================
+
+project:
+  name: "meeting-summarizer"
+  version: "1.1.0"
+  device: "mps"                 # Apple Metal Performance Shaders
+  deterministic: true           # Reproducible training & inference
+
+# ---------------------------------------------------------
+# PATHS
+# ---------------------------------------------------------
+paths:
+  raw_data: "data/raw"
+  processed_data: "data/processed"
+  embeddings_cache: "data/embeddings"
+  models_dir: "models/saved"
+  output_dir: "outputs"
+  logs_dir: "logs"
+
+# ---------------------------------------------------------
+# DATA SETTINGS
+# ---------------------------------------------------------
+data:
+  cumulative_text: true         # Google Meet cumulative captions
+
+  # Sentence filtering
+  min_sentence_length: 8        # Capture short decisions
+  max_sentence_length: 80       # Reduce noise & memory
+
+  # Text preprocessing
+  remove_filler_words: true
+  filler_words:
+    - "um"
+    - "uh"
+    - "like"
+    - "you know"
+    - "actually"
+    - "basically"
+    - "so"
+
+  normalize_speakers: true
+
+  # Utterance merging
+  merge_short_utterances: true
+  merge_threshold_seconds: 3.0
+
+  # Dataset split
+  val_split: 0.15
+  random_seed: 42
+
+# ---------------------------------------------------------
+# MODEL CONFIGURATION
+# ---------------------------------------------------------
+model:
+  base_model: "distilbert-base-uncased"
+  max_seq_length: 384           # Sweet spot for Apple Silicon
+
+  hidden_dropout_prob: 0.1
+  attention_probs_dropout_prob: 0.1
+
+  # Classification head
+  classifier_hidden_dim: 384
+  num_labels: 1                 # Binary: include / exclude
+
+  # Memory + speed optimization
+  freeze_layers: 2              # Train deeper = better semantics
+  gradient_checkpointing: true
+
+# ---------------------------------------------------------
+# TRAINING CONFIGURATION
+# ---------------------------------------------------------
+training:
+  # Optimizer
+  learning_rate: 3e-5
+  weight_decay: 0.01
+  adam_epsilon: 1e-8
+  max_grad_norm: 1.0
+
+  # Scheduler
+  lr_scheduler_type: "cosine"
+  warmup_ratio: 0.1
+
+  # Epochs
+  num_train_epochs: 4
+
+  # Batch strategy (Effective batch = 18)
+  per_device_train_batch_size: 6
+  per_device_eval_batch_size: 8
+  gradient_accumulation_steps: 3
+
+  # MPS precision
+  use_amp: false                # AMP unstable on MPS
+
+  # Checkpoints & logging
+  save_steps: 200
+  eval_steps: 100
+  logging_steps: 10
+  save_total_limit: 3
+
+  # Early stopping
+  early_stopping_patience: 3
+  early_stopping_threshold: 0.001
+
+# ---------------------------------------------------------
+# HEURISTIC LABEL GENERATION (BIG BRAIN 🧠)
+# ---------------------------------------------------------
+heuristics:
+  methods:
+    - "lead_bias"
+    - "tfidf"
+    - "textrank"
+    - "position"
+    - "speaker_entropy"
+    - "keyword_density"
+
+  # Method weights
+  lead_bias_weight: 0.20
+  tfidf_weight: 0.30
+  textrank_weight: 0.30
+  position_weight: 0.10
+  speaker_entropy_weight: 0.05
+  keyword_density_weight: 0.05
+
+  # Sentence selection
+  compression_ratio: 0.10       # 10% summary
+  min_sentences: 3
+  max_sentences: 50
+
+  # Lead bias tuning
+  lead_sentences: 3
+  lead_boost_factor: 1.5
+
+# ---------------------------------------------------------
+# INFERENCE CONFIGURATION
+# ---------------------------------------------------------
+inference:
+  max_latency_seconds: 10
+  batch_size: 24
+
+  # Output formatting
+  reorder_chronologically: true
+  add_timestamps: true
+  include_speakers: true
+
+  # Long meeting handling
+  chunk_sentences: 80
+  overlap_sentences: 8
+
+# ---------------------------------------------------------
+# EVALUATION
+# ---------------------------------------------------------
+evaluation:
+  compute_rouge: true
+  rouge_types:
+    - "rouge1"
+    - "rouge2"
+    - "rougeL"
+
+  rating_scale: 5
+  rating_criteria:
+    - "Coverage: captures key points"
+    - "Coherence: logical flow"
+    - "Conciseness: 10% length"
+    - "Accuracy: factual correctness"
+
+# ---------------------------------------------------------
+# HARDWARE (M4 OPTIMIZED)
+# ---------------------------------------------------------
+hardware:
+  total_ram_gb: 16
+  target_gpu_memory_gb: 7
+  num_workers: 2
+  pin_memory: false
+
+# ---------------------------------------------------------
+# LOGGING
+# ---------------------------------------------------------
+logging:
+  level: "INFO"
+  format: "%(asctime)s - %(name)s - %(levelname)s - %(message)s"
+  log_to_file: true
+  tensorboard: true

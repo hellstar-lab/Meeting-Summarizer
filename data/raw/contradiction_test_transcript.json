@@ -1,0 +1,42 @@
+[
+    {
+        "id": 1,
+        "speaker": "System",
+        "text": "Meeting started at 10:00 AM. Participants: Alice, Bob."
+    },
+    {
+        "id": 2,
+        "speaker": "Alice",
+        "text": "The deadline for this project is tomorrow. We must deploy by end of day."
+    },
+    {
+        "id": 3,
+        "speaker": "Bob",
+        "text": "I agree. In the future, we are planning to add several new features after this release."
+    },
+    {
+        "id": 4,
+        "speaker": "Alice",
+        "text": "The model is completely based on offline processing. No internet required."
+    },
+    {
+        "id": 5,
+        "speaker": "Bob",
+        "text": "Actually, this model is completely based on online API calls. It needs constant connectivity."
+    },
+    {
+        "id": 6,
+        "speaker": "Alice",
+        "text": "The budget is fixed at $50,000. We cannot exceed this amount."
+    },
+    {
+        "id": 7,
+        "speaker": "Bob",
+        "text": "We might need to increase the budget to $75,000 for the new requirements."
+    },
+    {
+        "id": 8,
+        "speaker": "Alice",
+        "text": "Final decision: We will launch on October 15th."
+    }
+]

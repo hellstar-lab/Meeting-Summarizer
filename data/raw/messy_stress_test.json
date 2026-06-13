@@ -1,0 +1,3002 @@
+[
+  {
+    "speaker": "Eve",
+    "text": "actually sure actually right um right sort of um uh sure like right I mean",
+    "timestamp": 1767860000000
+  },
+  {
+    "speaker": "David",
+    "text": "um we need to talk about the Why the wifi is so slow basically because the throughput bottleneck is just terrible you know? it's just bad",
+    "timestamp": 1767860004452
+  },
+  {
+    "speaker": "David",
+    "text": "I mean uh right right yeah okay",
+    "timestamp": 1767860007315
+  },
+  {
+    "speaker": "Bob",
+    "text": "uh um we need to talk about the The holiday party budget like because the throughput bottleneck is just not working you know? it's just terrible",
+    "timestamp": 1767860011519
+  },
+  {
+    "speaker": "Eve",
+    "text": "like like we need to talk about the The holiday party budget like because the AWS Lambda cold starts is just terrible you know? it's just terrible",
+    "timestamp": 1767860012824
+  },
+  {
+    "speaker": "David",
+    "text": "um sort of literally right Sorry to interrupt but",
+    "timestamp": 1767860016004
+  },
+  {
+    "speaker": "Bob",
+    "text": "basically actually we need to talk about the Changing the coffee machine vendor you know because the garbage collection pauses is just failing you know? it's just terrible",
+    "timestamp": 1767860019865
+  },
+  {
+    "speaker": "Alice",
+    "text": "sure uh yeah you know like you know actually basically I mean Can you repeat that?",
+    "timestamp": 1767860023275
+  },
+  {
+    "speaker": "David",
+    "text": "uh uh sort of okay I mean sure basically kind of you know literally right actually um actually like Wait, hang on",
+    "timestamp": 1767860028230
+  },
+  {
+    "speaker": "Eve",
+    "text": "you know um basically right literally right I guess kind of Wait, hang on",
+    "timestamp": 1767860031882
+  },
+  {
+    "speaker": "Eve",
+    "text": "right kind of basically okay sort of I mean sure sure I guess I guess yeah I guess literally",
+    "timestamp": 1767860034312
+  },
+  {
+    "speaker": "Unknown Speaker",
+    "text": "actually kind of right literally sure sure like um sure right I guess um yeah actually right",
+    "timestamp": 1767860038823
+  },
+  {
+    "speaker": "Eve",
+    "text": "literally we need to talk about the Why the wifi is so slow like because the garbage collection pauses is just terrible you know? it's just bad",
+    "timestamp": 1767860042678
+  },
+  {
+    "speaker": "David",
+    "text": "uh kind of we need to talk about the Q4 server migration kind of because the throughput bottleneck is just terrible you know? it's just bad",
+    "timestamp": 1767860044489
+  },
+  {
+    "speaker": "Charlie",
+    "text": "actually we need to talk about the  fixing the login bug on iOS like because the PostgreSQL indexing is just not working you know? it's just bad",
+    "timestamp": 1767860048648
+  },
+  {
+    "speaker": "Eve",
+    "text": "yeah right actually kind of",
+    "timestamp": 1767860050664
+  },
+  {
+    "speaker": "Alice",
+    "text": "sure basically actually",
+    "timestamp": 1767860055559
+  },
+  {
+    "speaker": "Bob",
+    "text": "sure right uh I guess kind of I guess",
+    "timestamp": 1767860060447
+  },
+  {
+    "speaker": "Charlie",
+    "text": "like you know we need to talk about the Kubernetes cluster resizing I mean because the throughput bottleneck is just not working you know? it's just terrible",
+    "timestamp": 1767860061787
+  },
+  {
+    "speaker": "Eve",
+    "text": "sort of uh right sure uh I mean I guess like uh I mean okay basically you know Sorry to interrupt but",
+    "timestamp": 1767860066562
+  },
+  {
+    "speaker": "Charlie",
+    "text": "um literally we need to talk about the Why the wifi is so slow kind of because the PostgreSQL indexing is just terrible you know? it's just terrible",
+    "timestamp": 1767860068361
+  },
+  {
+    "speaker": "Bob",
+    "text": "sort of basically okay um right sure I guess",
+    "timestamp": 1767860071027
+  },
+  {
+    "speaker": "David",
+    "text": "okay basically yeah like literally sure I guess I guess sort of kind of I guess like yeah",
+    "timestamp": 1767860074224
+  },
+  {
+    "speaker": "Unknown Speaker",
+    "text": "um we need to talk about the The holiday party budget basically because the AWS Lambda cold starts is just not working you know? it's just bad",
+    "timestamp": 1767860076838
+  },
+  {
+    "speaker": "Bob",
+    "text": "uh I guess yeah literally I mean sort of I guess I guess sort of",
+    "timestamp": 1767860078768
+  },
+  {
+    "speaker": "Alice",
+    "text": "okay sort of like sort of sure yeah okay um uh right",
+    "timestamp": 1767860082629
+  },
+  {
+    "speaker": "Eve",
+    "text": "sort of right um",
+    "timestamp": 1767860086715
+  },
+  {
+    "speaker": "Charlie",
+    "text": "kind of basically we need to talk about the Changing the coffee machine vendor like because the concurrent connections is just not working you know? it's just terrible",
+    "timestamp": 1767860089058
+  },
+  {
+    "speaker": "Unknown Speaker",
+    "text": "kind of we need to talk about the  fixing the login bug on iOS actually because the concurrent connections is just failing you know? it's just terrible",
+    "timestamp": 1767860090773
+  },
+  {
+    "speaker": "Bob",
+    "text": "literally uh we need to talk about the Kubernetes cluster resizing kind of because the react native bridge is just not working you know? it's just terrible",
+    "timestamp": 1767860092639
+  },
+  {
+    "speaker": "Eve",
+    "text": "uh basically you know right right kind of uh I mean um sure right uh sure basically",
+    "timestamp": 1767860095014
+  },
+  {
+    "speaker": "Eve",
+    "text": "um you know sort of we need to talk about the Kubernetes cluster resizing um because the microservices architecture is just not working you know? it's just terrible",
+    "timestamp": 1767860099670
+  },
+  {
+    "speaker": "Charlie",
+    "text": "like actually we need to talk about the The holiday party budget uh because the latency spikes is just bad you know? it's just bad",
+    "timestamp": 1767860103881
+  },
+  {
+    "speaker": "Charlie",
+    "text": "I guess yeah I guess basically sure like kind of sure literally sort of",
+    "timestamp": 1767860107234
+  },
+  {
+    "speaker": "Eve",
+    "text": "yeah you know uh kind of uh yeah sort of okay literally uh sure you know sure okay sort of",
+    "timestamp": 1767860110397
+  },
+  {
+    "speaker": "David",
+    "text": "sure right you know",
+    "timestamp": 1767860114592
+  },
+  {
+    "speaker": "Alice",
+    "text": "sort of sort of we need to talk about the  fixing the login bug on iOS uh because the AWS Lambda cold starts is just terrible you know? it's just terrible",
+    "timestamp": 1767860119323
+  },
+  {
+    "speaker": "Alice",
+    "text": "basically kind of like we need to talk about the Why the wifi is so slow literally because the concurrent connections is just failing you know? it's just terrible",
+    "timestamp": 1767860121911
+  },
+  {
+    "speaker": "Alice",
+    "text": "sort of kind of literally we need to talk about the  fixing the login bug on iOS I mean because the AWS Lambda cold starts is just bad you know? it's just bad",
+    "timestamp": 1767860123808
+  },
+  {
+    "speaker": "Unknown Speaker",
+    "text": "you know you know we need to talk about the  fixing the login bug on iOS sort of because the PostgreSQL indexing is just not working you know? it's just terrible",
+    "timestamp": 1767860125254
+  },
+  {
+    "speaker": "Eve",
+    "text": "sure literally okay okay uh sure basically basically kind of sure sure right",
+    "timestamp": 1767860129771
+  },
+  {
+    "speaker": "Eve",
+    "text": "sure okay right I mean I guess okay like like you know actually I guess right sure",
+    "timestamp": 1767860131522
+  },
+  {
+    "speaker": "Unknown Speaker",
+    "text": "sort of we need to talk about the Why the wifi is so slow you know because the garbage collection pauses is just failing you know? it's just terrible",
+    "timestamp": 1767860135867
+  },
+  {
+    "speaker": "David",
+    "text": "okay um right right basically yeah uh",
+    "timestamp": 1767860137400
+  },
+  {
+    "speaker": "Charlie",
+    "text": "sort of right basically uh like like sure you know",
+    "timestamp": 1767860140588
+  },
+  {
+    "speaker": "Unknown Speaker",
+    "text": "I mean literally like we need to talk about the Kubernetes cluster resizing basically because the concurrent connections is just failing you know? it's just bad",
+    "timestamp": 1767860144987
+  },
+  {
+    "speaker": "Charlie",
+    "text": "sort of sort of like",
+    "timestamp": 1767860148305
+  },
+  {
+    "speaker": "David",
+    "text": "yeah sort of okay sure uh sure like you know uh okay yeah I didn't catch that",
+    "timestamp": 1767860150182
+  },
+  {
+    "speaker": "Eve",
+    "text": "you know we need to talk about the Kubernetes cluster resizing actually because the latency spikes is just terrible you know? it's just bad",
+    "timestamp": 1767860152193
+  },
+  {
+    "speaker": "Alice",
+    "text": "like actually actually we need to talk about the Why the wifi is so slow I mean because the garbage collection pauses is just bad you know? it's just bad",
+    "timestamp": 1767860153803
+  },
+  {
+    "speaker": "Bob",
+    "text": "literally you know okay right sure right literally um okay I mean uh kind of I guess sort of like",
+    "timestamp": 1767860157920
+  },
+  {
+    "speaker": "Alice",
+    "text": "sort of basically kind of we need to talk about the Changing the coffee machine vendor you know because the react native bridge is just failing you know? it's just terrible",
+    "timestamp": 1767860159778
+  },
+  {
+    "speaker": "Charlie",
+    "text": "okay okay literally yeah like sure okay uh basically I guess I guess okay",
+    "timestamp": 1767860161847
+  },
+  {
+    "speaker": "Eve",
+    "text": "right kind of basically yeah I guess right you know you know basically right right literally sure uh I guess",
+    "timestamp": 1767860165532
+  },
+  {
+    "speaker": "David",
+    "text": "literally uh um we need to talk about the Changing the coffee machine vendor sort of because the throughput bottleneck is just bad you know? it's just bad",
+    "timestamp": 1767860167521
+  },
+  {
+    "speaker": "Alice",
+    "text": "like right I mean okay sure I guess",
+    "timestamp": 1767860168760
+  },
+  {
+    "speaker": "Eve",
+    "text": "right okay okay kind of like I guess yeah right you know sure right",
+    "timestamp": 1767860172264
+  },
+  {
+    "speaker": "Alice",
+    "text": "sort of basically we need to talk about the Changing the coffee machine vendor literally because the garbage collection pauses is just failing you know? it's just terrible",
+    "timestamp": 1767860176483
+  },
+  {
+    "speaker": "Alice",
+    "text": "basically basically uh we need to talk about the The holiday party budget actually because the AWS Lambda cold starts is just not working you know? it's just terrible",
+    "timestamp": 1767860180261
+  },
+  {
+    "speaker": "Charlie",
+    "text": "you know you know we need to talk about the Kubernetes cluster resizing um because the microservices architecture is just terrible you know? it's just terrible",
+    "timestamp": 1767860184101
+  },
+  {
+    "speaker": "Bob",
+    "text": "actually we need to talk about the The holiday party budget literally because the latency spikes is just not working you know? it's just bad",
+    "timestamp": 1767860185362
+  },
+  {
+    "speaker": "Eve",
+    "text": "like uh we need to talk about the Q4 server migration literally because the latency spikes is just bad you know? it's just bad",
+    "timestamp": 1767860189201
+  },
+  {
+    "speaker": "David",
+    "text": "you know you know we need to talk about the Why the wifi is so slow uh because the react native bridge is just not working you know? it's just terrible",
+    "timestamp": 1767860191380
+  },
+  {
+    "speaker": "David",
+    "text": "like we need to talk about the Why the wifi is so slow um because the garbage collection pauses is just terrible you know? it's just bad",
+    "timestamp": 1767860195001
+  },
+  {
+    "speaker": "David",
+    "text": "okay you know I guess basically like actually",
+    "timestamp": 1767860198156
+  },
+  {
+    "speaker": "Bob",
+    "text": "I mean sort of literally Wait, hang on",
+    "timestamp": 1767860201219
+  },
+  {
+    "speaker": "Bob",
+    "text": "kind of okay literally actually right okay okay yeah I didn't catch that",
+    "timestamp": 1767860203919
+  },
+  {
+    "speaker": "Bob",
+    "text": "okay literally yeah okay I didn't catch that",
+    "timestamp": 1767860206717
+  },
+  {
+    "speaker": "Unknown Speaker",
+    "text": "okay sure sort of",
+    "timestamp": 1767860207896
+  },
+  {
+    "speaker": "Charlie",
+    "text": "yeah you know like okay",
+    "timestamp": 1767860211772
+  },
+  {
+    "speaker": "David",
+    "text": "right I mean uh sure right sort of sure I guess yeah",
+    "timestamp": 1767860214529
+  },
+  {
+    "speaker": "Eve",
+    "text": "actually we need to talk about the Changing the coffee machine vendor literally because the garbage collection pauses is just terrible you know? it's just terrible",
+    "timestamp": 1767860215634
+  },
+  {
+    "speaker": "Unknown Speaker",
+    "text": "sort of yeah yeah basically you know right kind of",
+    "timestamp": 1767860216793
+  },
+  {
+    "speaker": "Unknown Speaker",
+    "text": "yeah literally I guess I mean yeah uh basically okay",
+    "timestamp": 1767860218076
+  },
+  {
+    "speaker": "Eve",
+    "text": "uh literally right",
+    "timestamp": 1767860220073
+  },
+  {
+    "speaker": "David",
+    "text": "you know we need to talk about the Changing the coffee machine vendor you know because the react native bridge is just bad you know? it's just bad",
+    "timestamp": 1767860223878
+  },
+  {
+    "speaker": "David",
+    "text": "actually literally I mean sure okay I mean",
+    "timestamp": 1767860226386
+  },
+  {
+    "speaker": "Eve",
+    "text": "you know sure kind of uh like sure",
+    "timestamp": 1767860227943
+  },
+  {
+    "speaker": "Eve",
+    "text": "okay yeah I guess I guess uh yeah right right Is my mic on?",
+    "timestamp": 1767860230740
+  },
+  {
+    "speaker": "Unknown Speaker",
+    "text": "actually okay you know yeah right literally",
+    "timestamp": 1767860232262
+  },
+  {
+    "speaker": "Charlie",
+    "text": "like right um basically yeah right right basically",
+    "timestamp": 1767860236904
+  },
+  {
+    "speaker": "Unknown Speaker",
+    "text": "literally um we need to talk about the The holiday party budget you know because the throughput bottleneck is just bad you know? it's just terrible",
+    "timestamp": 1767860239632
+  },
+  {
+    "speaker": "Alice",
+    "text": "sure like like basically literally okay literally",
+    "timestamp": 1767860243103
+  },
+  {
+    "speaker": "Eve",
+    "text": "kind of actually we need to talk about the Kubernetes cluster resizing basically because the AWS Lambda cold starts is just terrible you know? it's just bad",
+    "timestamp": 1767860244265
+  },
+  {
+    "speaker": "Alice",
+    "text": "I guess okay literally yeah like sure you know actually yeah kind of",
+    "timestamp": 1767860246725
+  },
+  {
+    "speaker": "David",
+    "text": "um right literally I guess",
+    "timestamp": 1767860250509
+  },
+  {
+    "speaker": "David",
+    "text": "I mean kind of actually we need to talk about the Changing the coffee machine vendor literally because the throughput bottleneck is just failing you know? it's just bad",
+    "timestamp": 1767860253925
+  },
+  {
+    "speaker": "David",
+    "text": "kind of I mean we need to talk about the The holiday party budget sort of because the microservices architecture is just not working you know? it's just terrible",
+    "timestamp": 1767860258795
+  },
+  {
+    "speaker": "David",
+    "text": "sure you know yeah I guess I mean",
+    "timestamp": 1767860260238
+  },
+  {
+    "speaker": "Charlie",
+    "text": "like yeah literally you know kind of I guess okay okay literally sort of actually right",
+    "timestamp": 1767860262440
+  },
+  {
+    "speaker": "Eve",
+    "text": "actually uh we need to talk about the Q4 server migration I mean because the concurrent connections is just terrible you know? it's just terrible",
+    "timestamp": 1767860267133
+  },
+  {
+    "speaker": "Bob",
+    "text": "sure right I mean kind of",
+    "timestamp": 1767860270585
+  },
+  {
+    "speaker": "Charlie",
+    "text": "sort of sort of we need to talk about the Changing the coffee machine vendor basically because the garbage collection pauses is just not working you know? it's just bad",
+    "timestamp": 1767860272521
+  },
+  {
+    "speaker": "Charlie",
+    "text": "you know sort of we need to talk about the Q4 server migration sort of because the throughput bottleneck is just failing you know? it's just terrible",
+    "timestamp": 1767860275929
+  },
+  {
+    "speaker": "Alice",
+    "text": "sort of right literally sort of yeah actually basically literally like yeah",
+    "timestamp": 1767860277047
+  },
+  {
+    "speaker": "Alice",
+    "text": "I mean sort of we need to talk about the Q4 server migration I mean because the microservices architecture is just failing you know? it's just bad",
+    "timestamp": 1767860279056
+  },
+  {
+    "speaker": "Unknown Speaker",
+    "text": "you know um literally okay right sort of okay okay yeah um I guess Can you repeat that?",
+    "timestamp": 1767860280698
+  },
+  {
+    "speaker": "Eve",
+    "text": "yeah you know kind of actually kind of like",
+    "timestamp": 1767860282393
+  },
+  {
+    "speaker": "Alice",
+    "text": "uh literally literally we need to talk about the Kubernetes cluster resizing um because the garbage collection pauses is just terrible you know? it's just bad",
+    "timestamp": 1767860287117
+  },
+  {
+    "speaker": "Alice",
+    "text": "uh I guess like I guess literally sure I mean you know literally right um actually yeah sort of I guess",
+    "timestamp": 1767860288146
+  },
+  {
+    "speaker": "Eve",
+    "text": "I guess actually sure okay I guess like sure literally I guess uh I guess",
+    "timestamp": 1767860291367
+  },
+  {
+    "speaker": "Eve",
+    "text": "okay okay sure okay sort of right kind of",
+    "timestamp": 1767860294257
+  },
+  {
+    "speaker": "Charlie",
+    "text": "uh we need to talk about the Changing the coffee machine vendor um because the react native bridge is just failing you know? it's just terrible",
+    "timestamp": 1767860297087
+  },
+  {
+    "speaker": "Unknown Speaker",
+    "text": "actually yeah um sure right yeah um",
+    "timestamp": 1767860301647
+  },
+  {
+    "speaker": "Alice",
+    "text": "uh um um we need to talk about the Why the wifi is so slow sort of because the react native bridge is just not working you know? it's just terrible",
+    "timestamp": 1767860305439
+  },
+  {
+    "speaker": "Charlie",
+    "text": "basically sure okay",
+    "timestamp": 1767860307566
+  },
+  {
+    "speaker": "Charlie",
+    "text": "okay okay sort of um sort of okay okay I mean sure literally literally um yeah like Is my mic on?",
+    "timestamp": 1767860310136
+  },
+  {
+    "speaker": "Eve",
+    "text": "I mean basically I guess basically basically",
+    "timestamp": 1767860314033
+  },
+  {
+    "speaker": "Charlie",
+    "text": "like you know you know we need to talk about the Q4 server migration sort of because the garbage collection pauses is just failing you know? it's just bad",
+    "timestamp": 1767860315264
+  },
+  {
+    "speaker": "Charlie",
+    "text": "um basically you know I guess",
+    "timestamp": 1767860316850
+  },
+  {
+    "speaker": "Bob",
+    "text": "um sure literally I mean I guess like right right basically sort of kind of yeah I guess basically basically",
+    "timestamp": 1767860318029
+  },
+  {
+    "speaker": "Charlie",
+    "text": "sort of sort of like I guess",
+    "timestamp": 1767860322310
+  },
+  {
+    "speaker": "Eve",
+    "text": "literally like yeah sort of you know",
+    "timestamp": 1767860326686
+  },
+  {
+    "speaker": "Charlie",
+    "text": "I guess kind of okay yeah you know like uh basically like um sure you know Sorry to interrupt but",
+    "timestamp": 1767860328976
+  },
+  {
+    "speaker": "David",
+    "text": "I guess sure I guess okay you know actually",
+    "timestamp": 1767860330487
+  },
+  {
+    "speaker": "Unknown Speaker",
+    "text": "uh sure kind of sure sure sure okay right literally right basically sure",
+    "timestamp": 1767860335002
+  },
+  {
+    "speaker": "Unknown Speaker",
+    "text": "right sort of uh you know sure actually basically okay right okay basically sort of",
+    "timestamp": 1767860337340
+  },
+  {
+    "speaker": "Alice",
+    "text": "sort of like we need to talk about the Q4 server migration I mean because the garbage collection pauses is just failing you know? it's just terrible",
+    "timestamp": 1767860340574
+  },
+  {
+    "speaker": "David",
+    "text": "you know like kind of basically sort of um I mean sure sure I guess yeah sort of right okay",
+    "timestamp": 1767860341942
+  },
+  {
+    "speaker": "Alice",
+    "text": "yeah yeah like actually I guess",
+    "timestamp": 1767860345545
+  },
+  {
+    "speaker": "Charlie",
+    "text": "like sort of we need to talk about the Kubernetes cluster resizing actually because the latency spikes is just failing you know? it's just bad",
+    "timestamp": 1767860347986
+  },
+  {
+    "speaker": "Eve",
+    "text": "sort of actually we need to talk about the Changing the coffee machine vendor like because the latency spikes is just bad you know? it's just terrible",
+    "timestamp": 1767860349051
+  },
+  {
+    "speaker": "Unknown Speaker",
+    "text": "like actually we need to talk about the Q4 server migration literally because the garbage collection pauses is just terrible you know? it's just bad",
+    "timestamp": 1767860350117
+  },
+  {
+    "speaker": "David",
+    "text": "you know you know we need to talk about the Kubernetes cluster resizing you know because the concurrent connections is just failing you know? it's just terrible",
+    "timestamp": 1767860351317
+  },
+  {
+    "speaker": "Unknown Speaker",
+    "text": "you know kind of I mean we need to talk about the The holiday party budget um because the concurrent connections is just terrible you know? it's just terrible",
+    "timestamp": 1767860355022
+  },
+  {
+    "speaker": "Eve",
+    "text": "um right like right sure actually right actually like",
+    "timestamp": 1767860356069
+  },
+  {
+    "speaker": "Charlie",
+    "text": "you know kind of right okay literally sort of sure like yeah",
+    "timestamp": 1767860357449
+  },
+  {
+    "speaker": "Alice",
+    "text": "sure right yeah sure um uh Is my mic on?",
+    "timestamp": 1767860360066
+  },
+  {
+    "speaker": "Eve",
+    "text": "um right actually okay right I guess basically I mean basically I guess sure I guess yeah okay you know",
+    "timestamp": 1767860364878
+  },
+  {
+    "speaker": "Unknown Speaker",
+    "text": "you know I guess sort of okay sure literally sure I mean I mean okay",
+    "timestamp": 1767860367827
+  },
+  {
+    "speaker": "Eve",
+    "text": "um kind of yeah I guess actually I guess okay basically you know sort of yeah I mean yeah basically",
+    "timestamp": 1767860372825
+  },
+  {
+    "speaker": "David",
+    "text": "um we need to talk about the Kubernetes cluster resizing you know because the throughput bottleneck is just not working you know? it's just terrible",
+    "timestamp": 1767860374827
+  },
+  {
+    "speaker": "Charlie",
+    "text": "right kind of sure basically literally basically actually you know like right kind of I mean",
+    "timestamp": 1767860376273
+  },
+  {
+    "speaker": "Bob",
+    "text": "I guess yeah right sure sure okay right sure sure okay I mean I guess",
+    "timestamp": 1767860379149
+  },
+  {
+    "speaker": "Alice",
+    "text": "actually like right I guess um sure",
+    "timestamp": 1767860382998
+  },
+  {
+    "speaker": "Bob",
+    "text": "um sort of sure yeah uh sure sort of um yeah kind of I guess basically I guess",
+    "timestamp": 1767860386338
+  },
+  {
+    "speaker": "David",
+    "text": "you know basically um yeah okay actually basically um kind of I mean yeah right literally sure",
+    "timestamp": 1767860388486
+  },
+  {
+    "speaker": "Bob",
+    "text": "yeah literally I guess um like I guess like",
+    "timestamp": 1767860392459
+  },
+  {
+    "speaker": "Bob",
+    "text": "I guess okay you know okay I mean I mean yeah right like yeah I mean",
+    "timestamp": 1767860393763
+  },
+  {
+    "speaker": "Alice",
+    "text": "basically I guess I mean I guess right like um yeah okay right",
+    "timestamp": 1767860395266
+  },
+  {
+    "speaker": "Eve",
+    "text": "you know we need to talk about the The holiday party budget basically because the react native bridge is just bad you know? it's just terrible",
+    "timestamp": 1767860399673
+  },
+  {
+    "speaker": "Bob",
+    "text": "you know um we need to talk about the Why the wifi is so slow kind of because the PostgreSQL indexing is just failing you know? it's just bad",
+    "timestamp": 1767860402865
+  },
+  {
+    "speaker": "Bob",
+    "text": "like actually actually we need to talk about the  fixing the login bug on iOS kind of because the microservices architecture is just bad you know? it's just bad",
+    "timestamp": 1767860406024
+  },
+  {
+    "speaker": "Bob",
+    "text": "like sure yeah um basically actually um",
+    "timestamp": 1767860408507
+  },
+  {
+    "speaker": "Bob",
+    "text": "sure literally sort of okay yeah sure sort of uh sure um basically right I guess I guess I guess",
+    "timestamp": 1767860412681
+  },
+  {
+    "speaker": "David",
+    "text": "basically uh uh we need to talk about the The holiday party budget actually because the throughput bottleneck is just bad you know? it's just terrible",
+    "timestamp": 1767860417513
+  },
+  {
+    "speaker": "Bob",
+    "text": "sort of basically we need to talk about the Q4 server migration basically because the latency spikes is just not working you know? it's just terrible",
+    "timestamp": 1767860420510
+  },
+  {
+    "speaker": "Bob",
+    "text": "I guess okay you know literally sure I guess right right um actually sure yeah basically basically kind of Who is this?",
+    "timestamp": 1767860422609
+  },
+  {
+    "speaker": "Alice",
+    "text": "kind of okay um actually I guess you know I mean like okay sure um right I guess",
+    "timestamp": 1767860426576
+  },
+  {
+    "speaker": "Charlie",
+    "text": "kind of kind of kind of we need to talk about the The holiday party budget I mean because the throughput bottleneck is just not working you know? it's just terrible",
+    "timestamp": 1767860428894
+  },
+  {
+    "speaker": "Bob",
+    "text": "I guess literally uh like um kind of yeah you know I guess kind of you know okay yeah I guess basically",
+    "timestamp": 1767860431701
+  },
+  {
+    "speaker": "Bob",
+    "text": "I mean uh basically literally",
+    "timestamp": 1767860434542
+  },
+  {
+    "speaker": "Alice",
+    "text": "sort of we need to talk about the Changing the coffee machine vendor kind of because the PostgreSQL indexing is just not working you know? it's just bad",
+    "timestamp": 1767860438695
+  },
+  {
+    "speaker": "Bob",
+    "text": "I guess um yeah like basically basically yeah literally yeah basically sure sort of",
+    "timestamp": 1767860439908
+  },
+  {
+    "speaker": "Bob",
+    "text": "uh sort of we need to talk about the Q4 server migration you know because the throughput bottleneck is just not working you know? it's just terrible",
+    "timestamp": 1767860444617
+  },
+  {
+    "speaker": "Eve",
+    "text": "actually sure kind of basically sort of actually um I mean you know",
+    "timestamp": 1767860445821
+  },
+  {
+    "speaker": "Alice",
+    "text": "yeah I guess I mean like yeah yeah I guess actually okay you know like right",
+    "timestamp": 1767860447745
+  },
+  {
+    "speaker": "Unknown Speaker",
+    "text": "basically you know basically um uh actually yeah like basically I guess",
+    "timestamp": 1767860449395
+  },
+  {
+    "speaker": "Charlie",
+    "text": "uh uh kind of I mean",
+    "timestamp": 1767860454252
+  },
+  {
+    "speaker": "Bob",
+    "text": "I guess like basically actually okay uh sure okay I mean sure Sorry to interrupt but",
+    "timestamp": 1767860458503
+  },
+  {
+    "speaker": "Unknown Speaker",
+    "text": "okay yeah um sure basically you know I guess um uh kind of okay",
+    "timestamp": 1767860463357
+  },
+  {
+    "speaker": "Eve",
+    "text": "I guess you know I mean sure you know literally kind of",
+    "timestamp": 1767860466676
+  },
+  {
+    "speaker": "Bob",
+    "text": "right yeah yeah uh right",
+    "timestamp": 1767860471596
+  },
+  {
+    "speaker": "David",
+    "text": "sort of we need to talk about the The holiday party budget um because the react native bridge is just bad you know? it's just terrible",
+    "timestamp": 1767860476540
+  },
+  {
+    "speaker": "Bob",
+    "text": "you know like like we need to talk about the Q4 server migration uh because the microservices architecture is just terrible you know? it's just bad",
+    "timestamp": 1767860479303
+  },
+  {
+    "speaker": "Unknown Speaker",
+    "text": "um actually we need to talk about the Why the wifi is so slow um because the PostgreSQL indexing is just bad you know? it's just bad",
+    "timestamp": 1767860482094
+  },
+  {
+    "speaker": "David",
+    "text": "I guess sure right okay",
+    "timestamp": 1767860484770
+  },
+  {
+    "speaker": "Eve",
+    "text": "sort of literally we need to talk about the  fixing the login bug on iOS literally because the AWS Lambda cold starts is just terrible you know? it's just bad",
+    "timestamp": 1767860486296
+  },
+  {
+    "speaker": "Eve",
+    "text": "sure basically right sure sort of I mean uh right right um right okay kind of uh sort of Wait, hang on",
+    "timestamp": 1767860489940
+  },
+  {
+    "speaker": "Bob",
+    "text": "okay okay okay kind of right like sort of I mean sure actually actually Is my mic on?",
+    "timestamp": 1767860491614
+  },
+  {
+    "speaker": "Eve",
+    "text": "right okay okay sort of you know yeah kind of sure right yeah right I mean Sorry to interrupt but",
+    "timestamp": 1767860493198
+  },
+  {
+    "speaker": "Charlie",
+    "text": "actually uh like we need to talk about the The holiday party budget um because the latency spikes is just failing you know? it's just bad",
+    "timestamp": 1767860497981
+  },
+  {
+    "speaker": "Charlie",
+    "text": "I mean uh uh we need to talk about the The holiday party budget uh because the react native bridge is just failing you know? it's just bad",
+    "timestamp": 1767860502232
+  },
+  {
+    "speaker": "Alice",
+    "text": "like uh actually okay okay right I guess literally sure like",
+    "timestamp": 1767860504128
+  },
+  {
+    "speaker": "David",
+    "text": "actually okay I mean I guess right okay um sure sure right literally actually",
+    "timestamp": 1767860508245
+  },
+  {
+    "speaker": "Bob",
+    "text": "I guess actually I guess um",
+    "timestamp": 1767860511167
+  },
+  {
+    "speaker": "Charlie",
+    "text": "sure I guess like okay yeah right uh actually actually okay sure sort of right sure",
+    "timestamp": 1767860512278
+  },
+  {
+    "speaker": "Charlie",
+    "text": "literally I guess yeah uh basically",
+    "timestamp": 1767860515458
+  },
+  {
+    "speaker": "Unknown Speaker",
+    "text": "I mean basically basically literally uh actually actually right kind of right okay um okay yeah sort of",
+    "timestamp": 1767860516541
+  },
+  {
+    "speaker": "Alice",
+    "text": "you know right right okay right I mean yeah um sure",
+    "timestamp": 1767860520615
+  },
+  {
+    "speaker": "Alice",
+    "text": "I mean literally like we need to talk about the The holiday party budget you know because the AWS Lambda cold starts is just not working you know? it's just bad",
+    "timestamp": 1767860524596
+  },
+  {
+    "speaker": "Bob",
+    "text": "yeah like I mean right like I mean",
+    "timestamp": 1767860527217
+  },
+  {
+    "speaker": "Alice",
+    "text": "uh we need to talk about the  fixing the login bug on iOS actually because the microservices architecture is just terrible you know? it's just bad",
+    "timestamp": 1767860530910
+  },
+  {
+    "speaker": "Eve",
+    "text": "okay I guess sort of yeah sort of right right yeah basically uh like",
+    "timestamp": 1767860532813
+  },
+  {
+    "speaker": "Unknown Speaker",
+    "text": "I guess like sure yeah you know you know kind of Wait, hang on",
+    "timestamp": 1767860534679
+  },
+  {
+    "speaker": "Alice",
+    "text": "uh we need to talk about the Why the wifi is so slow kind of because the concurrent connections is just terrible you know? it's just terrible",
+    "timestamp": 1767860539269
+  },
+  {
+    "speaker": "Bob",
+    "text": "kind of okay like okay I guess I mean basically um yeah actually sure right I guess kind of okay",
+    "timestamp": 1767860543063
+  },
+  {
+    "speaker": "Alice",
+    "text": "kind of uh um we need to talk about the  fixing the login bug on iOS you know because the microservices architecture is just terrible you know? it's just bad",
+    "timestamp": 1767860544735
+  },
+  {
+    "speaker": "Eve",
+    "text": "sure sort of okay like right sort of sure right sure uh you know literally",
+    "timestamp": 1767860547992
+  },
+  {
+    "speaker": "Eve",
+    "text": "yeah I guess you know right you know yeah yeah I mean kind of basically yeah",
+    "timestamp": 1767860549575
+  },
+  {
+    "speaker": "David",
+    "text": "basically actually okay",
+    "timestamp": 1767860551970
+  },
+  {
+    "speaker": "David",
+    "text": "like uh sure okay um yeah you know actually right yeah I guess yeah yeah right",
+    "timestamp": 1767860555732
+  },
+  {
+    "speaker": "Eve",
+    "text": "like you know I mean we need to talk about the Kubernetes cluster resizing you know because the react native bridge is just bad you know? it's just terrible",
+    "timestamp": 1767860559230
+  },
+  {
+    "speaker": "Unknown Speaker",
+    "text": "right you know basically I mean like yeah",
+    "timestamp": 1767860561483
+  },
+  {
+    "speaker": "Alice",
+    "text": "um like actually we need to talk about the Q4 server migration um because the latency spikes is just bad you know? it's just bad",
+    "timestamp": 1767860562996
+  },
+  {
+    "speaker": "David",
+    "text": "I guess okay sure um actually yeah basically",
+    "timestamp": 1767860564970
+  },
+  {
+    "speaker": "David",
+    "text": "literally okay right yeah literally uh",
+    "timestamp": 1767860568089
+  },
+  {
+    "speaker": "Unknown Speaker",
+    "text": "like we need to talk about the Changing the coffee machine vendor you know because the AWS Lambda cold starts is just bad you know? it's just terrible",
+    "timestamp": 1767860571590
+  },
+  {
+    "speaker": "Bob",
+    "text": "I mean right uh",
+    "timestamp": 1767860573503
+  },
+  {
+    "speaker": "Alice",
+    "text": "sure kind of kind of sure literally I guess sort of I didn't catch that",
+    "timestamp": 1767860575285
+  },
+  {
+    "speaker": "Bob",
+    "text": "actually um I guess kind of I mean I mean yeah yeah um literally I guess sure literally right",
+    "timestamp": 1767860579378
+  },
+  {
+    "speaker": "Bob",
+    "text": "like actually you know we need to talk about the Q4 server migration um because the AWS Lambda cold starts is just terrible you know? it's just bad",
+    "timestamp": 1767860582410
+  },
+  {
+    "speaker": "Charlie",
+    "text": "actually like like we need to talk about the Kubernetes cluster resizing kind of because the react native bridge is just terrible you know? it's just terrible",
+    "timestamp": 1767860583670
+  },
+  {
+    "speaker": "Bob",
+    "text": "okay basically okay kind of you know literally kind of yeah right sure literally sure um I guess okay",
+    "timestamp": 1767860586397
+  },
+  {
+    "speaker": "Bob",
+    "text": "yeah right okay you know right I guess kind of right",
+    "timestamp": 1767860589170
+  },
+  {
+    "speaker": "Alice",
+    "text": "like actually um we need to talk about the  fixing the login bug on iOS actually because the latency spikes is just failing you know? it's just bad",
+    "timestamp": 1767860591075
+  },
+  {
+    "speaker": "Unknown Speaker",
+    "text": "uh right yeah okay basically uh",
+    "timestamp": 1767860592386
+  },
+  {
+    "speaker": "Alice",
+    "text": "literally we need to talk about the Why the wifi is so slow I mean because the AWS Lambda cold starts is just not working you know? it's just bad",
+    "timestamp": 1767860595293
+  },
+  {
+    "speaker": "Alice",
+    "text": "you know you know we need to talk about the  fixing the login bug on iOS actually because the garbage collection pauses is just bad you know? it's just terrible",
+    "timestamp": 1767860597816
+  },
+  {
+    "speaker": "Bob",
+    "text": "like basically actually we need to talk about the Q4 server migration literally because the microservices architecture is just failing you know? it's just bad",
+    "timestamp": 1767860600025
+  },
+  {
+    "speaker": "Unknown Speaker",
+    "text": "sure right right yeah sure uh",
+    "timestamp": 1767860604473
+  },
+  {
+    "speaker": "Bob",
+    "text": "kind of uh okay yeah okay um okay right",
+    "timestamp": 1767860609057
+  },
+  {
+    "speaker": "Eve",
+    "text": "okay okay uh um uh kind of I mean kind of I guess sure I guess basically yeah um yeah",
+    "timestamp": 1767860612880
+  },
+  {
+    "speaker": "Eve",
+    "text": "literally I guess actually I mean you know yeah right literally actually literally um yeah uh um like",
+    "timestamp": 1767860614320
+  },
+  {
+    "speaker": "David",
+    "text": "literally you know we need to talk about the  fixing the login bug on iOS basically because the PostgreSQL indexing is just terrible you know? it's just terrible",
+    "timestamp": 1767860616250
+  },
+  {
+    "speaker": "David",
+    "text": "basically okay like like yeah literally um um okay yeah basically",
+    "timestamp": 1767860618110
+  },
+  {
+    "speaker": "Eve",
+    "text": "you know okay I mean um",
+    "timestamp": 1767860619936
+  },
+  {
+    "speaker": "Alice",
+    "text": "kind of like I mean we need to talk about the Kubernetes cluster resizing basically because the concurrent connections is just not working you know? it's just bad",
+    "timestamp": 1767860624307
+  },
+  {
+    "speaker": "Eve",
+    "text": "basically yeah basically uh sort of like actually sure uh kind of yeah",
+    "timestamp": 1767860627904
+  },
+  {
+    "speaker": "David",
+    "text": "sort of we need to talk about the Q4 server migration um because the latency spikes is just failing you know? it's just terrible",
+    "timestamp": 1767860629905
+  },
+  {
+    "speaker": "Eve",
+    "text": "I mean we need to talk about the  fixing the login bug on iOS actually because the latency spikes is just bad you know? it's just bad",
+    "timestamp": 1767860631194
+  },
+  {
+    "speaker": "Eve",
+    "text": "right yeah sure sure yeah I guess right basically you know yeah sure I guess sure actually",
+    "timestamp": 1767860636173
+  },
+  {
+    "speaker": "Alice",
+    "text": "kind of kind of actually we need to talk about the Why the wifi is so slow actually because the microservices architecture is just failing you know? it's just bad",
+    "timestamp": 1767860641011
+  },
+  {
+    "speaker": "Charlie",
+    "text": "um um you know we need to talk about the Kubernetes cluster resizing like because the PostgreSQL indexing is just bad you know? it's just bad",
+    "timestamp": 1767860644479
+  },
+  {
+    "speaker": "Eve",
+    "text": "you know kind of right right sure Wait, hang on",
+    "timestamp": 1767860647683
+  },
+  {
+    "speaker": "Alice",
+    "text": "I mean you know I guess like yeah sure you know",
+    "timestamp": 1767860651172
+  },
+  {
+    "speaker": "Charlie",
+    "text": "sort of I mean okay literally I guess sure sure I guess",
+    "timestamp": 1767860654521
+  },
+  {
+    "speaker": "Alice",
+    "text": "literally um yeah sure kind of yeah sort of",
+    "timestamp": 1767860655688
+  },
+  {
+    "speaker": "Bob",
+    "text": "sure kind of I guess you know yeah right sort of",
+    "timestamp": 1767860658961
+  },
+  {
+    "speaker": "Charlie",
+    "text": "I guess you know I guess uh sure right um okay sure literally right like sort of actually",
+    "timestamp": 1767860661108
+  },
+  {
+    "speaker": "Charlie",
+    "text": "okay yeah kind of right okay I mean basically",
+    "timestamp": 1767860662592
+  },
+  {
+    "speaker": "Charlie",
+    "text": "kind of actually actually we need to talk about the The holiday party budget like because the react native bridge is just terrible you know? it's just terrible",
+    "timestamp": 1767860666146
+  },
+  {
+    "speaker": "Eve",
+    "text": "actually um we need to talk about the Q4 server migration basically because the latency spikes is just bad you know? it's just terrible",
+    "timestamp": 1767860668099
+  },
+  {
+    "speaker": "Eve",
+    "text": "kind of kind of we need to talk about the Q4 server migration kind of because the concurrent connections is just terrible you know? it's just terrible",
+    "timestamp": 1767860669372
+  },
+  {
+    "speaker": "Eve",
+    "text": "I mean right kind of right like yeah sure uh okay I mean",
+    "timestamp": 1767860672681
+  },
+  {
+    "speaker": "Eve",
+    "text": "yeah sure yeah sort of yeah I mean yeah actually sure basically kind of sure basically literally actually",
+    "timestamp": 1767860677433
+  },
+  {
+    "speaker": "Eve",
+    "text": "yeah literally sure uh yeah like um actually literally sure basically right literally",
+    "timestamp": 1767860679495
+  },
+  {
+    "speaker": "Unknown Speaker",
+    "text": "um you know actually we need to talk about the Why the wifi is so slow kind of because the concurrent connections is just terrible you know? it's just terrible",
+    "timestamp": 1767860683379
+  },
+  {
+    "speaker": "Alice",
+    "text": "you know uh we need to talk about the Q4 server migration kind of because the react native bridge is just failing you know? it's just terrible",
+    "timestamp": 1767860687989
+  },
+  {
+    "speaker": "Bob",
+    "text": "actually actually we need to talk about the Q4 server migration actually because the microservices architecture is just failing you know? it's just bad",
+    "timestamp": 1767860690748
+  },
+  {
+    "speaker": "David",
+    "text": "literally like sort of we need to talk about the Why the wifi is so slow uh because the throughput bottleneck is just bad you know? it's just terrible",
+    "timestamp": 1767860694381
+  },
+  {
+    "speaker": "Bob",
+    "text": "um actually actually we need to talk about the Why the wifi is so slow sort of because the react native bridge is just bad you know? it's just bad",
+    "timestamp": 1767860698596
+  },
+  {
+    "speaker": "Charlie",
+    "text": "I mean like we need to talk about the Kubernetes cluster resizing I mean because the garbage collection pauses is just bad you know? it's just terrible",
+    "timestamp": 1767860703095
+  },
+  {
+    "speaker": "David",
+    "text": "like right um um sure uh",
+    "timestamp": 1767860707099
+  },
+  {
+    "speaker": "Eve",
+    "text": "sure you know okay I mean yeah sure actually I guess sort of I mean right right I guess basically Sorry to interrupt but",
+    "timestamp": 1767860709289
+  },
+  {
+    "speaker": "Unknown Speaker",
+    "text": "right kind of okay you know like",
+    "timestamp": 1767860711416
+  },
+  {
+    "speaker": "Alice",
+    "text": "kind of kind of we need to talk about the Why the wifi is so slow like because the PostgreSQL indexing is just bad you know? it's just bad",
+    "timestamp": 1767860715199
+  },
+  {
+    "speaker": "Unknown Speaker",
+    "text": "actually yeah literally basically okay like I guess Sorry to interrupt but",
+    "timestamp": 1767860717165
+  },
+  {
+    "speaker": "Unknown Speaker",
+    "text": "like um right sort of like um I guess like uh yeah like sure yeah I guess sure",
+    "timestamp": 1767860720005
+  },
+  {
+    "speaker": "Charlie",
+    "text": "um actually you know sort of I guess sure sort of right sort of like sort of actually sure",
+    "timestamp": 1767860723007
+  },
+  {
+    "speaker": "David",
+    "text": "basically like sure like sure okay actually yeah I mean actually sure um",
+    "timestamp": 1767860727079
+  },
+  {
+    "speaker": "Alice",
+    "text": "I guess right yeah you know um like sort of kind of",
+    "timestamp": 1767860729896
+  },
+  {
+    "speaker": "Alice",
+    "text": "sure you know I guess kind of okay basically uh literally you know I guess um right actually like sure",
+    "timestamp": 1767860733602
+  },
+  {
+    "speaker": "Charlie",
+    "text": "uh we need to talk about the Why the wifi is so slow literally because the microservices architecture is just not working you know? it's just bad",
+    "timestamp": 1767860734985
+  },
+  {
+    "speaker": "Unknown Speaker",
+    "text": "literally you know basically",
+    "timestamp": 1767860738055
+  },
+  {
+    "speaker": "Unknown Speaker",
+    "text": "I guess um yeah literally yeah okay",
+    "timestamp": 1767860741420
+  },
+  {
+    "speaker": "Bob",
+    "text": "sort of um basically we need to talk about the Q4 server migration like because the AWS Lambda cold starts is just bad you know? it's just bad",
+    "timestamp": 1767860743945
+  },
+  {
+    "speaker": "Eve",
+    "text": "sure okay sure um actually okay you know you know kind of sort of um literally I guess right actually Sorry to interrupt but",
+    "timestamp": 1767860746236
+  },
+  {
+    "speaker": "Bob",
+    "text": "uh sort of you know we need to talk about the The holiday party budget kind of because the throughput bottleneck is just bad you know? it's just bad",
+    "timestamp": 1767860748522
+  },
+  {
+    "speaker": "Alice",
+    "text": "right uh right I guess I guess okay right I guess literally I guess you know I guess actually right you know Sorry to interrupt but",
+    "timestamp": 1767860750051
+  },
+  {
+    "speaker": "Unknown Speaker",
+    "text": "I guess I guess uh okay basically yeah right sure yeah you know yeah literally",
+    "timestamp": 1767860754580
+  },
+  {
+    "speaker": "Unknown Speaker",
+    "text": "kind of sure um basically I guess literally actually sure sort of sort of",
+    "timestamp": 1767860757563
+  },
+  {
+    "speaker": "Bob",
+    "text": "I mean like yeah um actually uh",
+    "timestamp": 1767860759132
+  },
+  {
+    "speaker": "David",
+    "text": "actually you know actually we need to talk about the Why the wifi is so slow actually because the react native bridge is just bad you know? it's just terrible",
+    "timestamp": 1767860760961
+  },
+  {
+    "speaker": "Eve",
+    "text": "um we need to talk about the Why the wifi is so slow like because the react native bridge is just not working you know? it's just bad",
+    "timestamp": 1767860763630
+  },
+  {
+    "speaker": "Charlie",
+    "text": "actually actually like right literally literally",
+    "timestamp": 1767860767863
+  },
+  {
+    "speaker": "Eve",
+    "text": "I mean basically kind of basically yeah I guess okay okay actually sure like you know basically",
+    "timestamp": 1767860771224
+  },
+  {
+    "speaker": "Eve",
+    "text": "you know literally we need to talk about the Why the wifi is so slow I mean because the garbage collection pauses is just bad you know? it's just bad",
+    "timestamp": 1767860775265
+  },
+  {
+    "speaker": "Charlie",
+    "text": "I mean sort of okay like I guess literally sure",
+    "timestamp": 1767860778313
+  },
+  {
+    "speaker": "Bob",
+    "text": "actually sort of actually we need to talk about the Q4 server migration actually because the react native bridge is just not working you know? it's just terrible",
+    "timestamp": 1767860779537
+  },
+  {
+    "speaker": "Unknown Speaker",
+    "text": "literally I guess you know you know sure",
+    "timestamp": 1767860781732
+  },
+  {
+    "speaker": "Unknown Speaker",
+    "text": "I mean um actually we need to talk about the Why the wifi is so slow sort of because the concurrent connections is just terrible you know? it's just terrible",
+    "timestamp": 1767860784985
+  },
+  {
+    "speaker": "Alice",
+    "text": "I guess literally I mean actually basically right",
+    "timestamp": 1767860789945
+  },
+  {
+    "speaker": "Unknown Speaker",
+    "text": "kind of we need to talk about the Q4 server migration sort of because the microservices architecture is just not working you know? it's just terrible",
+    "timestamp": 1767860794281
+  },
+  {
+    "speaker": "David",
+    "text": "basically you know like we need to talk about the Q4 server migration you know because the latency spikes is just terrible you know? it's just bad",
+    "timestamp": 1767860799153
+  },
+  {
+    "speaker": "Alice",
+    "text": "I guess sure kind of literally uh okay I mean I guess sure yeah",
+    "timestamp": 1767860801912
+  },
+  {
+    "speaker": "Eve",
+    "text": "uh yeah like sort of literally sort of um literally sort of I guess okay Can you repeat that?",
+    "timestamp": 1767860805149
+  },
+  {
+    "speaker": "Bob",
+    "text": "kind of like basically we need to talk about the Q4 server migration uh because the AWS Lambda cold starts is just terrible you know? it's just bad",
+    "timestamp": 1767860808519
+  },
+  {
+    "speaker": "Unknown Speaker",
+    "text": "okay I mean sort of like",
+    "timestamp": 1767860809888
+  },
+  {
+    "speaker": "Bob",
+    "text": "basically we need to talk about the The holiday party budget like because the latency spikes is just failing you know? it's just bad",
+    "timestamp": 1767860812902
+  },
+  {
+    "speaker": "Alice",
+    "text": "I mean okay you know sure I guess literally okay",
+    "timestamp": 1767860815276
+  },
+  {
+    "speaker": "Bob",
+    "text": "right right like kind of sort of I didn't catch that",
+    "timestamp": 1767860817015
+  },
+  {
+    "speaker": "Bob",
+    "text": "uh okay like right um uh like",
+    "timestamp": 1767860819253
+  },
+  {
+    "speaker": "Unknown Speaker",
+    "text": "um I mean yeah right basically yeah you know okay sure I guess uh right you know sure literally",
+    "timestamp": 1767860821558
+  },
+  {
+    "speaker": "Eve",
+    "text": "um actually you know you know um yeah",
+    "timestamp": 1767860824705
+  },
+  {
+    "speaker": "David",
+    "text": "kind of actually literally I didn't catch that",
+    "timestamp": 1767860828380
+  },
+  {
+    "speaker": "Alice",
+    "text": "right sure actually sort of um I guess I mean okay uh kind of sure",
+    "timestamp": 1767860830555
+  },
+  {
+    "speaker": "Eve",
+    "text": "kind of kind of basically we need to talk about the Kubernetes cluster resizing um because the throughput bottleneck is just not working you know? it's just terrible",
+    "timestamp": 1767860833163
+  },
+  {
+    "speaker": "Unknown Speaker",
+    "text": "right actually okay I guess",
+    "timestamp": 1767860835538
+  },
+  {
+    "speaker": "Charlie",
+    "text": "yeah yeah right",
+    "timestamp": 1767860839840
+  },
+  {
+    "speaker": "Charlie",
+    "text": "kind of sort of okay um literally I mean kind of literally sort of literally sure kind of okay uh",
+    "timestamp": 1767860843453
+  },
+  {
+    "speaker": "Unknown Speaker",
+    "text": "okay actually literally right literally sure like sort of sure sure sure right sort of actually like",
+    "timestamp": 1767860844870
+  },
+  {
+    "speaker": "Bob",
+    "text": "kind of kind of we need to talk about the Changing the coffee machine vendor sort of because the throughput bottleneck is just terrible you know? it's just terrible",
+    "timestamp": 1767860847423
+  },
+  {
+    "speaker": "Unknown Speaker",
+    "text": "actually actually we need to talk about the Changing the coffee machine vendor uh because the concurrent connections is just terrible you know? it's just terrible",
+    "timestamp": 1767860851678
+  },
+  {
+    "speaker": "Eve",
+    "text": "you know we need to talk about the Changing the coffee machine vendor um because the garbage collection pauses is just bad you know? it's just terrible",
+    "timestamp": 1767860852810
+  },
+  {
+    "speaker": "Charlie",
+    "text": "kind of we need to talk about the Q4 server migration like because the throughput bottleneck is just bad you know? it's just terrible",
+    "timestamp": 1767860854710
+  },
+  {
+    "speaker": "David",
+    "text": "yeah right I guess um yeah",
+    "timestamp": 1767860856706
+  },
+  {
+    "speaker": "Unknown Speaker",
+    "text": "um kind of we need to talk about the  fixing the login bug on iOS basically because the microservices architecture is just not working you know? it's just bad",
+    "timestamp": 1767860859399
+  },
+  {
+    "speaker": "Charlie",
+    "text": "sure yeah I guess right literally",
+    "timestamp": 1767860863867
+  },
+  {
+    "speaker": "Eve",
+    "text": "literally okay like sure I mean sure sure literally",
+    "timestamp": 1767860868552
+  },
+  {
+    "speaker": "Bob",
+    "text": "literally basically I mean we need to talk about the Kubernetes cluster resizing I mean because the garbage collection pauses is just terrible you know? it's just terrible",
+    "timestamp": 1767860870446
+  },
+  {
+    "speaker": "Alice",
+    "text": "basically actually we need to talk about the Kubernetes cluster resizing uh because the AWS Lambda cold starts is just terrible you know? it's just terrible",
+    "timestamp": 1767860873917
+  },
+  {
+    "speaker": "Unknown Speaker",
+    "text": "literally literally sure literally I mean uh sure kind of basically like Can you repeat that?",
+    "timestamp": 1767860877098
+  },
+  {
+    "speaker": "Alice",
+    "text": "I mean kind of kind of we need to talk about the Q4 server migration sort of because the throughput bottleneck is just failing you know? it's just bad",
+    "timestamp": 1767860878308
+  },
+  {
+    "speaker": "Eve",
+    "text": "you know we need to talk about the The holiday party budget basically because the microservices architecture is just failing you know? it's just terrible",
+    "timestamp": 1767860879940
+  },
+  {
+    "speaker": "David",
+    "text": "basically I guess kind of Who is this?",
+    "timestamp": 1767860883316
+  },
+  {
+    "speaker": "David",
+    "text": "kind of okay right I guess you know okay sort of okay I mean",
+    "timestamp": 1767860888061
+  },
+  {
+    "speaker": "Bob",
+    "text": "actually basically like we need to talk about the Changing the coffee machine vendor literally because the latency spikes is just failing you know? it's just terrible",
+    "timestamp": 1767860890731
+  },
+  {
+    "speaker": "Bob",
+    "text": "literally actually we need to talk about the  fixing the login bug on iOS you know because the garbage collection pauses is just failing you know? it's just bad",
+    "timestamp": 1767860894249
+  },
+  {
+    "speaker": "Bob",
+    "text": "uh yeah I guess sure basically literally yeah basically sure you know kind of I mean um",
+    "timestamp": 1767860898230
+  },
+  {
+    "speaker": "Eve",
+    "text": "sure basically okay like literally basically kind of",
+    "timestamp": 1767860900211
+  },
+  {
+    "speaker": "Eve",
+    "text": "like we need to talk about the The holiday party budget you know because the concurrent connections is just not working you know? it's just terrible",
+    "timestamp": 1767860904554
+  },
+  {
+    "speaker": "Eve",
+    "text": "kind of actually um right yeah sure sure I guess literally right sort of",
+    "timestamp": 1767860905702
+  },
+  {
+    "speaker": "Eve",
+    "text": "um I guess okay yeah yeah I mean I guess I mean yeah um you know sure uh",
+    "timestamp": 1767860910350
+  },
+  {
+    "speaker": "Charlie",
+    "text": "like we need to talk about the The holiday party budget basically because the AWS Lambda cold starts is just terrible you know? it's just bad",
+    "timestamp": 1767860911941
+  },
+  {
+    "speaker": "Unknown Speaker",
+    "text": "kind of yeah right",
+    "timestamp": 1767860913661
+  },
+  {
+    "speaker": "Charlie",
+    "text": "um we need to talk about the  fixing the login bug on iOS um because the throughput bottleneck is just not working you know? it's just terrible",
+    "timestamp": 1767860916848
+  },
+  {
+    "speaker": "Bob",
+    "text": "uh I mean basically we need to talk about the The holiday party budget um because the PostgreSQL indexing is just bad you know? it's just terrible",
+    "timestamp": 1767860920932
+  },
+  {
+    "speaker": "David",
+    "text": "sort of um sure um I mean I guess",
+    "timestamp": 1767860924097
+  },
+  {
+    "speaker": "Charlie",
+    "text": "okay basically okay I guess okay yeah I mean um like like literally um yeah right",
+    "timestamp": 1767860928069
+  },
+  {
+    "speaker": "Bob",
+    "text": "right sure literally yeah like I mean kind of yeah okay kind of you know actually okay right",
+    "timestamp": 1767860929540
+  },
+  {
+    "speaker": "Charlie",
+    "text": "uh like we need to talk about the Q4 server migration uh because the garbage collection pauses is just not working you know? it's just terrible",
+    "timestamp": 1767860932180
+  },
+  {
+    "speaker": "Alice",
+    "text": "I mean okay basically I guess okay",
+    "timestamp": 1767860935159
+  },
+  {
+    "speaker": "Charlie",
+    "text": "yeah I guess right sort of sure you know right sure actually literally basically right right I guess",
+    "timestamp": 1767860939796
+  },
+  {
+    "speaker": "Charlie",
+    "text": "like uh um we need to talk about the Kubernetes cluster resizing like because the latency spikes is just failing you know? it's just bad",
+    "timestamp": 1767860944548
+  },
+  {
+    "speaker": "Charlie",
+    "text": "kind of literally we need to talk about the Changing the coffee machine vendor literally because the throughput bottleneck is just terrible you know? it's just terrible",
+    "timestamp": 1767860946498
+  },
+  {
+    "speaker": "David",
+    "text": "I guess I guess right",
+    "timestamp": 1767860947627
+  },
+  {
+    "speaker": "Bob",
+    "text": "right yeah okay yeah right okay yeah yeah literally",
+    "timestamp": 1767860951330
+  },
+  {
+    "speaker": "Eve",
+    "text": "kind of I mean we need to talk about the Kubernetes cluster resizing like because the microservices architecture is just not working you know? it's just bad",
+    "timestamp": 1767860956022
+  },
+  {
+    "speaker": "Bob",
+    "text": "literally basically okay I guess basically",
+    "timestamp": 1767860959433
+  },
+  {
+    "speaker": "Unknown Speaker",
+    "text": "sort of literally we need to talk about the  fixing the login bug on iOS kind of because the latency spikes is just terrible you know? it's just terrible",
+    "timestamp": 1767860960661
+  },
+  {
+    "speaker": "David",
+    "text": "uh like you know we need to talk about the The holiday party budget um because the AWS Lambda cold starts is just terrible you know? it's just terrible",
+    "timestamp": 1767860965272
+  },
+  {
+    "speaker": "Alice",
+    "text": "I guess right I guess like sure sort of sort of I mean",
+    "timestamp": 1767860967825
+  },
+  {
+    "speaker": "Charlie",
+    "text": "kind of like kind of we need to talk about the Changing the coffee machine vendor I mean because the garbage collection pauses is just bad you know? it's just terrible",
+    "timestamp": 1767860968943
+  },
+  {
+    "speaker": "Alice",
+    "text": "right I guess yeah basically right sure yeah sure I guess",
+    "timestamp": 1767860971269
+  },
+  {
+    "speaker": "David",
+    "text": "I guess I mean kind of I mean like um okay yeah yeah like right yeah",
+    "timestamp": 1767860973505
+  },
+  {
+    "speaker": "David",
+    "text": "kind of uh actually we need to talk about the Kubernetes cluster resizing uh because the AWS Lambda cold starts is just not working you know? it's just bad",
+    "timestamp": 1767860977930
+  },
+  {
+    "speaker": "Eve",
+    "text": "sure sure right sort of I mean yeah",
+    "timestamp": 1767860982589
+  },
+  {
+    "speaker": "Unknown Speaker",
+    "text": "I mean we need to talk about the Q4 server migration uh because the latency spikes is just bad you know? it's just bad",
+    "timestamp": 1767860986480
+  },
+  {
+    "speaker": "Bob",
+    "text": "yeah yeah like yeah basically right kind of uh sure yeah",
+    "timestamp": 1767860989826
+  },
+  {
+    "speaker": "Unknown Speaker",
+    "text": "like you know okay um right okay okay I didn't catch that",
+    "timestamp": 1767860994801
+  },
+  {
+    "speaker": "Eve",
+    "text": "sort of kind of we need to talk about the  fixing the login bug on iOS I mean because the PostgreSQL indexing is just terrible you know? it's just bad",
+    "timestamp": 1767860997522
+  },
+  {
+    "speaker": "Bob",
+    "text": "you know we need to talk about the The holiday party budget um because the microservices architecture is just terrible you know? it's just bad",
+    "timestamp": 1767860998603
+  },
+  {
+    "speaker": "Unknown Speaker",
+    "text": "literally sure I guess like I guess yeah sort of like sort of right like uh actually kind of",
+    "timestamp": 1767861001015
+  },
+  {
+    "speaker": "Bob",
+    "text": "right basically I mean sort of I guess actually yeah literally um right okay right uh I mean um",
+    "timestamp": 1767861004665
+  },
+  {
+    "speaker": "Eve",
+    "text": "you know actually we need to talk about the Kubernetes cluster resizing kind of because the microservices architecture is just bad you know? it's just terrible",
+    "timestamp": 1767861008655
+  },
+  {
+    "speaker": "Charlie",
+    "text": "yeah you know um um yeah right uh I mean",
+    "timestamp": 1767861011232
+  },
+  {
+    "speaker": "Bob",
+    "text": "uh okay I mean I guess yeah okay I guess sure literally uh sure sort of sure",
+    "timestamp": 1767861015446
+  },
+  {
+    "speaker": "David",
+    "text": "I guess literally sort of sure I mean kind of sure yeah sure kind of right right",
+    "timestamp": 1767861018489
+  },
+  {
+    "speaker": "Eve",
+    "text": "actually kind of yeah yeah um kind of I mean right I mean",
+    "timestamp": 1767861023102
+  },
+  {
+    "speaker": "Bob",
+    "text": "uh yeah I mean I guess you know okay actually yeah literally sure I guess yeah okay I mean actually",
+    "timestamp": 1767861026314
+  },
+  {
+    "speaker": "Charlie",
+    "text": "um we need to talk about the The holiday party budget kind of because the AWS Lambda cold starts is just bad you know? it's just terrible",
+    "timestamp": 1767861028394
+  },
+  {
+    "speaker": "David",
+    "text": "right literally I guess okay I guess sure you know literally sure sort of sure I mean kind of actually Can you repeat that?",
+    "timestamp": 1767861032454
+  },
+  {
+    "speaker": "Charlie",
+    "text": "uh you know literally sure sure sort of I guess actually sure basically I mean sure yeah right",
+    "timestamp": 1767861034939
+  },
+  {
+    "speaker": "David",
+    "text": "kind of we need to talk about the Why the wifi is so slow like because the microservices architecture is just not working you know? it's just bad",
+    "timestamp": 1767861038562
+  },
+  {
+    "speaker": "Bob",
+    "text": "uh right I guess yeah okay yeah basically you know sort of okay I didn't catch that",
+    "timestamp": 1767861041871
+  },
+  {
+    "speaker": "Bob",
+    "text": "actually um yeah literally yeah uh um right",
+    "timestamp": 1767861043585
+  },
+  {
+    "speaker": "Alice",
+    "text": "sure literally right sure basically right",
+    "timestamp": 1767861046613
+  },
+  {
+    "speaker": "Unknown Speaker",
+    "text": "um basically we need to talk about the Q4 server migration I mean because the microservices architecture is just terrible you know? it's just terrible",
+    "timestamp": 1767861049004
+  },
+  {
+    "speaker": "Bob",
+    "text": "uh sort of basically actually sure um I guess okay okay okay sure uh I guess",
+    "timestamp": 1767861050291
+  },
+  {
+    "speaker": "Eve",
+    "text": "like we need to talk about the The holiday party budget you know because the AWS Lambda cold starts is just terrible you know? it's just terrible",
+    "timestamp": 1767861052236
+  },
+  {
+    "speaker": "Alice",
+    "text": "actually uh I mean like yeah sort of right Who is this?",
+    "timestamp": 1767861054395
+  },
+  {
+    "speaker": "Bob",
+    "text": "um we need to talk about the Why the wifi is so slow uh because the microservices architecture is just failing you know? it's just terrible",
+    "timestamp": 1767861059192
+  },
+  {
+    "speaker": "Alice",
+    "text": "kind of we need to talk about the Kubernetes cluster resizing you know because the PostgreSQL indexing is just bad you know? it's just terrible",
+    "timestamp": 1767861060976
+  },
+  {
+    "speaker": "Bob",
+    "text": "I guess sure literally kind of sure okay yeah yeah you know Who is this?",
+    "timestamp": 1767861063199
+  },
+  {
+    "speaker": "Bob",
+    "text": "literally literally kind of we need to talk about the  fixing the login bug on iOS you know because the microservices architecture is just bad you know? it's just terrible",
+    "timestamp": 1767861068011
+  },
+  {
+    "speaker": "Alice",
+    "text": "you know sort of we need to talk about the Changing the coffee machine vendor basically because the microservices architecture is just bad you know? it's just bad",
+    "timestamp": 1767861072467
+  },
+  {
+    "speaker": "Eve",
+    "text": "you know you know um we need to talk about the The holiday party budget like because the microservices architecture is just bad you know? it's just terrible",
+    "timestamp": 1767861074252
+  },
+  {
+    "speaker": "David",
+    "text": "uh okay basically I guess yeah I guess sure kind of sort of sure",
+    "timestamp": 1767861075874
+  },
+  {
+    "speaker": "Eve",
+    "text": "okay um okay I guess right yeah",
+    "timestamp": 1767861080176
+  },
+  {
+    "speaker": "David",
+    "text": "like um kind of we need to talk about the Changing the coffee machine vendor like because the AWS Lambda cold starts is just bad you know? it's just bad",
+    "timestamp": 1767861083863
+  },
+  {
+    "speaker": "Alice",
+    "text": "um we need to talk about the The holiday party budget kind of because the throughput bottleneck is just terrible you know? it's just terrible",
+    "timestamp": 1767861086035
+  },
+  {
+    "speaker": "Bob",
+    "text": "basically we need to talk about the Kubernetes cluster resizing um because the microservices architecture is just failing you know? it's just terrible",
+    "timestamp": 1767861090906
+  },
+  {
+    "speaker": "David",
+    "text": "basically we need to talk about the Kubernetes cluster resizing you know because the latency spikes is just bad you know? it's just terrible",
+    "timestamp": 1767861093723
+  },
+  {
+    "speaker": "Bob",
+    "text": "right yeah sure sort of sort of um literally right you know you know right sort of Can you repeat that?",
+    "timestamp": 1767861097985
+  },
+  {
+    "speaker": "Charlie",
+    "text": "actually like we need to talk about the Changing the coffee machine vendor basically because the react native bridge is just bad you know? it's just terrible",
+    "timestamp": 1767861099477
+  },
+  {
+    "speaker": "Charlie",
+    "text": "like right right I mean you know yeah actually",
+    "timestamp": 1767861104036
+  },
+  {
+    "speaker": "Charlie",
+    "text": "sure uh yeah I mean right I guess",
+    "timestamp": 1767861107274
+  },
+  {
+    "speaker": "Bob",
+    "text": "uh actually sure I guess sure okay uh yeah basically actually basically",
+    "timestamp": 1767861109107
+  },
+  {
+    "speaker": "David",
+    "text": "sort of actually we need to talk about the Kubernetes cluster resizing like because the garbage collection pauses is just terrible you know? it's just bad",
+    "timestamp": 1767861110993
+  },
+  {
+    "speaker": "Eve",
+    "text": "like sure sort of okay sort of yeah kind of",
+    "timestamp": 1767861115840
+  },
+  {
+    "speaker": "Eve",
+    "text": "literally we need to talk about the The holiday party budget literally because the AWS Lambda cold starts is just bad you know? it's just terrible",
+    "timestamp": 1767861119042
+  },
+  {
+    "speaker": "David",
+    "text": "sure literally right actually I guess",
+    "timestamp": 1767861121198
+  },
+  {
+    "speaker": "Charlie",
+    "text": "you know basically I mean we need to talk about the Changing the coffee machine vendor literally because the AWS Lambda cold starts is just failing you know? it's just terrible",
+    "timestamp": 1767861123031
+  },
+  {
+    "speaker": "Charlie",
+    "text": "literally yeah I guess",
+    "timestamp": 1767861126148
+  },
+  {
+    "speaker": "David",
+    "text": "I mean we need to talk about the  fixing the login bug on iOS like because the latency spikes is just bad you know? it's just terrible",
+    "timestamp": 1767861129404
+  },
+  {
+    "speaker": "David",
+    "text": "right you know sort of kind of literally you know right Can you repeat that?",
+    "timestamp": 1767861132595
+  },
+  {
+    "speaker": "Unknown Speaker",
+    "text": "like um sort of literally like um Sorry to interrupt but",
+    "timestamp": 1767861137079
+  },
+  {
+    "speaker": "Eve",
+    "text": "I guess uh right",
+    "timestamp": 1767861141593
+  },
+  {
+    "speaker": "David",
+    "text": "like um actually we need to talk about the Changing the coffee machine vendor basically because the throughput bottleneck is just terrible you know? it's just terrible",
+    "timestamp": 1767861142968
+  },
+  {
+    "speaker": "Bob",
+    "text": "kind of you know I mean we need to talk about the Changing the coffee machine vendor actually because the latency spikes is just terrible you know? it's just terrible",
+    "timestamp": 1767861144324
+  },
+  {
+    "speaker": "Charlie",
+    "text": "you know sort of like we need to talk about the Q4 server migration um because the latency spikes is just not working you know? it's just terrible",
+    "timestamp": 1767861148331
+  },
+  {
+    "speaker": "David",
+    "text": "sure yeah right uh",
+    "timestamp": 1767861150939
+  },
+  {
+    "speaker": "David",
+    "text": "I guess yeah actually kind of basically yeah sure basically right yeah",
+    "timestamp": 1767861154601
+  },
+  {
+    "speaker": "Eve",
+    "text": "actually uh we need to talk about the Q4 server migration actually because the concurrent connections is just failing you know? it's just terrible",
+    "timestamp": 1767861158700
+  },
+  {
+    "speaker": "Eve",
+    "text": "I mean right okay",
+    "timestamp": 1767861159775
+  },
+  {
+    "speaker": "Charlie",
+    "text": "yeah sort of like uh literally I guess actually okay uh",
+    "timestamp": 1767861163073
+  },
+  {
+    "speaker": "Unknown Speaker",
+    "text": "um okay you know okay kind of actually sure",
+    "timestamp": 1767861167245
+  },
+  {
+    "speaker": "Alice",
+    "text": "yeah uh yeah actually sure sort of okay basically",
+    "timestamp": 1767861168876
+  },
+  {
+    "speaker": "Eve",
+    "text": "kind of right I mean like sure I mean yeah sure uh sort of I guess actually I mean",
+    "timestamp": 1767861172303
+  },
+  {
+    "speaker": "Eve",
+    "text": "okay kind of literally yeah",
+    "timestamp": 1767861175705
+  },
+  {
+    "speaker": "Bob",
+    "text": "sure sort of basically uh like right yeah kind of I guess kind of sort of literally like um right",
+    "timestamp": 1767861180570
+  },
+  {
+    "speaker": "Eve",
+    "text": "right like sort of I mean okay okay you know literally sort of I mean",
+    "timestamp": 1767861183882
+  },
+  {
+    "speaker": "Unknown Speaker",
+    "text": "like you know we need to talk about the Kubernetes cluster resizing kind of because the PostgreSQL indexing is just terrible you know? it's just terrible",
+    "timestamp": 1767861188061
+  },
+  {
+    "speaker": "Alice",
+    "text": "like basically yeah right",
+    "timestamp": 1767861190903
+  },
+  {
+    "speaker": "Charlie",
+    "text": "kind of I mean okay yeah",
+    "timestamp": 1767861194044
+  },
+  {
+    "speaker": "Alice",
+    "text": "yeah you know um I guess okay sure okay",
+    "timestamp": 1767861195180
+  },
+  {
+    "speaker": "Charlie",
+    "text": "uh um okay right right I mean Is my mic on?",
+    "timestamp": 1767861199617
+  },
+  {
+    "speaker": "Bob",
+    "text": "like we need to talk about the Q4 server migration um because the throughput bottleneck is just not working you know? it's just bad",
+    "timestamp": 1767861202842
+  },
+  {
+    "speaker": "Charlie",
+    "text": "uh sort of yeah okay basically yeah sure like",
+    "timestamp": 1767861205447
+  },
+  {
+    "speaker": "Charlie",
+    "text": "like um you know we need to talk about the Why the wifi is so slow literally because the microservices architecture is just terrible you know? it's just bad",
+    "timestamp": 1767861207152
+  },
+  {
+    "speaker": "Alice",
+    "text": "I guess I mean yeah sort of sure um right actually I guess",
+    "timestamp": 1767861210085
+  },
+  {
+    "speaker": "Unknown Speaker",
+    "text": "kind of uh kind of we need to talk about the The holiday party budget like because the throughput bottleneck is just not working you know? it's just terrible",
+    "timestamp": 1767861211699
+  },
+  {
+    "speaker": "Bob",
+    "text": "okay right sure like I guess literally actually right sure kind of uh yeah yeah actually right",
+    "timestamp": 1767861213398
+  },
+  {
+    "speaker": "David",
+    "text": "you know um yeah uh like yeah sure actually sort of kind of sure I guess",
+    "timestamp": 1767861216970
+  },
+  {
+    "speaker": "David",
+    "text": "like sort of we need to talk about the Why the wifi is so slow uh because the react native bridge is just failing you know? it's just bad",
+    "timestamp": 1767861220851
+  },
+  {
+    "speaker": "Unknown Speaker",
+    "text": "uh literally you know we need to talk about the Why the wifi is so slow like because the latency spikes is just terrible you know? it's just terrible",
+    "timestamp": 1767861222674
+  },
+  {
+    "speaker": "Alice",
+    "text": "um okay I mean I guess sort of uh kind of sure",
+    "timestamp": 1767861225829
+  },
+  {
+    "speaker": "Bob",
+    "text": "um we need to talk about the Changing the coffee machine vendor like because the latency spikes is just not working you know? it's just terrible",
+    "timestamp": 1767861228196
+  },
+  {
+    "speaker": "Charlie",
+    "text": "literally I mean okay okay you know sure I mean like actually okay literally I mean sure sort of like Sorry to interrupt but",
+    "timestamp": 1767861233099
+  },
+  {
+    "speaker": "Eve",
+    "text": "okay literally sure right sure I guess Who is this?",
+    "timestamp": 1767861234653
+  },
+  {
+    "speaker": "David",
+    "text": "um basically uh we need to talk about the The holiday party budget kind of because the throughput bottleneck is just failing you know? it's just bad",
+    "timestamp": 1767861238398
+  },
+  {
+    "speaker": "Bob",
+    "text": "literally we need to talk about the  fixing the login bug on iOS literally because the latency spikes is just terrible you know? it's just terrible",
+    "timestamp": 1767861241848
+  },
+  {
+    "speaker": "Charlie",
+    "text": "literally um we need to talk about the Why the wifi is so slow basically because the microservices architecture is just bad you know? it's just terrible",
+    "timestamp": 1767861245271
+  },
+  {
+    "speaker": "Bob",
+    "text": "uh like we need to talk about the Why the wifi is so slow actually because the latency spikes is just bad you know? it's just bad",
+    "timestamp": 1767861248718
+  },
+  {
+    "speaker": "Unknown Speaker",
+    "text": "uh kind of sort of yeah literally right um okay sort of I guess I guess",
+    "timestamp": 1767861250894
+  },
+  {
+    "speaker": "Charlie",
+    "text": "I guess yeah actually right yeah basically I guess I mean actually",
+    "timestamp": 1767861254358
+  },
+  {
+    "speaker": "Unknown Speaker",
+    "text": "literally okay I guess sort of sort of sure yeah sure right okay like I guess okay literally I guess",
+    "timestamp": 1767861256630
+  },
+  {
+    "speaker": "Bob",
+    "text": "I guess I mean I guess okay yeah uh literally okay sort of yeah I mean",
+    "timestamp": 1767861259718
+  },
+  {
+    "speaker": "Eve",
+    "text": "I mean yeah right yeah okay yeah yeah um sure literally I mean yeah you know I guess sure",
+    "timestamp": 1767861263529
+  },
+  {
+    "speaker": "Alice",
+    "text": "actually I mean literally sure literally um right um I guess right",
+    "timestamp": 1767861267988
+  },
+  {
+    "speaker": "Alice",
+    "text": "basically um we need to talk about the Q4 server migration literally because the react native bridge is just not working you know? it's just terrible",
+    "timestamp": 1767861272860
+  },
+  {
+    "speaker": "Eve",
+    "text": "uh we need to talk about the Changing the coffee machine vendor uh because the PostgreSQL indexing is just not working you know? it's just terrible",
+    "timestamp": 1767861274347
+  },
+  {
+    "speaker": "Bob",
+    "text": "sure I guess yeah you know I guess sure literally you know sort of",
+    "timestamp": 1767861276541
+  },
+  {
+    "speaker": "Alice",
+    "text": "yeah kind of kind of uh like I mean kind of sure uh kind of basically like I guess sure sure",
+    "timestamp": 1767861281429
+  },
+  {
+    "speaker": "Unknown Speaker",
+    "text": "yeah I mean yeah sort of um like actually I guess literally basically",
+    "timestamp": 1767861285964
+  },
+  {
+    "speaker": "Alice",
+    "text": "uh literally sort of",
+    "timestamp": 1767861289486
+  },
+  {
+    "speaker": "Bob",
+    "text": "I guess I guess I mean you know okay basically sure actually Wait, hang on",
+    "timestamp": 1767861292009
+  },
+  {
+    "speaker": "David",
+    "text": "yeah I mean right yeah literally I guess um right I mean actually",
+    "timestamp": 1767861293403
+  },
+  {
+    "speaker": "David",
+    "text": "I guess I mean okay literally kind of I mean literally kind of sure uh sure right yeah",
+    "timestamp": 1767861296312
+  },
+  {
+    "speaker": "Alice",
+    "text": "um sure I guess uh I guess sure uh okay yeah actually",
+    "timestamp": 1767861300656
+  },
+  {
+    "speaker": "Eve",
+    "text": "I mean sort of yeah right uh yeah okay okay",
+    "timestamp": 1767861303876
+  },
+  {
+    "speaker": "Eve",
+    "text": "literally sort of we need to talk about the The holiday party budget basically because the garbage collection pauses is just terrible you know? it's just terrible",
+    "timestamp": 1767861307990
+  },
+  {
+    "speaker": "Eve",
+    "text": "actually uh basically we need to talk about the  fixing the login bug on iOS uh because the microservices architecture is just failing you know? it's just bad",
+    "timestamp": 1767861312617
+  },
+  {
+    "speaker": "Bob",
+    "text": "yeah like okay you know basically literally like right sort of basically right I guess um you know yeah",
+    "timestamp": 1767861314553
+  },
+  {
+    "speaker": "Alice",
+    "text": "um we need to talk about the Changing the coffee machine vendor kind of because the latency spikes is just failing you know? it's just bad",
+    "timestamp": 1767861317898
+  },
+  {
+    "speaker": "David",
+    "text": "literally kind of you know we need to talk about the Changing the coffee machine vendor um because the concurrent connections is just terrible you know? it's just bad",
+    "timestamp": 1767861321912
+  },
+  {
+    "speaker": "David",
+    "text": "I mean we need to talk about the  fixing the login bug on iOS uh because the latency spikes is just terrible you know? it's just bad",
+    "timestamp": 1767861325605
+  },
+  {
+    "speaker": "David",
+    "text": "I mean we need to talk about the Q4 server migration um because the concurrent connections is just not working you know? it's just terrible",
+    "timestamp": 1767861327567
+  },
+  {
+    "speaker": "Unknown Speaker",
+    "text": "uh I guess right kind of yeah",
+    "timestamp": 1767861330379
+  },
+  {
+    "speaker": "David",
+    "text": "I guess I mean um right I guess yeah sure sure okay right literally right Sorry to interrupt but",
+    "timestamp": 1767861331814
+  },
+  {
+    "speaker": "Eve",
+    "text": "uh you know you know we need to talk about the Q4 server migration like because the react native bridge is just bad you know? it's just bad",
+    "timestamp": 1767861336447
+  },
+  {
+    "speaker": "Eve",
+    "text": "okay okay okay I guess okay I mean sort of like kind of okay",
+    "timestamp": 1767861340708
+  },
+  {
+    "speaker": "David",
+    "text": "kind of actually uh we need to talk about the Why the wifi is so slow sort of because the latency spikes is just bad you know? it's just terrible",
+    "timestamp": 1767861344406
+  },
+  {
+    "speaker": "Charlie",
+    "text": "okay uh I guess Is my mic on?",
+    "timestamp": 1767861346620
+  },
+  {
+    "speaker": "Eve",
+    "text": "I mean sort of we need to talk about the The holiday party budget like because the latency spikes is just bad you know? it's just terrible",
+    "timestamp": 1767861351104
+  },
+  {
+    "speaker": "Bob",
+    "text": "yeah actually I guess like sort of literally I mean kind of kind of right uh actually",
+    "timestamp": 1767861355666
+  },
+  {
+    "speaker": "Charlie",
+    "text": "like we need to talk about the  fixing the login bug on iOS literally because the throughput bottleneck is just not working you know? it's just terrible",
+    "timestamp": 1767861359318
+  },
+  {
+    "speaker": "Charlie",
+    "text": "sure yeah basically um right um yeah right right I mean basically sort of actually sure right I didn't catch that",
+    "timestamp": 1767861360882
+  },
+  {
+    "speaker": "Alice",
+    "text": "yeah um right um like actually like you know okay right okay uh sure literally Sorry to interrupt but",
+    "timestamp": 1767861365700
+  },
+  {
+    "speaker": "Alice",
+    "text": "um we need to talk about the Q4 server migration you know because the garbage collection pauses is just failing you know? it's just terrible",
+    "timestamp": 1767861368418
+  },
+  {
+    "speaker": "Alice",
+    "text": "yeah I guess you know right right",
+    "timestamp": 1767861370985
+  },
+  {
+    "speaker": "Alice",
+    "text": "um yeah I mean I guess sure sure I guess you know kind of kind of uh okay um kind of",
+    "timestamp": 1767861372590
+  },
+  {
+    "speaker": "Bob",
+    "text": "you know we need to talk about the Kubernetes cluster resizing literally because the garbage collection pauses is just bad you know? it's just terrible",
+    "timestamp": 1767861373864
+  },
+  {
+    "speaker": "Charlie",
+    "text": "basically uh we need to talk about the Kubernetes cluster resizing um because the AWS Lambda cold starts is just bad you know? it's just bad",
+    "timestamp": 1767861377006
+  },
+  {
+    "speaker": "Eve",
+    "text": "I mean literally we need to talk about the Q4 server migration you know because the concurrent connections is just not working you know? it's just terrible",
+    "timestamp": 1767861380442
+  },
+  {
+    "speaker": "David",
+    "text": "um uh we need to talk about the Kubernetes cluster resizing actually because the latency spikes is just not working you know? it's just terrible",
+    "timestamp": 1767861384034
+  },
+  {
+    "speaker": "Eve",
+    "text": "literally kind of yeah okay um okay actually I mean okay uh yeah actually literally literally okay I didn't catch that",
+    "timestamp": 1767861387407
+  },
+  {
+    "speaker": "Charlie",
+    "text": "I mean actually we need to talk about the Q4 server migration literally because the PostgreSQL indexing is just bad you know? it's just bad",
+    "timestamp": 1767861389572
+  },
+  {
+    "speaker": "Alice",
+    "text": "um um I mean we need to talk about the  fixing the login bug on iOS uh because the latency spikes is just not working you know? it's just bad",
+    "timestamp": 1767861391262
+  },
+  {
+    "speaker": "Alice",
+    "text": "right kind of I mean",
+    "timestamp": 1767861393063
+  },
+  {
+    "speaker": "Charlie",
+    "text": "okay I guess I guess um right",
+    "timestamp": 1767861394509
+  },
+  {
+    "speaker": "Unknown Speaker",
+    "text": "sort of I mean basically we need to talk about the  fixing the login bug on iOS like because the garbage collection pauses is just terrible you know? it's just bad",
+    "timestamp": 1767861397917
+  },
+  {
+    "speaker": "Bob",
+    "text": "sure right sort of basically basically okay right",
+    "timestamp": 1767861402389
+  },
+  {
+    "speaker": "Bob",
+    "text": "like I guess yeah yeah like sort of okay basically sort of uh kind of actually",
+    "timestamp": 1767861407244
+  },
+  {
+    "speaker": "Unknown Speaker",
+    "text": "sort of you know we need to talk about the Changing the coffee machine vendor I mean because the throughput bottleneck is just failing you know? it's just terrible",
+    "timestamp": 1767861409358
+  },
+  {
+    "speaker": "Bob",
+    "text": "uh actually basically um right sure basically um literally you know literally actually okay",
+    "timestamp": 1767861413089
+  },
+  {
+    "speaker": "Bob",
+    "text": "I mean we need to talk about the Changing the coffee machine vendor sort of because the react native bridge is just failing you know? it's just terrible",
+    "timestamp": 1767861416443
+  },
+  {
+    "speaker": "Unknown Speaker",
+    "text": "uh I mean you know we need to talk about the  fixing the login bug on iOS basically because the latency spikes is just terrible you know? it's just terrible",
+    "timestamp": 1767861421319
+  },
+  {
+    "speaker": "Unknown Speaker",
+    "text": "kind of literally we need to talk about the The holiday party budget basically because the PostgreSQL indexing is just failing you know? it's just bad",
+    "timestamp": 1767861423428
+  },
+  {
+    "speaker": "Bob",
+    "text": "yeah okay sure sure basically you know kind of I guess okay kind of uh actually basically",
+    "timestamp": 1767861425354
+  },
+  {
+    "speaker": "Alice",
+    "text": "okay like like I mean I guess sure like literally",
+    "timestamp": 1767861426622
+  },
+  {
+    "speaker": "Bob",
+    "text": "I mean I mean sort of yeah yeah Sorry to interrupt but",
+    "timestamp": 1767861428442
+  },
+  {
+    "speaker": "David",
+    "text": "okay okay sort of okay you know basically kind of I guess kind of sure sort of um like right I mean",
+    "timestamp": 1767861430742
+  },
+  {
+    "speaker": "Unknown Speaker",
+    "text": "I mean literally I mean we need to talk about the The holiday party budget uh because the PostgreSQL indexing is just terrible you know? it's just bad",
+    "timestamp": 1767861434038
+  },
+  {
+    "speaker": "Eve",
+    "text": "right actually yeah right actually basically kind of I guess",
+    "timestamp": 1767861437972
+  },
+  {
+    "speaker": "Unknown Speaker",
+    "text": "okay uh like um you know I guess I guess right I didn't catch that",
+    "timestamp": 1767861440562
+  },
+  {
+    "speaker": "David",
+    "text": "kind of uh I guess I guess sure literally okay basically yeah",
+    "timestamp": 1767861445329
+  },
+  {
+    "speaker": "Bob",
+    "text": "literally um uh sort of",
+    "timestamp": 1767861447485
+  },
+  {
+    "speaker": "Bob",
+    "text": "sure sure I guess I guess uh I guess sure literally like I guess right I guess I guess sort of",
+    "timestamp": 1767861448887
+  },
+  {
+    "speaker": "Eve",
+    "text": "uh you know we need to talk about the Q4 server migration basically because the garbage collection pauses is just failing you know? it's just terrible",
+    "timestamp": 1767861451567
+  },
+  {
+    "speaker": "Eve",
+    "text": "I mean we need to talk about the  fixing the login bug on iOS I mean because the AWS Lambda cold starts is just terrible you know? it's just terrible",
+    "timestamp": 1767861453370
+  },
+  {
+    "speaker": "Alice",
+    "text": "I guess sort of kind of right okay",
+    "timestamp": 1767861456667
+  },
+  {
+    "speaker": "David",
+    "text": "basically we need to talk about the Q4 server migration you know because the garbage collection pauses is just not working you know? it's just terrible",
+    "timestamp": 1767861457857
+  },
+  {
+    "speaker": "Eve",
+    "text": "um kind of um we need to talk about the Changing the coffee machine vendor like because the react native bridge is just not working you know? it's just bad",
+    "timestamp": 1767861461245
+  },
+  {
+    "speaker": "Charlie",
+    "text": "literally sure kind of",
+    "timestamp": 1767861465766
+  },
+  {
+    "speaker": "Bob",
+    "text": "sure sure yeah actually kind of I mean I guess I guess right okay okay",
+    "timestamp": 1767861467514
+  },
+  {
+    "speaker": "Bob",
+    "text": "kind of like like we need to talk about the  fixing the login bug on iOS kind of because the microservices architecture is just terrible you know? it's just bad",
+    "timestamp": 1767861469265
+  },
+  {
+    "speaker": "Eve",
+    "text": "you know uh yeah okay kind of actually uh",
+    "timestamp": 1767861472409
+  },
+  {
+    "speaker": "Eve",
+    "text": "kind of sure sure yeah yeah I guess um",
+    "timestamp": 1767861476429
+  },
+  {
+    "speaker": "David",
+    "text": "I mean right um yeah yeah I guess uh right sort of",
+    "timestamp": 1767861480221
+  },
+  {
+    "speaker": "Unknown Speaker",
+    "text": "actually sure uh I guess literally okay I guess kind of uh uh sure I mean Can you repeat that?",
+    "timestamp": 1767861481759
+  },
+  {
+    "speaker": "Unknown Speaker",
+    "text": "literally like actually sure um okay Is my mic on?",
+    "timestamp": 1767861483662
+  },
+  {
+    "speaker": "Unknown Speaker",
+    "text": "yeah yeah right sort of okay literally I guess uh",
+    "timestamp": 1767861485151
+  },
+  {
+    "speaker": "Unknown Speaker",
+    "text": "you know I mean uh we need to talk about the  fixing the login bug on iOS like because the AWS Lambda cold starts is just failing you know? it's just bad",
+    "timestamp": 1767861487647
+  },
+  {
+    "speaker": "Charlie",
+    "text": "kind of you know basically sure actually right Can you repeat that?",
+    "timestamp": 1767861489346
+  },
+  {
+    "speaker": "Charlie",
+    "text": "like uh okay sure",
+    "timestamp": 1767861493148
+  },
+  {
+    "speaker": "Charlie",
+    "text": "basically actually we need to talk about the  fixing the login bug on iOS uh because the AWS Lambda cold starts is just failing you know? it's just terrible",
+    "timestamp": 1767861494509
+  },
+  {
+    "speaker": "Bob",
+    "text": "yeah I mean um okay literally like sure I guess sort of sort of sure okay",
+    "timestamp": 1767861499383
+  },
+  {
+    "speaker": "Eve",
+    "text": "yeah I mean okay right like yeah yeah sure sort of kind of I guess yeah you know Wait, hang on",
+    "timestamp": 1767861503750
+  },
+  {
+    "speaker": "Charlie",
+    "text": "I guess basically I mean yeah right actually okay sort of I guess you know I guess sort of",
+    "timestamp": 1767861505692
+  },
+  {
+    "speaker": "Bob",
+    "text": "sort of uh basically I guess kind of you know Wait, hang on",
+    "timestamp": 1767861507691
+  },
+  {
+    "speaker": "Alice",
+    "text": "like basically sort of basically yeah basically yeah uh I mean like uh",
+    "timestamp": 1767861512056
+  },
+  {
+    "speaker": "Eve",
+    "text": "sort of I guess I mean kind of right um",
+    "timestamp": 1767861513070
+  },
+  {
+    "speaker": "David",
+    "text": "I mean you know um we need to talk about the Kubernetes cluster resizing you know because the react native bridge is just not working you know? it's just terrible",
+    "timestamp": 1767861517801
+  },
+  {
+    "speaker": "Eve",
+    "text": "okay um um basically actually uh literally uh okay sure yeah actually Can you repeat that?",
+    "timestamp": 1767861520395
+  },
+  {
+    "speaker": "Unknown Speaker",
+    "text": "like kind of uh right literally sure",
+    "timestamp": 1767861521703
+  },
+  {
+    "speaker": "Alice",
+    "text": "uh basically sort of we need to talk about the Changing the coffee machine vendor actually because the latency spikes is just bad you know? it's just bad",
+    "timestamp": 1767861524046
+  },
+  {
+    "speaker": "Unknown Speaker",
+    "text": "uh I mean sure you know you know right sure basically sort of okay uh yeah okay",
+    "timestamp": 1767861526616
+  },
+  {
+    "speaker": "David",
+    "text": "uh basically you know I guess",
+    "timestamp": 1767861527625
+  },
+  {
+    "speaker": "Charlie",
+    "text": "I guess I mean right",
+    "timestamp": 1767861532273
+  },
+  {
+    "speaker": "Bob",
+    "text": "um actually we need to talk about the Q4 server migration you know because the PostgreSQL indexing is just failing you know? it's just terrible",
+    "timestamp": 1767861535660
+  },
+  {
+    "speaker": "David",
+    "text": "basically uh we need to talk about the Why the wifi is so slow um because the microservices architecture is just bad you know? it's just bad",
+    "timestamp": 1767861539846
+  },
+  {
+    "speaker": "David",
+    "text": "yeah actually I guess like sort of right yeah I guess sure",
+    "timestamp": 1767861540873
+  },
+  {
+    "speaker": "Bob",
+    "text": "like we need to talk about the The holiday party budget like because the garbage collection pauses is just bad you know? it's just terrible",
+    "timestamp": 1767861545367
+  },
+  {
+    "speaker": "Bob",
+    "text": "I mean sure I mean okay basically okay like",
+    "timestamp": 1767861549716
+  },
+  {
+    "speaker": "Charlie",
+    "text": "sort of okay sort of yeah I guess okay like actually okay I guess",
+    "timestamp": 1767861551676
+  },
+  {
+    "speaker": "Unknown Speaker",
+    "text": "like sure sure right like",
+    "timestamp": 1767861554697
+  },
+  {
+    "speaker": "Eve",
+    "text": "uh we need to talk about the Kubernetes cluster resizing like because the microservices architecture is just terrible you know? it's just terrible",
+    "timestamp": 1767861556250
+  },
+  {
+    "speaker": "Unknown Speaker",
+    "text": "like like we need to talk about the  fixing the login bug on iOS basically because the latency spikes is just terrible you know? it's just bad",
+    "timestamp": 1767861560385
+  },
+  {
+    "speaker": "Bob",
+    "text": "okay okay I guess I guess literally uh sure yeah actually sort of sure um um",
+    "timestamp": 1767861563719
+  },
+  {
+    "speaker": "Charlie",
+    "text": "like like we need to talk about the Why the wifi is so slow literally because the garbage collection pauses is just bad you know? it's just terrible",
+    "timestamp": 1767861567177
+  },
+  {
+    "speaker": "Alice",
+    "text": "literally okay right right uh okay sure actually literally sure sure okay Is my mic on?",
+    "timestamp": 1767861571122
+  },
+  {
+    "speaker": "Alice",
+    "text": "I mean you know I guess okay sure I guess okay right Can you repeat that?",
+    "timestamp": 1767861572377
+  },
+  {
+    "speaker": "Alice",
+    "text": "yeah sort of sort of kind of sure sure literally um sure sort of kind of sure yeah",
+    "timestamp": 1767861577088
+  },
+  {
+    "speaker": "David",
+    "text": "I mean okay kind of I guess I guess actually yeah sort of sort of I guess actually",
+    "timestamp": 1767861578956
+  },
+  {
+    "speaker": "Eve",
+    "text": "like actually we need to talk about the Q4 server migration actually because the microservices architecture is just bad you know? it's just bad",
+    "timestamp": 1767861580689
+  },
+  {
+    "speaker": "Charlie",
+    "text": "I mean we need to talk about the Q4 server migration I mean because the latency spikes is just not working you know? it's just bad",
+    "timestamp": 1767861581859
+  },
+  {
+    "speaker": "Charlie",
+    "text": "sort of sort of actually kind of uh",
+    "timestamp": 1767861583549
+  },
+  {
+    "speaker": "Charlie",
+    "text": "okay sure I guess right okay kind of uh right yeah Is my mic on?",
+    "timestamp": 1767861584918
+  },
+  {
+    "speaker": "Unknown Speaker",
+    "text": "uh you know we need to talk about the  fixing the login bug on iOS like because the throughput bottleneck is just not working you know? it's just terrible",
+    "timestamp": 1767861586487
+  },
+  {
+    "speaker": "Charlie",
+    "text": "basically kind of we need to talk about the Kubernetes cluster resizing basically because the latency spikes is just bad you know? it's just bad",
+    "timestamp": 1767861588848
+  },
+  {
+    "speaker": "Bob",
+    "text": "yeah you know okay I guess right I guess right right right",
+    "timestamp": 1767861592028
+  },
+  {
+    "speaker": "Charlie",
+    "text": "like uh sure I mean sort of okay I guess okay I mean right Wait, hang on",
+    "timestamp": 1767861595889
+  },
+  {
+    "speaker": "Alice",
+    "text": "basically um we need to talk about the The holiday party budget you know because the concurrent connections is just bad you know? it's just terrible",
+    "timestamp": 1767861598622
+  },
+  {
+    "speaker": "Bob",
+    "text": "yeah kind of sure right um yeah right yeah yeah okay I guess Is my mic on?",
+    "timestamp": 1767861603247
+  },
+  {
+    "speaker": "Unknown Speaker",
+    "text": "sort of um literally we need to talk about the The holiday party budget I mean because the concurrent connections is just not working you know? it's just terrible",
+    "timestamp": 1767861605294
+  },
+  {
+    "speaker": "Bob",
+    "text": "sort of uh okay uh okay basically I guess sort of I mean um",
+    "timestamp": 1767861609640
+  },
+  {
+    "speaker": "Charlie",
+    "text": "literally yeah um you know sure I guess kind of literally right okay yeah",
+    "timestamp": 1767861611991
+  },
+  {
+    "speaker": "Unknown Speaker",
+    "text": "literally you know we need to talk about the The holiday party budget literally because the garbage collection pauses is just terrible you know? it's just terrible",
+    "timestamp": 1767861615412
+  },
+  {
+    "speaker": "Bob",
+    "text": "you know kind of basically we need to talk about the Kubernetes cluster resizing you know because the throughput bottleneck is just failing you know? it's just bad",
+    "timestamp": 1767861620266
+  },
+  {
+    "speaker": "Charlie",
+    "text": "okay I guess actually I mean sure I mean right sure okay kind of I guess sure yeah actually okay",
+    "timestamp": 1767861624132
+  },
+  {
+    "speaker": "Alice",
+    "text": "um uh we need to talk about the The holiday party budget you know because the throughput bottleneck is just not working you know? it's just terrible",
+    "timestamp": 1767861626458
+  },
+  {
+    "speaker": "Alice",
+    "text": "literally right I guess actually uh sure sure actually I guess I guess um um sure",
+    "timestamp": 1767861630391
+  },
+  {
+    "speaker": "Bob",
+    "text": "okay I guess kind of",
+    "timestamp": 1767861631838
+  },
+  {
+    "speaker": "Charlie",
+    "text": "sure like um okay sort of kind of right kind of right I mean actually basically like I guess you know",
+    "timestamp": 1767861632947
+  },
+  {
+    "speaker": "Charlie",
+    "text": "I mean basically sort of we need to talk about the Kubernetes cluster resizing sort of because the AWS Lambda cold starts is just bad you know? it's just terrible",
+    "timestamp": 1767861634604
+  },
+  {
+    "speaker": "Bob",
+    "text": "sort of like actually yeah yeah yeah Wait, hang on",
+    "timestamp": 1767861638747
+  },
+  {
+    "speaker": "Bob",
+    "text": "I guess actually sure sort of uh like",
+    "timestamp": 1767861643157
+  },
+  {
+    "speaker": "Eve",
+    "text": "uh you know right sure literally like basically right sort of I guess I guess okay",
+    "timestamp": 1767861645863
+  },
+  {
+    "speaker": "Eve",
+    "text": "um okay um like okay okay uh right um okay um literally right I guess",
+    "timestamp": 1767861649563
+  },
+  {
+    "speaker": "Alice",
+    "text": "literally actually you know we need to talk about the  fixing the login bug on iOS uh because the garbage collection pauses is just terrible you know? it's just bad",
+    "timestamp": 1767861654366
+  },
+  {
+    "speaker": "Bob",
+    "text": "okay I guess I guess you know right I guess literally okay right sure sort of yeah okay",
+    "timestamp": 1767861657893
+  },
+  {
+    "speaker": "Bob",
+    "text": "like uh uh we need to talk about the Why the wifi is so slow uh because the microservices architecture is just not working you know? it's just bad",
+    "timestamp": 1767861659279
+  },
+  {
+    "speaker": "Bob",
+    "text": "like yeah kind of I guess uh right sort of um yeah uh um",
+    "timestamp": 1767861661467
+  },
+  {
+    "speaker": "Unknown Speaker",
+    "text": "I guess like literally sure like basically literally I mean like",
+    "timestamp": 1767861662511
+  },
+  {
+    "speaker": "David",
+    "text": "like we need to talk about the Q4 server migration I mean because the microservices architecture is just bad you know? it's just terrible",
+    "timestamp": 1767861665296
+  },
+  {
+    "speaker": "Eve",
+    "text": "I mean we need to talk about the Kubernetes cluster resizing uh because the throughput bottleneck is just failing you know? it's just terrible",
+    "timestamp": 1767861668163
+  },
+  {
+    "speaker": "David",
+    "text": "sure literally you know right sure okay actually kind of kind of you know literally yeah",
+    "timestamp": 1767861671810
+  },
+  {
+    "speaker": "David",
+    "text": "I mean I mean I mean right I guess yeah okay like uh yeah",
+    "timestamp": 1767861674502
+  },
+  {
+    "speaker": "David",
+    "text": "I mean we need to talk about the The holiday party budget sort of because the concurrent connections is just not working you know? it's just bad",
+    "timestamp": 1767861677321
+  },
+  {
+    "speaker": "Unknown Speaker",
+    "text": "um literally you know we need to talk about the Q4 server migration kind of because the AWS Lambda cold starts is just bad you know? it's just bad",
+    "timestamp": 1767861681867
+  },
+  {
+    "speaker": "Alice",
+    "text": "right yeah okay right I guess yeah okay sure yeah",
+    "timestamp": 1767861684726
+  },
+  {
+    "speaker": "Charlie",
+    "text": "basically literally right I mean uh",
+    "timestamp": 1767861686715
+  },
+  {
+    "speaker": "Alice",
+    "text": "basically like uh we need to talk about the Why the wifi is so slow I mean because the react native bridge is just terrible you know? it's just bad",
+    "timestamp": 1767861691153
+  },
+  {
+    "speaker": "David",
+    "text": "sort of kind of actually we need to talk about the The holiday party budget basically because the PostgreSQL indexing is just not working you know? it's just terrible",
+    "timestamp": 1767861692618
+  },
+  {
+    "speaker": "Alice",
+    "text": "I mean yeah I guess like okay kind of kind of like",
+    "timestamp": 1767861696272
+  },
+  {
+    "speaker": "Eve",
+    "text": "um you know we need to talk about the The holiday party budget literally because the microservices architecture is just not working you know? it's just bad",
+    "timestamp": 1767861697740
+  },
+  {
+    "speaker": "Charlie",
+    "text": "okay actually sure right yeah uh basically okay okay uh I guess right okay um",
+    "timestamp": 1767861702015
+  },
+  {
+    "speaker": "Charlie",
+    "text": "sort of sure uh yeah basically actually",
+    "timestamp": 1767861705614
+  },
+  {
+    "speaker": "David",
+    "text": "you know basically we need to talk about the Kubernetes cluster resizing um because the react native bridge is just bad you know? it's just terrible",
+    "timestamp": 1767861708174
+  },
+  {
+    "speaker": "Unknown Speaker",
+    "text": "I mean we need to talk about the Why the wifi is so slow kind of because the garbage collection pauses is just bad you know? it's just bad",
+    "timestamp": 1767861709251
+  },
+  {
+    "speaker": "Eve",
+    "text": "I guess okay uh you know um actually",
+    "timestamp": 1767861712720
+  },
+  {
+    "speaker": "Bob",
+    "text": "right uh kind of sort of yeah",
+    "timestamp": 1767861716116
+  },
+  {
+    "speaker": "Charlie",
+    "text": "yeah okay I mean like right I guess sure like you know uh kind of right you know yeah sure",
+    "timestamp": 1767861718517
+  },
+  {
+    "speaker": "David",
+    "text": "sure sure I guess yeah I guess sure I guess you know uh okay uh like sort of I guess",
+    "timestamp": 1767861722137
+  },
+  {
+    "speaker": "Charlie",
+    "text": "literally um like okay yeah okay",
+    "timestamp": 1767861726157
+  },
+  {
+    "speaker": "Unknown Speaker",
+    "text": "um we need to talk about the  fixing the login bug on iOS kind of because the microservices architecture is just terrible you know? it's just terrible",
+    "timestamp": 1767861729743
+  },
+  {
+    "speaker": "Alice",
+    "text": "kind of like um we need to talk about the  fixing the login bug on iOS kind of because the concurrent connections is just failing you know? it's just terrible",
+    "timestamp": 1767861733871
+  },
+  {
+    "speaker": "Alice",
+    "text": "actually sort of like literally sure yeah I mean I mean",
+    "timestamp": 1767861735994
+  },
+  {
+    "speaker": "Charlie",
+    "text": "you know basically I guess actually I guess um right yeah okay sure right I guess sort of I mean basically",
+    "timestamp": 1767861739586
+  },
+  {
+    "speaker": "Bob",
+    "text": "like right sort of um yeah okay kind of kind of like Sorry to interrupt but",
+    "timestamp": 1767861744449
+  },
+  {
+    "speaker": "David",
+    "text": "okay sure sure I didn't catch that",
+    "timestamp": 1767861749420
+  },
+  {
+    "speaker": "Bob",
+    "text": "yeah um um I guess um you know uh literally sure kind of okay basically basically uh",
+    "timestamp": 1767861750672
+  },
+  {
+    "speaker": "Eve",
+    "text": "kind of basically literally literally I guess like I guess you know okay",
+    "timestamp": 1767861752605
+  },
+  {
+    "speaker": "Charlie",
+    "text": "um we need to talk about the Changing the coffee machine vendor um because the react native bridge is just failing you know? it's just terrible",
+    "timestamp": 1767861757300
+  },
+  {
+    "speaker": "Eve",
+    "text": "uh kind of literally we need to talk about the Changing the coffee machine vendor I mean because the garbage collection pauses is just bad you know? it's just terrible",
+    "timestamp": 1767861759041
+  },
+  {
+    "speaker": "Charlie",
+    "text": "like kind of I guess kind of I mean um basically uh uh right yeah uh you know",
+    "timestamp": 1767861761920
+  },
+  {
+    "speaker": "David",
+    "text": "sure you know okay yeah actually I guess sure I mean I guess right Sorry to interrupt but",
+    "timestamp": 1767861763666
+  },
+  {
+    "speaker": "David",
+    "text": "sort of like actually we need to talk about the Why the wifi is so slow kind of because the garbage collection pauses is just failing you know? it's just terrible",
+    "timestamp": 1767861766805
+  }
+]
